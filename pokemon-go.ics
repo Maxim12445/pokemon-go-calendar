@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-tuesday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Showcase Tuesday (daily bonus)
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
@@ -44,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:season-24-twilight-trails@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Season: Twilight Trails
 DTSTART;TZID=Europe/Lisbon:20260908T100000
 DTEND;TZID=Europe/Lisbon:20261201T100000
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-wednesday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Wednesday: Raid Hour (daily bonus)
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
@@ -128,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-thursday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GO Battle Thursdays and Spotlight Hour (daily bonus)
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
@@ -143,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-friday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Friendship Friday (daily bonus)
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-sunday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Scenic Sunday (daily bonus)
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-monday@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Max Monday (daily bonus)
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
@@ -197,7 +197,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:adidas × Pokémon Timed Research
 DTSTART;TZID=Europe/Lisbon:20260925T100000
 DTEND;TZID=Europe/Lisbon:20270115T200000
@@ -225,7 +225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-november-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GO Pass: November
 DTSTART;TZID=Europe/Lisbon:20261103T100000
 DTEND;TZID=Europe/Lisbon:20261201T100000
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026@pokemo
  n-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Shadow Tornadus (Incarnate Forme) in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20261116T060000
 DTEND;TZID=Europe/Lisbon:20261201T220000
@@ -288,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon GO and Duolingo Timed Research
 DTSTART:20261117T010000Z
 DTEND;TZID=Europe/Lisbon:20261231T235900
@@ -332,7 +332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:twilight-wishes-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Twilight Wishes
 DTSTART;TZID=Europe/Lisbon:20261124T100000
 DTEND;TZID=Europe/Lisbon:20261130T200000
@@ -426,7 +426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition@p
  okemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Master League and Mega Catch Cup: Great League Edition
 DTSTART:20261124T210000Z
 DTEND:20261201T210000Z
@@ -448,7 +448,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-novemb
  er-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Deoxys (Normal\, Defense\, Attack\, and Speed Formes) in 5-star Rai
  d Battles
 DTSTART;TZID=Europe/Lisbon:20261125T060000
@@ -471,7 +471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-metagross-in-mega-raids-november-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Metagross in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261125T060000
 DTEND;TZID=Europe/Lisbon:20261201T220000
@@ -486,82 +486,8 @@ URL:https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:clefable-super-mega-raid-day-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
-SUMMARY:Clefable Super Mega Raid Day
-DTSTART;TZID=Europe/Lisbon:20261128T140000
-DTEND;TZID=Europe/Lisbon:20261128T170000
-DESCRIPTION:Mega Clefable makes its Pokémon GO debut during Clefable Super
-  Mega Raid Day on Saturday\, November 28\, 2026\, from 2:00 p.m. to 5:00 p
- .m. local time!\n\n━━ BONUSES ━━\n• Remote Raid limit increased 
- to 20 from Friday\, November 27\, at 5:00 p.m. to Saturday\, November 28\,
-  2026\, at 8:00 p.m. PST\n• Receive up to six free Raid Passes from spin
- ning Gym Photo Discs\n• Clefable caught from Super Mega Raids will have 
- Mega Level 1 unlocked\n• Increased chance of encountering Shiny Clefable
-  from Super Mega Raids\n\n▸ Event Ticket\nFor US$4.99 (or the equivalent
-  pricing tier in your local currency)\, you can purchase a ticket that gra
- nts the following bonuses.\n• Receive up to 14 Raid Passes from spinning
-  Gym Photo Discs\n• Increased chance to get Rare Candy XL from Raid Batt
- les\n• An additional 5\,000 XP from Super Mega Raid Battles\n• An addi
- tional 5\,000 Stardust from Super Mega Raid Battles\nThese bonuses will be
-  effective on Saturday\, November 28\, 2026\, from 2:00 p.m. to 5:00 p.m. 
- local time.\nTickets can be gifted to friends at Great Friends or higher. 
- Purchases\, including gifts\, are non-refundable\, subject to applicable l
- aw and the Terms of Service. Tickets cannot be purchased with PokéCoins.\
- nThe in-game ticket will be available until Saturday\, November 28\, 2026\
- , at 5:00 p.m. local time.\n\n━━ FEATURES ━━\n▸ Mega Clefable De
- but\nMega Clefable\, a Fairy- and Flying-type Pokémon\, will make its Pok
- émon GO debut in Super Mega Raids.\n\n▸ New Mega Level: Super Max\nMega
-  Clefable can reach Super Max Level for the first time. Raise its Mega Lev
- el to Max first\, then use Clefable Mega Energy to reach Super Max. Mega E
- volving alone will not be enough\; participating in Mega Raids provides th
- e additional Mega Energy you need.\n\n▸ Moonblast+\nClefable can use the
-  additional Charged Attack Moonblast+ while Mega Evolved.\n• Trainer Bat
- tles: 80 power\, with a chance to reduce the opponent’s Attack by one st
- age.\n• Raid Battles: 160 power.\nThe attack becomes more powerful as Cl
- efable’s Mega Level increases.\n\n▸ Global Challenge\nComplete Raid Ba
- ttles alongside Trainers worldwide to finish Global Challenge tiers. The c
- hallenge runs from Friday\, November 27\, at 5:00 p.m. to Saturday\, Novem
- ber 28\, 2026\, at 8:00 p.m. PST.\nThe completed tiers determine the stren
- gth of the following rewards\, available from Monday\, November 30\, at 12
- :00 p.m. to Sunday\, December 13\, 2026\, at 12:00 p.m. PST:\n• Mega Cle
- fable at Mega Level 1 or higher will receive a boost to Moonblast+’s bas
- e power. This bonus does not apply in GO Battle League.\n• Mega Clefable
-  at Super Max Level will receive a CP boost.\nCompleting more tiers increa
- ses the boosts. Exact boost amounts have not been announced.\n\n▸ Where 
- can I find Super Mega Raids?\nSuper Mega Raids may only appear at certain 
- Gyms and require teamwork. Use the Pokémon GO Map to find potential raid 
- locations and raids already in progress. You can also check nearby communi
- ty meetups in advance to coordinate with other Trainers.\n\n━━ RAIDS 
- ━━\n▸ Featured Pokémon\nMega Clefable will appear in Super Mega Rai
- ds. After defeating it\, Trainers can encounter Clefable with Mega Level 1
-  unlocked.\n\n▸ Encounter after defeating Mega Clefable\nPokémon: Clefa
- ble\n\n━━ RESEARCH ━━\nTimed Research will be available during the
-  event\, with rewards including one Premium Battle Pass and an encounter w
- ith Metagross.\nThe tasks and other rewards below are expected based on Ch
- andelure Super Mega Raid Day and will be confirmed when the event begins.\
- nComplete the Timed Research tasks and claim their rewards before the rese
- arch expires.\n\n━━ SHINY ━━\nTrainers will have an increased chan
- ce of encountering Shiny Clefable from Super Mega Raids.\nPokémon: Clefab
- le\n\n🔗 https://leekduck.com/events/clefable-super-mega-raid-day-2026/
-URL:https://leekduck.com/events/clefable-super-mega-raid-day-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:super-mega-raid-day-november-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
-SUMMARY:Super Mega Raid Day
-DTSTART;TZID=Europe/Lisbon:20261128T140000
-DTEND;TZID=Europe/Lisbon:20261128T170000
-DESCRIPTION:The Super Mega Raid Day event will take place on November 28\, 
- 2026 from 2 pm to 5 pm. Stay tuned for more details.\n\n🔗 https://leekd
- uck.com/events/super-mega-raid-day-november-2026/
-URL:https://leekduck.com/events/super-mega-raid-day-november-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:max-mondays-2026-11-30@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Cryogonal during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261130T060000
 DTEND;TZID=Europe/Lisbon:20261130T210000
@@ -579,7 +505,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GO Pass: December
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20270105T100000
@@ -626,7 +552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Season: Daydream Destinations
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20270301T100000
@@ -699,7 +625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tropical-paradise-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Tropical Paradise
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20261207T200000
@@ -783,7 +709,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-1@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20261201T210000Z
@@ -805,7 +731,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Shadow Dialga in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20270105T220000
@@ -821,7 +747,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-slowbro-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Slowbro in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20261208T220000
@@ -836,7 +762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:regidrago-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Regidrago in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20261208T220000
@@ -854,7 +780,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261202@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Regidrago Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261202T180000
 DTEND;TZID=Europe/Lisbon:20261202T190000
@@ -866,7 +792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-03@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Wimpod Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261203T180000
 DTEND;TZID=Europe/Lisbon:20261203T190000
@@ -881,7 +807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Gigantamax Inteleon Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20261205T140000
 DTEND;TZID=Europe/Lisbon:20261205T170000
@@ -929,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20261205T140000
 DTEND;TZID=Europe/Lisbon:20261205T170000
@@ -941,7 +867,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-07@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Deino during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261207T060000
 DTEND;TZID=Europe/Lisbon:20261207T210000
@@ -959,7 +885,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon Champions Celebration Event 2026
 DTSTART;TZID=Europe/Lisbon:20261208T100000
 DTEND;TZID=Europe/Lisbon:20261214T200000
@@ -1036,7 +962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:unannounced-event-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Unannounced Event
 DTSTART;TZID=Europe/Lisbon:20261208T100000
 DTEND;TZID=Europe/Lisbon:20261214T200000
@@ -1049,7 +975,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition and Mountain Cup: Great League Edit
  ion
 DTSTART:20261208T210000Z
@@ -1068,7 +994,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Gengar in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1084,7 +1010,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@pokemon
  -go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1112,7 +1038,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unannounced-pokemon-in-5-star-raid-battles-december-2026@pokemon-go-cal
  endar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Unannounced Pokémon in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1128,7 +1054,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261209@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, Regie
  leki\, and Regidrago Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261209T180000
@@ -1143,7 +1069,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-10@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Starly Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261210T180000
 DTEND;TZID=Europe/Lisbon:20261210T190000
@@ -1158,7 +1084,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Minior Showers: Geminids 2026
 DTSTART;TZID=Europe/Lisbon:20261211T170000
 DTEND;TZID=Europe/Lisbon:20261216T235900
@@ -1198,7 +1124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:december-communityday2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:December Community Day 2026
 DTSTART;TZID=Europe/Lisbon:20261212T140000
 DTEND;TZID=Europe/Lisbon:20261213T170000
@@ -1294,7 +1220,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Eevee during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261214T060000
 DTEND;TZID=Europe/Lisbon:20261214T210000
@@ -1312,7 +1238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Earn XP Every Day
 DTSTART;TZID=Europe/Lisbon:20261215T100000
 DTEND;TZID=Europe/Lisbon:20270103T100000
@@ -1326,7 +1252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
 DTSTART;TZID=Europe/Lisbon:20261215T100000
 DTEND;TZID=Europe/Lisbon:20261221T200000
@@ -1353,7 +1279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-l
  eague-edition@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Ultra League: Mega Edition and Holiday Cup: Great League Editi
  on
 DTSTART:20261215T210000Z
@@ -1373,7 +1299,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Ho-Oh in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261216T060000
 DTEND;TZID=Europe/Lisbon:20261222T220000
@@ -1390,7 +1316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Skarmory in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261216T060000
 DTEND;TZID=Europe/Lisbon:20261222T220000
@@ -1406,7 +1332,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Ho-Oh Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261216T180000
 DTEND;TZID=Europe/Lisbon:20261216T190000
@@ -1418,7 +1344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Bergmite Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261217T180000
 DTEND;TZID=Europe/Lisbon:20261217T190000
@@ -1433,7 +1359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Clone Special Raid Day
 DTSTART;TZID=Europe/Lisbon:20261219T000000
 DTEND;TZID=Europe/Lisbon:20261219T235900
@@ -1474,7 +1400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Raid Day
 DTSTART;TZID=Europe/Lisbon:20261219T140000
 DTEND;TZID=Europe/Lisbon:20261219T170000
@@ -1486,7 +1412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Alolan Sandshrew during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261221T060000
 DTEND;TZID=Europe/Lisbon:20261221T210000
@@ -1504,7 +1430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Winter Holiday 2026
 DTSTART;TZID=Europe/Lisbon:20261222T100000
 DTEND;TZID=Europe/Lisbon:20261228T200000
@@ -1593,7 +1519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Master League: Mega Edition and Holiday Cup: Great League Edit
  ion
 DTSTART:20261222T210000Z
@@ -1614,7 +1540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Lugia in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261223T060000
 DTEND;TZID=Europe/Lisbon:20261229T220000
@@ -1631,7 +1557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Glalie in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261223T060000
 DTEND;TZID=Europe/Lisbon:20261229T220000
@@ -1646,7 +1572,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Lugia Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261223T180000
 DTEND;TZID=Europe/Lisbon:20261223T190000
@@ -1658,7 +1584,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Delibird Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261224T180000
 DTEND;TZID=Europe/Lisbon:20261224T190000
@@ -1673,7 +1599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-gift-timed-research@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Holiday Gift Timed Research
 DTSTART;TZID=Europe/Lisbon:20261225T000000
 DTEND;TZID=Europe/Lisbon:20261228T200000
@@ -1688,7 +1614,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Chingling Hatch Day
 DTSTART;TZID=Europe/Lisbon:20261226T110000
 DTEND;TZID=Europe/Lisbon:20261226T170000
@@ -1720,7 +1646,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hatch-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Hatch Day
 DTSTART;TZID=Europe/Lisbon:20261226T110000
 DTEND;TZID=Europe/Lisbon:20261226T170000
@@ -1732,7 +1658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Magikarp during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261228T060000
 DTEND;TZID=Europe/Lisbon:20261228T210000
@@ -1750,7 +1676,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:New Year's 2027
 DTSTART;TZID=Europe/Lisbon:20261229T100000
 DTEND;TZID=Europe/Lisbon:20270104T200000
@@ -1766,35 +1692,42 @@ DESCRIPTION:Celebrate the start of 2027 with Pokémon GO’s New Year’s e
  es increases from 45 to 55.\nTrade a Pokémon that has been in a Trainer
  ’s Pokémon storage since 2021 or earlier\, and it’s guaranteed to bec
  ome a Lucky Pokémon until the limit is reached!\n\n▸ Explore with Decor
- \nFestive fireworks will light up the skies during the event.\n\n━━ EG
- GS ━━\nThe following Pokémon will hatch from 2 km Eggs.\nPokémon: Pi
- chu\, Cleffa\, Igglybuff\, Togepi\, Tyrogue\, Smoochum\, Elekid\, Magby\, 
- Azurill\, Wynaut\, Budew\, Chingling\, Bonsly\, Happiny\, Munchlax\, Riolu
- \, Mantyke\, Toxel\n\n━━ RAIDS ━━\nThe following Pokémon will app
- ear in raids.\n\n▸ In 1-star Raids\nPokémon: Party Top Hat Pikachu\, Ri
- bbon Jigglypuff\, New Years Hat Hoothoot\n\n━━ RESEARCH ━━\n▸ Br
- anching Timed Research\nChoose one of three paths. Your choice determines 
- some of the tasks and which Pokémon you can encounter as rewards. Rewards
-  also include XP\, Stardust\, Rare Candy\, and Rare Candy XL.\n\n▸ Throw
-  Curveballs\nEncounters with Abra\, Galarian Mr. Mime\, and more.\nPokémo
- n: Abra\, Galarian Mr. Mime\n\n▸ Spin PokéStops\nEncounters with Aipom\
- , Gardevoir\, and more.\nPokémon: Aipom\, Gardevoir\n\n▸ Use Berries to
-  Catch Pokémon\nEncounters with Mamoswine\, Popplio\, and more.\nPokémon
- : Mamoswine\, Popplio\n\n▸ Field Research Task Rewards\nEvent-themed Fie
- ld Research tasks will be available. Complete them to earn 2\,027 Stardust
-  or encounters with Abra\, Aipom\, and Popplio. Task details have not been
-  announced yet.\n• ??? → Stardust ×2027\n• ??? → Abra\, Aipom\, P
- opplio\n\n━━ SHINY ━━\nThere will be an increased chance to encoun
- ter Shiny Abra\, Shiny Aipom\, and Shiny Popplio from Field Research and T
- imed Research during the event!\nPokémon: Abra\, Aipom\, Popplio\n\n🔗 
- https://leekduck.com/events/new-years-2027/
+ \nFestive fireworks will light up the skies during the event.\n\n▸ Insta
+ ll as App\nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd 
+ Leek Duck to your Home Screen to open it like an app\, one tap away.\n\n
+ ━━ EGGS ━━\nThe following Pokémon will hatch from 2 km Eggs.\nPok
+ émon: Pichu\, Cleffa\, Igglybuff\, Togepi\, Tyrogue\, Smoochum\, Elekid\,
+  Magby\, Azurill\, Wynaut\, Budew\, Chingling\, Bonsly\, Happiny\, Munchla
+ x\, Riolu\, Mantyke\, Toxel\n\n━━ RAIDS ━━\nThe following Pokémon
+  will appear in raids.\n\n▸ In 1-star Raids\nPokémon: Party Top Hat Pik
+ achu\n100% IV CP\nPokémon: Ribbon Jigglypuff\n100% IV CP\nPokémon: New Y
+ ears Hat Hoothoot\n100% IV CP\n\n━━ RESEARCH ━━\n▸ Branching Tim
+ ed Research\nChoose one of three paths. Your choice determines some of the
+  tasks and which Pokémon you can encounter as rewards. Rewards also inclu
+ de XP\, Stardust\, Rare Candy\, and Rare Candy XL.\n\n▸ Choose AbraThrow
+  Curveballs\nEncounters with Abra\, Medicham\, Delphox\, Grumpig\, and Gal
+ arian Mr. Mime.\nPokémon: Abra\, Medicham\, Delphox\, Grumpig\, Galarian 
+ Mr. Mime\n\n▸ Choose AipomSpin PokéStops\nEncounters with Aipom\, Macha
+ mp\, Alolan Marowak\, Emolga\, and Gardevoir.\nPokémon: Aipom\, Machamp\,
+  Alolan Marowak\, Emolga\, Gardevoir\n\n▸ Choose PopplioUse Berries to C
+ atch Pokémon\nEncounters with Popplio\, Donphan\, Girafarig\, Pyroar\, an
+ d Mamoswine.\nPokémon: Popplio\, Donphan\, Girafarig\, Pyroar\, Mamoswine
+ \n\n▸ Field Research Task Rewards\nEvent-themed Field Research tasks wil
+ l be available. Complete them to earn 2\,027 Stardust or encounters with A
+ bra\, Aipom\, and Popplio.\n• Catch 27 Pokémon → Stardust ×2027\n•
+  Make 5 Curveball Throws → Abra\n• Spin 5 PokéStops or Gyms → Aipom
+ \n• Use 5 Berries to help catch Pokémon → Popplio\n\n━━ SHINY ━
+ ━\nThere will be an increased chance to encounter Shiny Abra\, Shiny Aip
+ om\, and Shiny Popplio from Field Research and Timed Research during the e
+ vent!\nPokémon: Abra\, Kadabra\, Alakazam\, Aipom\, Ambipom\, Popplio\, B
+ rionne\, Primarina\n\n🔗 https://leekduck.com/events/new-years-2027/
 URL:https://leekduck.com/events/new-years-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-2@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20261229T210000Z
@@ -1816,7 +1749,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Falinks in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261230T060000
 DTEND;TZID=Europe/Lisbon:20270105T220000
@@ -1832,7 +1765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
   Battles
 DTSTART;TZID=Europe/Lisbon:20261230T060000
@@ -1855,7 +1788,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
   (Therian Forme) Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261230T180000
@@ -1869,7 +1802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Plusle and Minun Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261231T180000
 DTEND;TZID=Europe/Lisbon:20261231T190000
@@ -1884,7 +1817,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Treecko Community Day Classic
 DTSTART;TZID=Europe/Lisbon:20270102T140000
 DTEND;TZID=Europe/Lisbon:20270102T170000
@@ -1929,7 +1862,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Roggenrola during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270104T060000
 DTEND;TZID=Europe/Lisbon:20270104T210000
@@ -1945,7 +1878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Winter Marathon: Warming Up
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 DTEND;TZID=Europe/Lisbon:20270111T200000
@@ -1997,7 +1930,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GO Pass: January
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 DTEND;TZID=Europe/Lisbon:20270202T100000
@@ -2040,7 +1973,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition and Fighting Cup: Great League Edit
  ion
 DTSTART:20270105T210000Z
@@ -2060,7 +1993,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Latios in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270106T060000
 DTEND;TZID=Europe/Lisbon:20270112T220000
@@ -2076,7 +2009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Shadow Palkia in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20270106T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
@@ -2089,7 +2022,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Latios Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270106T180000
 DTEND;TZID=Europe/Lisbon:20270106T190000
@@ -2102,7 +2035,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Machop Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270107T180000
 DTEND;TZID=Europe/Lisbon:20270107T190000
@@ -2115,7 +2048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:froslass-super-mega-raid-day-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Froslass Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270109T140000
 DTEND;TZID=Europe/Lisbon:20270109T170000
@@ -2178,7 +2111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270109T140000
 DTEND;TZID=Europe/Lisbon:20270109T170000
@@ -2190,7 +2123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Slowpoke during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270111T060000
 DTEND;TZID=Europe/Lisbon:20270111T210000
@@ -2206,7 +2139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 12\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 DTEND;TZID=Europe/Lisbon:20270118T200000
@@ -2230,7 +2163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-le
  ague-edition@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Ultra League: Mega Edition and Jungle Cup: Great League Editio
  n
 DTSTART:20270112T210000Z
@@ -2250,7 +2183,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Latias in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270113T060000
 DTEND;TZID=Europe/Lisbon:20270119T220000
@@ -2266,7 +2199,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Latias Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270113T180000
 DTEND;TZID=Europe/Lisbon:20270113T190000
@@ -2279,7 +2212,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Shroomish Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270114T180000
 DTEND;TZID=Europe/Lisbon:20270114T190000
@@ -2292,7 +2225,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Charcadet Community Day
 DTSTART;TZID=Europe/Lisbon:20270116T140000
 DTEND;TZID=Europe/Lisbon:20270116T170000
@@ -2345,7 +2278,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270117T140000
 DTEND;TZID=Europe/Lisbon:20270117T170000
@@ -2376,7 +2309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Mareanie during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270118T060000
 DTEND;TZID=Europe/Lisbon:20270118T210000
@@ -2392,7 +2325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Gone Fishing
 DTSTART;TZID=Europe/Lisbon:20270119T100000
 DTEND;TZID=Europe/Lisbon:20270125T200000
@@ -2464,7 +2397,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league@poke
  mon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Master League: Mega Edition and Master League
 DTSTART:20270119T210000Z
 DTEND:20270126T210000Z
@@ -2481,7 +2414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Mawile in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270120T060000
 DTEND;TZID=Europe/Lisbon:20270126T220000
@@ -2497,7 +2430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027@pokemon-go-cal
  endar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20270120T060000
 DTEND;TZID=Europe/Lisbon:20270126T220000
@@ -2516,7 +2449,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270120T180000
 DTEND;TZID=Europe/Lisbon:20270120T190000
@@ -2529,7 +2462,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270121T180000
 DTEND;TZID=Europe/Lisbon:20270121T190000
@@ -2543,7 +2476,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-toxtricity-max-battle-day-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Gigantamax Toxtricity Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270123T140000
 DTEND;TZID=Europe/Lisbon:20270123T170000
@@ -2589,7 +2522,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270123T140000
 DTEND;TZID=Europe/Lisbon:20270123T170000
@@ -2601,7 +2534,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Dynamax Trapinch during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270125T060000
 DTEND;TZID=Europe/Lisbon:20270125T210000
@@ -2617,7 +2550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 26\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270126T100000
 DTEND;TZID=Europe/Lisbon:20270201T200000
@@ -2641,7 +2574,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-3@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20270126T210000Z
@@ -2663,7 +2596,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Mega Steelix in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270127T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
@@ -2678,7 +2611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Reshiram in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20270127T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
@@ -2695,7 +2628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Reshiram Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270127T180000
 DTEND;TZID=Europe/Lisbon:20270127T190000
@@ -2708,7 +2641,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Stunky Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270128T180000
 DTEND;TZID=Europe/Lisbon:20270128T190000
@@ -2721,7 +2654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270130T140000
 DTEND;TZID=Europe/Lisbon:20270130T170000
@@ -2734,7 +2667,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league@pokem
  on-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition and Master League
 DTSTART:20270202T210000Z
 DTEND:20270209T210000Z
@@ -2750,7 +2683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:February Community Day
 DTSTART;TZID=Europe/Lisbon:20270206T140000
 DTEND;TZID=Europe/Lisbon:20270206T170000
@@ -2763,7 +2696,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-leag
  ue-edition_2027-go-euic-cup@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Ultra League: Mega Edition\, Love Cup: Great League Edition\, 
  and 2027 GO EUIC Cup
 DTSTART:20270209T210000Z
@@ -2790,7 +2723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Raid Day
 DTSTART;TZID=Europe/Lisbon:20270213T140000
 DTEND;TZID=Europe/Lisbon:20270213T170000
@@ -2802,7 +2735,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Choose Your Path: Daydream Destinations (February 16\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270216T100000
 DTEND;TZID=Europe/Lisbon:20270221T200000
@@ -2826,7 +2759,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-gre
  at-league-edition_2027-go-euic-cup@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Master League: Mega Edition\, Mega Catch Cup: Great League Edi
  tion\, and 2027 GO EUIC Cup
 DTSTART:20270216T210000Z
@@ -2857,7 +2790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
@@ -2951,7 +2884,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
@@ -2990,7 +2923,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
@@ -3084,7 +3017,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
@@ -3134,7 +3067,7 @@ BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition_mega-catch-cup-great-league-edition@poke
  mon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, Mast
  er League: Mega Edition\, and Mega Catch Cup: Great League Edition
 DTSTART:20270223T210000Z
@@ -3163,7 +3096,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 DTSTART;TZID=Europe/Lisbon:20270227T100000
 DTEND;TZID=Europe/Lisbon:20270228T180000
@@ -3258,7 +3191,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
 DTSTART;TZID=Europe/Lisbon:20270503T170000
 DTEND;TZID=Europe/Lisbon:20270508T235900
@@ -3302,7 +3235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
 DTSTART;TZID=Europe/Lisbon:20270728T170000
 DTEND;TZID=Europe/Lisbon:20270802T235900
@@ -3348,7 +3281,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20261227T194532Z
+DTSTAMP:20261229T001111Z
 SUMMARY:Minior Showers: Perseids 2027
 DTSTART;TZID=Europe/Lisbon:20270810T170000
 DTEND;TZID=Europe/Lisbon:20270815T235900
