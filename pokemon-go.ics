@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-tuesday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Showcase Tuesday (daily bonus)
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
@@ -44,7 +44,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:season-24-twilight-trails@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Season: Twilight Trails
 DTSTART;TZID=Europe/Lisbon:20260908T100000
 DTEND;TZID=Europe/Lisbon:20261201T100000
@@ -111,7 +111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-wednesday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Wednesday: Raid Hour (daily bonus)
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
@@ -128,7 +128,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-thursday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GO Battle Thursdays and Spotlight Hour (daily bonus)
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
@@ -143,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-friday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Friendship Friday (daily bonus)
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
@@ -160,7 +160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-sunday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Scenic Sunday (daily bonus)
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
@@ -178,7 +178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daily-season-24-twilight-trails-monday@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Max Monday (daily bonus)
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
@@ -197,35 +197,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:adidas × Pokémon Timed Research
 DTSTART;TZID=Europe/Lisbon:20260925T100000
 DTEND;TZID=Europe/Lisbon:20270115T200000
 DESCRIPTION:Celebrate the adidas × Pokémon collection with Timed Research
   at participating adidas and retail stores worldwide!\nResearch is availab
  le starting September 25\, 2026\, at 10:00 a.m. local time\, through Janua
- ry 15\, 2027\, at 8:00 p.m. local time.\n\n━━ FEATURES ━━\n▸ Par
- ticipating adidas Store Locations\nVisit a participating location and open
-  Pokémon GO to receive the research.\nSearch for a store\, mall\, or city
-  in the store name\, or use your location to explore nearby stores. Select
-  Gyms or PokéStops to filter the map.\nThe interactive map will load when
-  it is near the screen.\nOpen the official map\n\n▸ adidas Shoes\nComple
- te your outfit! Trainers worldwide can redeem offer code ADIDASxPOKEMON th
- rough the Pokémon GO Web Store to get a pair of adidas shoes for their av
- atar.\nThis offer code can be redeemed until Friday\, January 15\, 2027.\n
- \n━━ RESEARCH ━━\nThis Timed Research has three pages. Complete th
- e tasks to earn adidas avatar items\, Lucario Candy\, Lucario Mega Energy\
- , XP\, Stardust\, and an encounter with Lucario. If you’re lucky\, you m
- ay encounter a Shiny Lucario!\nObtain the research by January 15\, 2027\, 
- at 8:00 p.m. local time. Complete all tasks and claim all rewards before F
- ebruary 13\, 2027\, at 8:00 p.m. local time.\n\n🔗 https://leekduck.com/
- events/pokemon-x-adidas-2026/
+ ry 15\, 2027\, at 8:00 p.m. local time.\n\n▸ Install as App\nAdd Leek Du
+ ck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home
+  Screen to open it like an app\, one tap away.\n\n━━ FEATURES ━━\n
+ ▸ Participating adidas Store Locations\nVisit a participating location a
+ nd open Pokémon GO to receive the research.\nSearch for a store\, mall\, 
+ or city in the store name\, or use your location to explore nearby stores.
+  Select Gyms or PokéStops to filter the map.\nThe interactive map will lo
+ ad when it is near the screen.\nOpen the official map\n\n▸ adidas Shoes\
+ nComplete your outfit! Trainers worldwide can redeem offer code ADIDASxPOK
+ EMON through the Pokémon GO Web Store to get a pair of adidas shoes for t
+ heir avatar.\nThis offer code can be redeemed until Friday\, January 15\, 
+ 2027.\n\n━━ RESEARCH ━━\nThis Timed Research has three pages. Comp
+ lete the tasks to earn adidas avatar items\, Lucario Candy\, Lucario Mega 
+ Energy\, XP\, Stardust\, and an encounter with Lucario. If you’re lucky\
+ , you may encounter a Shiny Lucario!\nObtain the research by January 15\, 
+ 2027\, at 8:00 p.m. local time. Complete all tasks and claim all rewards b
+ efore February 13\, 2027\, at 8:00 p.m. local time.\n\n🔗 https://leekdu
+ ck.com/events/pokemon-x-adidas-2026/
 URL:https://leekduck.com/events/pokemon-x-adidas-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-november-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GO Pass: November
 DTSTART;TZID=Europe/Lisbon:20261103T100000
 DTEND;TZID=Europe/Lisbon:20261201T100000
@@ -272,7 +274,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026@pokemo
  n-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Shadow Tornadus (Incarnate Forme) in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20261116T060000
 DTEND;TZID=Europe/Lisbon:20261201T220000
@@ -288,7 +290,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon GO and Duolingo Timed Research
 DTSTART:20261117T010000Z
 DTEND;TZID=Europe/Lisbon:20261231T235900
@@ -298,41 +300,43 @@ DESCRIPTION:Pokémon GO and Duolingo are teaming up! Do at least one Duolin
   with Pikachu\, Meowth\, Chatot\, and Lucario that have a Special Backgrou
  nd.\nDuo’s Pokémon Party\, the limited-time Duolingo quest\, starts on 
  Tuesday\, November 17\, 2026\, at 10:00 a.m. JST (Monday\, November 16\, a
- t 5:00 p.m. PST).\n\n━━ FEATURES ━━\n▸ Duo’s Pokémon Party\nJ
- oin Duo’s Pokémon Party\, a limited-time quest\, on the latest version 
- of the Duolingo app. Do a lesson in any course to earn your first reward\,
-  then earn a new reward each day that you do at least one lesson. Rewards 
- include up to four Pokémon suits for your Duolingo avatar and an offer co
- de for Timed Research in Pokémon GO.\n• Starts: Tuesday\, November 17\,
-  2026\, at 10:00 a.m. JST (Monday\, November 16\, at 5:00 p.m. PST)\n• J
- oin by: Monday\, December 21\, 2026\, at 11:59 p.m. local time\n• Finish
-  the quest and claim rewards by: Tuesday\, December 29\, 2026\, at 11:59 p
- .m. local time\n\n▸ How to Get the Timed Research\n• Join Duo’s Pok
- émon Party in Duolingo by December 21.\n• Do at least one lesson a day 
- on seven different days by December 29.\n• Redeem your offer code in the
-  Pokémon GO Web Store.\nOffer codes are unique to each Duolingo learner\,
-  so there is no shared code to redeem.\n\n▸ Language Tag\nSome Pokémon 
- from this Timed Research will have a new language tag on their summary pag
- e. Tap the tag to see the Pokémon’s name in other languages.\n\n━━ 
- RESEARCH ━━\nPractice a new language with Professor Willow while you c
- omplete Pokémon GO tasks. Choose a language\, and the research tasks will
-  appear in that language. Look out for Professor Willow’s hints if you g
- et stuck on a task!\nComplete tasks to earn XP\, Stardust\, and encounters
-  with the following Pokémon that have a Special Background.\nPokémon: Pi
- kachu\, Meowth\, Chatot\, Lucario\n\n▸ Choose a Path\nAfter you claim th
- e rewards from step 1\, choose a language path: English\, Chinese (Traditi
- onal)\, Hindi\, Spanish (Latin America)\, Spanish (Europe)\, French\, Port
- uguese (Brazil)\, Indonesian\, Russian\, German\, Japanese\, Turkish\, Kor
- ean\, Thai\, or Italian. The tasks for the rest of the research will appea
- r in that language. You can choose only one path\, and you’ll stay on it
-  until the end of the research.\n\n🔗 https://leekduck.com/events/duolin
- go-timed-research-2026/
+ t 5:00 p.m. PST).\n\n▸ Install as App\nAdd Leek Duck to your home screen
+ .\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to open it lik
+ e an app\, one tap away.\n\n━━ FEATURES ━━\n▸ Duo’s Pokémon P
+ arty\nJoin Duo’s Pokémon Party\, a limited-time quest\, on the latest v
+ ersion of the Duolingo app. Do a lesson in any course to earn your first r
+ eward\, then earn a new reward each day that you do at least one lesson. R
+ ewards include up to four Pokémon suits for your Duolingo avatar and an o
+ ffer code for Timed Research in Pokémon GO.\n• Starts: Tuesday\, Novemb
+ er 17\, 2026\, at 10:00 a.m. JST (Monday\, November 16\, at 5:00 p.m. PST)
+ \n• Join by: Monday\, December 21\, 2026\, at 11:59 p.m. local time\n•
+  Finish the quest and claim rewards by: Tuesday\, December 29\, 2026\, at 
+ 11:59 p.m. local time\n\n▸ How to Get the Timed Research\n• Join Duo
+ ’s Pokémon Party in Duolingo by December 21.\n• Do at least one lesso
+ n a day on seven different days by December 29.\n• Redeem your offer cod
+ e in the Pokémon GO Web Store.\nOffer codes are unique to each Duolingo l
+ earner\, so there is no shared code to redeem.\n\n▸ Language Tag\nSome P
+ okémon from this Timed Research will have a new language tag on their sum
+ mary page. Tap the tag to see the Pokémon’s name in other languages.\n\
+ n━━ RESEARCH ━━\nPractice a new language with Professor Willow whi
+ le you complete Pokémon GO tasks. Choose a language\, and the research ta
+ sks will appear in that language. Look out for Professor Willow’s hints 
+ if you get stuck on a task!\nComplete tasks to earn XP\, Stardust\, and en
+ counters with the following Pokémon that have a Special Background.\nPok
+ émon: Pikachu\, Meowth\, Chatot\, Lucario\n\n▸ Choose a Path\nAfter you
+  claim the rewards from step 1\, choose a language path: English\, Chinese
+  (Traditional)\, Hindi\, Spanish (Latin America)\, Spanish (Europe)\, Fren
+ ch\, Portuguese (Brazil)\, Indonesian\, Russian\, German\, Japanese\, Turk
+ ish\, Korean\, Thai\, or Italian. The tasks for the rest of the research w
+ ill appear in that language. You can choose only one path\, and you’ll s
+ tay on it until the end of the research.\n\n🔗 https://leekduck.com/even
+ ts/duolingo-timed-research-2026/
 URL:https://leekduck.com/events/duolingo-timed-research-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:twilight-wishes-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Twilight Wishes
 DTSTART;TZID=Europe/Lisbon:20261124T100000
 DTEND;TZID=Europe/Lisbon:20261130T200000
@@ -426,7 +430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition@p
  okemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Master League and Mega Catch Cup: Great League Edition
 DTSTART:20261124T210000Z
 DTEND:20261201T210000Z
@@ -448,7 +452,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-novemb
  er-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Deoxys (Normal\, Defense\, Attack\, and Speed Formes) in 5-star Rai
  d Battles
 DTSTART;TZID=Europe/Lisbon:20261125T060000
@@ -471,7 +475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-metagross-in-mega-raids-november-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Metagross in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261125T060000
 DTEND;TZID=Europe/Lisbon:20261201T220000
@@ -487,7 +491,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-11-30@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Cryogonal during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261130T060000
 DTEND;TZID=Europe/Lisbon:20261130T210000
@@ -505,54 +509,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GO Pass: December
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20270105T100000
 DESCRIPTION:Encounter Kyurem and hatch Eggs with the Timed Incubator in GO 
  Pass: December!\nThe GO Pass and GO Pass Deluxe for December will be avail
  able from December 1\, 2026 at 10:00 am to January 5\, 2027 at 10:00 am lo
- cal time.\n\n━━ FEATURES ━━\n▸ GO Pass and GO Pass Deluxe\nTrain
- ers will automatically receive GO Pass: December on Tuesday\, December 1\,
-  at 10:00 a.m. local time. You can collect GO Points and rank up to get ad
- ditional rewards through Tuesday\, January 5\, 2027\, at 10:00 a.m. local 
- time.\nAdditionally\, from Saturday\, January 2\, 2027\, at 12:00 a.m. to 
- Sunday\, January 3\, 2027\, at 11:59 p.m. local time\, there’s no daily 
- limit for how many GO Points you can earn!\nFor US$7.99*\, Trainers can up
- grade to the GO Pass Deluxe\, a paid version of the GO Pass that offers up
- graded rewards and faster progression.\nFor US$9.99*\, Trainers can upgrad
- e to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO Po
- ints to reach Rank 11.\nWhile progressing through the GO Pass Deluxe\, you
- ’ll be able to claim all of the rewards from both the free GO Pass and G
- O Pass Deluxe. You can upgrade to a GO Pass Deluxe at any time and still c
- ollect rewards from previously unlocked ranks.\nRewards unlocked in the GO
-  Pass will expire on Thursday\, January 7\, 2027\, at 10:00 a.m. local tim
- e\, so be sure to claim your rewards before they’re gone!\n\n▸ Feature
- d Pokémon and Rewards\nComplete Pass Tasks to rank up your GO Pass to ear
- n the following rewards.\n• Encounter with Kyurem*\n• Rare Candy XL\n
- • Premium Battle Pass\n• Lucky Egg\n• And even more goodies!\nTraine
- rs who upgrade to the GO Pass Deluxe can also earn the following rewards.\
- n• One Timed Incubator\n• One Super Incubator\n• Additional encounte
- rs with even more Pokémon!\n• And even more goodies!\n\n▸ Major Miles
- tone Bonuses\nReach Major Milestones on your GO Pass to unlock the followi
- ng bonuses.\n\n▸ Tier 1 – Rank 1\n• 1.5× XP from increasing Friends
- hip levels\n• 2× Friendship bonus damage in raids\n\n▸ Tier 2 – Ran
- k 25\n• Open up to 40 Gifts per day\n• Receive up to 125 Gifts per day
-  from spinning PokéStop and Gym Photo Discs\n• Hold 10 more Gifts in yo
- ur Item Bag\n\n▸ Tier 3 – Rank 50\n• 2× Daily Adventure Incense dur
- ation\n\n▸ Tier 4 – Rank 75\n• Increased XP and Stardust from hatchi
- ng Eggs\n…\n\n━━ GO PASS ━━\nEarn points to increase your rank a
- nd unlock rewards. You can earn points by completing Pass Tasks. Any rewar
- ds you earn for completing a Pass Task will be awarded as soon as you fini
- sh the task.\n\n▸ GO Pass: December\nEncounter Kyurem and earn a Timed I
- ncubator!\n• Win a raid100 PTS\n• Hatch an Egg40 PTS\n• Catch a Pok
- émon5 PTS\n\n🔗 https://leekduck.com/events/go-pass-december-2026/
+ cal time.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸
+  Install the App\nAdd Leek Duck to your Home Screen to open it like an app
+ \, one tap away.\n\n━━ FEATURES ━━\n▸ GO Pass and GO Pass Deluxe
+ \nTrainers will automatically receive GO Pass: December on Tuesday\, Decem
+ ber 1\, at 10:00 a.m. local time. You can collect GO Points and rank up to
+  get additional rewards through Tuesday\, January 5\, 2027\, at 10:00 a.m.
+  local time.\nAdditionally\, from Saturday\, January 2\, 2027\, at 12:00 a
+ .m. to Sunday\, January 3\, 2027\, at 11:59 p.m. local time\, there’s no
+  daily limit for how many GO Points you can earn!\nFor US$7.99*\, Trainers
+  can upgrade to the GO Pass Deluxe\, a paid version of the GO Pass that of
+ fers upgraded rewards and faster progression.\nFor US$9.99*\, Trainers can
+  upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn enoug
+ h GO Points to reach Rank 11.\nWhile progressing through the GO Pass Delux
+ e\, you’ll be able to claim all of the rewards from both the free GO Pas
+ s and GO Pass Deluxe. You can upgrade to a GO Pass Deluxe at any time and 
+ still collect rewards from previously unlocked ranks.\nRewards unlocked in
+  the GO Pass will expire on Thursday\, January 7\, 2027\, at 10:00 a.m. lo
+ cal time\, so be sure to claim your rewards before they’re gone!\n\n▸ 
+ Featured Pokémon and Rewards\nComplete Pass Tasks to rank up your GO Pass
+  to earn the following rewards.\n• Encounter with Kyurem*\n• Rare Cand
+ y XL\n• Premium Battle Pass\n• Lucky Egg\n• And even more goodies!\n
+ Trainers who upgrade to the GO Pass Deluxe can also earn the following rew
+ ards.\n• One Timed Incubator\n• One Super Incubator\n• Additional en
+ counters with even more Pokémon!\n• And even more goodies!\n\n▸ Major
+  Milestone Bonuses\nReach Major Milestones on your GO Pass to unlock the f
+ ollowing bonuses.\n\n▸ Tier 1 – Rank 1\n• 1.5× XP from increasing F
+ riendship levels\n• 2× Friendship bonus damage in raids\n\n▸ Tier 2 
+ – Rank 25\n• Open up to 40 Gifts per day\n• Receive up to 125 Gifts 
+ per day from spinning PokéStop and Gym Photo Discs\n• Hold 10 more Gift
+ s in your Item Bag\n\n▸ Tier 3 – Rank 50\n• 2× Daily Adventure Ince
+ nse duration\n\n▸ Tier 4 – Rank 75\n• Increased XP and Stardust from
+  hatching Eggs\n…\n\n━━ GO PASS ━━\nEarn points to increase your
+  rank and unlock rewards. You can earn points by completing Pass Tasks. An
+ y rewards you earn for completing a Pass Task will be awarded as soon as y
+ ou finish the task.\n\n▸ GO Pass: December\nEncounter Kyurem and earn a 
+ Timed Incubator!\n• Win a raid100 PTS\n• Hatch an Egg40 PTS\n• Catch
+  a Pokémon5 PTS\n\n🔗 https://leekduck.com/events/go-pass-december-2026
+ /
 URL:https://leekduck.com/events/go-pass-december-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Season: Daydream Destinations
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20270301T100000
@@ -562,70 +569,72 @@ DESCRIPTION:Welcome to Pokémon GO: Daydream Destinations!\nIn Pokémon GO\
   may find different Pokémon appearing in your area and hatching from Eggs
  . Make sure to explore during each in-game Season to collect and train as 
  many different Pokémon as you can! You’ll also enjoy special bonuses as
-  you do.\n\n━━ BONUSES ━━\n▸ GO Pass Major Milestone Bonuses\nRe
- ach Major Milestones on your GO Pass to unlock the following bonuses. Once
-  unlocked\, these bonuses will last until the current GO Pass ends!\n\n▸
-  Rank 1\n• Increased XP from going up a Friendship level\n• 2× Friend
- ship bonus damage in raids\n\n▸ Rank 25\n• Increased limits on opening
-  Gifts\, receiving Gifts from PokéStop and Gym Photo Discs\, and storing 
- Gifts\n\n▸ Rank 50\n• 2× Daily Adventure Incense duration\n\n▸ Rank
-  75\n• Increased XP and Stardust from hatching Eggs\n\n━━ FEATURES 
- ━━\n▸ Pokémon GO Tour: Alola\nPokémon GO Tour returns in February 
- 2027 with a trip to the Alola region!\n• Pokémon GO Tour: Alola – Los
-  Angeles — Thursday\, February 19\, to Saturday\, February 21\, 2027\n
- • Pokémon GO Tour: Alola – Kaohsiung — Thursday\, February 19\, to 
- Saturday\, February 21\, 2027\n• Pokémon GO Tour: Alola – Global — 
- Saturday\, February 27\, and Sunday\, February 28\, 2027\nTrainers everywh
- ere can join the global event. A global event ticket\, available on the Po
- kémon GO Web Store\, will grant access to exclusive Special Research\, ad
- ditional bonuses\, and an increased chance to encounter Shiny Pokémon.\nC
- heck out our Los Angeles\, Kaohsiung\, and Global event pages for more det
- ails.\n\n▸ Mega-Evolved Pokémon\nMega Froslass and Mega Drampa will be 
- featured in Raid Day events during Daydream Destinations. Stay tuned for m
- ore details!\n\n▸ Community Days\nMark your calendar! Daydream Destinati
- ons will have Community Day events on the following dates.\n• December 1
- 2–13\, 2026 — December Community Day\n• January 2\, 2027 — January
-  Community Day Classic\n• January 16\, 2027 — January Community Day\n
- • February 6\, 2027 — February Community Day\n\n▸ GO Pass\nGO Pass\,
-  a limited-time progression track\, will be available during Daydream Dest
- inations! Complete Pass Tasks to earn GO Points to increase your rank and 
- earn rewards.\nThe GO Pass Deluxe\, a paid version of the GO Pass\, will b
- e available for Trainers looking for upgraded rewards and faster progressi
- on.\n\n▸ GO Battle League\nThe GO Battle League continues during Daydrea
- m Destinations\, featuring the 2027 Europe International Championships Cup
- \, the Holiday Cup\, the Love Cup\, and more!\n\n▸ Research Breakthrough
- \nComplete Field Research to unlock Research Breakthrough encounters with 
- one of a variety of Season-themed Pokémon. Discover where your path leads
-  you each week!\n\n━━ MAX BATTLES ━━\n▸ Dynamax Pokémon\nDynama
- x Alolan Sandshrew\, Dynamax Slowpoke\, Dynamax Corphish\, and more will m
- ake their way into Max Battles throughout the Season. Keep an eye out for 
- new Dynamax Pokémon at Power Spots!\nPokémon: Alolan Sandshrew\, Slowpok
- e\, Corphish\n\n▸ Gigantamax Pokémon\nGigantamax Inteleon and Gigantama
- x Toxtricity (Amped Form and Low Key Form) will be featured in Max Battle 
- Days during Daydream Destinations. Stay tuned for more details!\nPokémon:
-  Gigantamax Inteleon\, Gigantamax Toxtricity\n\n━━ EGGS ━━\nHere a
- re the Pokémon hatching from Eggs this season.\nThe Adventure Sync lists 
- include only Pokémon revealed in the season announcement and are incomple
- te. See the Eggs page for confirmed rarity tiers.\n\n▸ In 2 km Eggs\nPok
- émon: Vulpix\, Elekid\, Magby\, Azurill\, Swablu\, Larvesta\, Yamper\n\n
- ▸ In 5 km Eggs\nPokémon: Lickitung\, Munchlax\, Larvesta\, Snom\, Indee
- dee (Male)\, Indeedee (Female)\, Flittle\n\n▸ In 5 km Eggs from Adventur
- e Sync Rewards\nPokémon: Tyrogue\, Happiny\, Maschiff\n\n▸ In 7 km Eggs
-  From Friend Gifts\nPokémon: Alolan Diglett\, Galarian Meowth\, Alolan Ge
- odude\, Galarian Corsola\, Galarian Zigzagoon\, Galarian Darumaka\, Galari
- an Stunfisk\n\n▸ In 7 km Eggs From Route Rewards\nThis type of Egg is ob
- tained from Mateo’s Gift Exchange at the end of a Route.\nPokémon: Hisu
- ian Growlithe\, Galarian Slowpoke\, Hisuian Sneasel\, Galarian Corsola\, B
- asculin (White Striped)\n\n▸ In 10 km Eggs\nPokémon: Dratini\, Larvesta
- \, Honedge\, Goomy\, Charcadet\, Tinkatink\n\n▸ In 10 km Eggs from Adven
- ture Sync Rewards\nPokémon: Gible\, Drampa\, Frigibax\n\n🔗 https://lee
- kduck.com/events/season-25-daydream-destinations/
+  you do.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ 
+ Install the App\nAdd Leek Duck to your Home Screen to open it like an app\
+ , one tap away.\n\n━━ BONUSES ━━\n▸ GO Pass Major Milestone Bonu
+ ses\nReach Major Milestones on your GO Pass to unlock the following bonuse
+ s. Once unlocked\, these bonuses will last until the current GO Pass ends!
+ \n\n▸ Rank 1\n• Increased XP from going up a Friendship level\n• 2×
+  Friendship bonus damage in raids\n\n▸ Rank 25\n• Increased limits on 
+ opening Gifts\, receiving Gifts from PokéStop and Gym Photo Discs\, and s
+ toring Gifts\n\n▸ Rank 50\n• 2× Daily Adventure Incense duration\n\n
+ ▸ Rank 75\n• Increased XP and Stardust from hatching Eggs\n\n━━ FE
+ ATURES ━━\n▸ Pokémon GO Tour: Alola\nPokémon GO Tour returns in Fe
+ bruary 2027 with a trip to the Alola region!\n• Pokémon GO Tour: Alola 
+ – Los Angeles — Thursday\, February 19\, to Saturday\, February 21\, 2
+ 027\n• Pokémon GO Tour: Alola – Kaohsiung — Thursday\, February 19\
+ , to Saturday\, February 21\, 2027\n• Pokémon GO Tour: Alola – Global
+  — Saturday\, February 27\, and Sunday\, February 28\, 2027\nTrainers ev
+ erywhere can join the global event. A global event ticket\, available on t
+ he Pokémon GO Web Store\, will grant access to exclusive Special Research
+ \, additional bonuses\, and an increased chance to encounter Shiny Pokémo
+ n.\nCheck out our Los Angeles\, Kaohsiung\, and Global event pages for mor
+ e details.\n\n▸ Mega-Evolved Pokémon\nMega Froslass and Mega Drampa wil
+ l be featured in Raid Day events during Daydream Destinations. Stay tuned 
+ for more details!\n\n▸ Community Days\nMark your calendar! Daydream Dest
+ inations will have Community Day events on the following dates.\n• Decem
+ ber 12–13\, 2026 — December Community Day\n• January 2\, 2027 — Ja
+ nuary Community Day Classic\n• January 16\, 2027 — January Community D
+ ay\n• February 6\, 2027 — February Community Day\n\n▸ GO Pass\nGO Pa
+ ss\, a limited-time progression track\, will be available during Daydream 
+ Destinations! Complete Pass Tasks to earn GO Points to increase your rank 
+ and earn rewards.\nThe GO Pass Deluxe\, a paid version of the GO Pass\, wi
+ ll be available for Trainers looking for upgraded rewards and faster progr
+ ession.\n\n▸ GO Battle League\nThe GO Battle League continues during Day
+ dream Destinations\, featuring the 2027 Europe International Championships
+  Cup\, the Holiday Cup\, the Love Cup\, and more!\n\n▸ Research Breakthr
+ ough\nComplete Field Research to unlock Research Breakthrough encounters w
+ ith one of a variety of Season-themed Pokémon. Discover where your path l
+ eads you each week!\n\n━━ MAX BATTLES ━━\n▸ Dynamax Pokémon\nDy
+ namax Alolan Sandshrew\, Dynamax Slowpoke\, Dynamax Corphish\, and more wi
+ ll make their way into Max Battles throughout the Season. Keep an eye out 
+ for new Dynamax Pokémon at Power Spots!\nPokémon: Alolan Sandshrew\, Slo
+ wpoke\, Corphish\n\n▸ Gigantamax Pokémon\nGigantamax Inteleon and Gigan
+ tamax Toxtricity (Amped Form and Low Key Form) will be featured in Max Bat
+ tle Days during Daydream Destinations. Stay tuned for more details!\nPoké
+ mon: Gigantamax Inteleon\, Gigantamax Toxtricity\n\n━━ EGGS ━━\nHe
+ re are the Pokémon hatching from Eggs this season.\nThe Adventure Sync li
+ sts include only Pokémon revealed in the season announcement and are inco
+ mplete. See the Eggs page for confirmed rarity tiers.\n\n▸ In 2 km Eggs\
+ nPokémon: Vulpix\, Elekid\, Magby\, Azurill\, Swablu\, Larvesta\, Yamper\
+ n\n▸ In 5 km Eggs\nPokémon: Lickitung\, Munchlax\, Larvesta\, Snom\, In
+ deedee (Male)\, Indeedee (Female)\, Flittle\n\n▸ In 5 km Eggs from Adven
+ ture Sync Rewards\nPokémon: Tyrogue\, Happiny\, Maschiff\n\n▸ In 7 km E
+ ggs From Friend Gifts\nPokémon: Alolan Diglett\, Galarian Meowth\, Alolan
+  Geodude\, Galarian Corsola\, Galarian Zigzagoon\, Galarian Darumaka\, Gal
+ arian Stunfisk\n\n▸ In 7 km Eggs From Route Rewards\nThis type of Egg is
+  obtained from Mateo’s Gift Exchange at the end of a Route.\nPokémon: H
+ isuian Growlithe\, Galarian Slowpoke\, Hisuian Sneasel\, Galarian Corsola\
+ , Basculin (White Striped)\n\n▸ In 10 km Eggs\nPokémon: Dratini\, Larve
+ sta\, Honedge\, Goomy\, Charcadet\, Tinkatink\n\n▸ In 10 km Eggs from Ad
+ venture Sync Rewards\nPokémon: Gible\, Drampa\, Frigibax\n\n🔗 https://
+ leekduck.com/events/season-25-daydream-destinations/
 URL:https://leekduck.com/events/season-25-daydream-destinations/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tropical-paradise-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Tropical Paradise
 DTSTART;TZID=Europe/Lisbon:20261201T100000
 DTEND;TZID=Europe/Lisbon:20261207T200000
@@ -709,7 +718,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-1@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20261201T210000Z
@@ -731,23 +740,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Shadow Dialga in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20270105T220000
 DESCRIPTION:Shadow Dialga will appear in five-star Shadow Raids from Decemb
- er 2\, 2026 to January 5\, 2027.\n\n━━ RAIDS ━━\n▸ Appearing in 
- 5-Star Shadow Raids\nShadow Dialga will appear in Shadow Raids.\nPokémon:
-  Dialga\n\n━━ SHINY ━━\nIf you’re lucky\, you may encounter Shin
- y Shadow Dialga.\nPokémon: Dialga\n\n🔗 https://leekduck.com/events/sha
- dow-dialga-in-shadow-raids-december-2026/
+ er 2\, 2026 to January 5\, 2027.\n\n▸ Install as App\nAdd Leek Duck to y
+ our home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen
+  to open it like an app\, one tap away.\n\n━━ RAIDS ━━\n▸ Appear
+ ing in 5-Star Shadow Raids\nShadow Dialga will appear in Shadow Raids.\nPo
+ kémon: Dialga\n\n━━ SHINY ━━\nIf you’re lucky\, you may encount
+ er Shiny Shadow Dialga.\nPokémon: Dialga\n\n🔗 https://leekduck.com/eve
+ nts/shadow-dialga-in-shadow-raids-december-2026/
 URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026
  /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-slowbro-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Slowbro in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20261208T220000
@@ -762,7 +773,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:regidrago-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Regidrago in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261202T060000
 DTEND;TZID=Europe/Lisbon:20261208T220000
@@ -780,7 +791,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261202@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Regidrago Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261202T180000
 DTEND;TZID=Europe/Lisbon:20261202T190000
@@ -792,7 +803,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-03@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Wimpod Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261203T180000
 DTEND;TZID=Europe/Lisbon:20261203T190000
@@ -807,7 +818,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Gigantamax Inteleon Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20261205T140000
 DTEND;TZID=Europe/Lisbon:20261205T170000
@@ -855,7 +866,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20261205T140000
 DTEND;TZID=Europe/Lisbon:20261205T170000
@@ -867,7 +878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-07@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Deino during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261207T060000
 DTEND;TZID=Europe/Lisbon:20261207T210000
@@ -885,7 +896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon Champions Celebration Event 2026
 DTSTART;TZID=Europe/Lisbon:20261208T100000
 DTEND;TZID=Europe/Lisbon:20261214T200000
@@ -962,7 +973,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:unannounced-event-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Unannounced Event
 DTSTART;TZID=Europe/Lisbon:20261208T100000
 DTEND;TZID=Europe/Lisbon:20261214T200000
@@ -975,7 +986,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition and Mountain Cup: Great League Edit
  ion
 DTSTART:20261208T210000Z
@@ -994,7 +1005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Gengar in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1010,7 +1021,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@pokemon
  -go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1038,7 +1049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:unannounced-pokemon-in-5-star-raid-battles-december-2026@pokemon-go-cal
  endar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Unannounced Pokémon in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261209T060000
 DTEND;TZID=Europe/Lisbon:20261215T220000
@@ -1054,7 +1065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261209@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, Regie
  leki\, and Regidrago Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261209T180000
@@ -1069,7 +1080,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-10@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Starly Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261210T180000
 DTEND;TZID=Europe/Lisbon:20261210T190000
@@ -1084,7 +1095,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Minior Showers: Geminids 2026
 DTSTART;TZID=Europe/Lisbon:20261211T170000
 DTEND;TZID=Europe/Lisbon:20261216T235900
@@ -1124,7 +1135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:december-communityday2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:December Community Day 2026
 DTSTART;TZID=Europe/Lisbon:20261212T140000
 DTEND;TZID=Europe/Lisbon:20261213T170000
@@ -1220,7 +1231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Eevee during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261214T060000
 DTEND;TZID=Europe/Lisbon:20261214T210000
@@ -1238,21 +1249,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:earn-xp-every-day@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Earn XP Every Day
 DTSTART;TZID=Europe/Lisbon:20261215T100000
 DTEND;TZID=Europe/Lisbon:20270103T100000
 DESCRIPTION:Complete daily Timed Research in the Events tab to earn up to 2
  7\,000 XP per day. Pokémon GO announced a total of 540\,000 XP across 20 
  days.\nComplete each day’s tasks and claim the rewards before 10:00 a.m.
-  local time the next day.\n\n🔗 https://leekduck.com/events/earn-xp-ever
- y-day/
+  local time the next day.\n\n▸ Install as App\nAdd Leek Duck to your hom
+ e screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to ope
+ n it like an app\, one tap away.\n\n🔗 https://leekduck.com/events/earn-
+ xp-every-day/
 URL:https://leekduck.com/events/earn-xp-every-day/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
 DTSTART;TZID=Europe/Lisbon:20261215T100000
 DTEND;TZID=Europe/Lisbon:20261221T200000
@@ -1279,7 +1292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-l
  eague-edition@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Ultra League: Mega Edition and Holiday Cup: Great League Editi
  on
 DTSTART:20261215T210000Z
@@ -1299,7 +1312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Ho-Oh in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261216T060000
 DTEND;TZID=Europe/Lisbon:20261222T220000
@@ -1316,7 +1329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Skarmory in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261216T060000
 DTEND;TZID=Europe/Lisbon:20261222T220000
@@ -1332,7 +1345,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Ho-Oh Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261216T180000
 DTEND;TZID=Europe/Lisbon:20261216T190000
@@ -1344,7 +1357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Bergmite Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261217T180000
 DTEND;TZID=Europe/Lisbon:20261217T190000
@@ -1359,7 +1372,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Clone Special Raid Day
 DTSTART;TZID=Europe/Lisbon:20261219T000000
 DTEND;TZID=Europe/Lisbon:20261219T235900
@@ -1400,7 +1413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Raid Day
 DTSTART;TZID=Europe/Lisbon:20261219T140000
 DTEND;TZID=Europe/Lisbon:20261219T170000
@@ -1412,7 +1425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Alolan Sandshrew during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261221T060000
 DTEND;TZID=Europe/Lisbon:20261221T210000
@@ -1430,7 +1443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Winter Holiday 2026
 DTSTART;TZID=Europe/Lisbon:20261222T100000
 DTEND;TZID=Europe/Lisbon:20261228T200000
@@ -1519,7 +1532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Master League: Mega Edition and Holiday Cup: Great League Edit
  ion
 DTSTART:20261222T210000Z
@@ -1540,39 +1553,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Lugia in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20261223T060000
 DTEND;TZID=Europe/Lisbon:20261229T220000
 DESCRIPTION:Lugia will be in five-star raid battles from December 23\, 2026
   to December 29\, 2026.\nRaid bosses change at 6:00 a.m. local time.\n\n
  ▸ Raid Hours\nThere will also be a Raid Hour featuring Lugia from 6:00 p
- .m. to 7:00 p.m. local time on December 23.\n\n━━ RAIDS ━━\nLugia 
- will be in five-star raid battles.\nPokémon: Lugia\n\n━━ SHINY ━━
- \nIf you’re lucky\, you may encounter a Shiny Lugia.\nPokémon: Lugia\n\
- n🔗 https://leekduck.com/events/lugia-in-5-star-raid-battles-december-20
- 26/
+ .m. to 7:00 p.m. local time on December 23.\n\n▸ Install as App\nAdd Lee
+ k Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your 
+ Home Screen to open it like an app\, one tap away.\n\n━━ RAIDS ━━\
+ nLugia will be in five-star raid battles.\nPokémon: Lugia\n\n━━ SHINY
+  ━━\nIf you’re lucky\, you may encounter a Shiny Lugia.\nPokémon: L
+ ugia\n\n🔗 https://leekduck.com/events/lugia-in-5-star-raid-battles-dece
+ mber-2026/
 URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Glalie in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261223T060000
 DTEND;TZID=Europe/Lisbon:20261229T220000
 DESCRIPTION:Mega Glalie will be in Mega Raids from December 23\, 2026 at 6 
  am to December 29\, 2026 at 10 pm local time.\nRaid bosses change at 6:00 
- a.m. local time.\n\n━━ RAIDS ━━\nMega Glalie will be in Mega Raids
- .\nPokémon: Mega Glalie\n\n━━ SHINY ━━\nIf you’re lucky\, you m
- ay encounter Shiny Glalie.\nPokémon: Glalie\, Mega Glalie\n\n🔗 https:/
- /leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
+ a.m. local time.\n\n▸ Install as App\nAdd Leek Duck to your home screen.
+ \n\n▸ Install the App\nAdd Leek Duck to your Home Screen to open it like
+  an app\, one tap away.\n\n━━ RAIDS ━━\nMega Glalie will be in Meg
+ a Raids.\nPokémon: Mega Glalie\n\n━━ SHINY ━━\nIf you’re lucky\
+ , you may encounter Shiny Glalie.\nPokémon: Glalie\, Mega Glalie\n\n🔗 
+ https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
 URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Lugia Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261223T180000
 DTEND;TZID=Europe/Lisbon:20261223T190000
@@ -1584,7 +1601,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Delibird Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261224T180000
 DTEND;TZID=Europe/Lisbon:20261224T190000
@@ -1599,7 +1616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-gift-timed-research@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Holiday Gift Timed Research
 DTSTART;TZID=Europe/Lisbon:20261225T000000
 DTEND;TZID=Europe/Lisbon:20261228T200000
@@ -1614,7 +1631,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Chingling Hatch Day
 DTSTART;TZID=Europe/Lisbon:20261226T110000
 DTEND;TZID=Europe/Lisbon:20261226T170000
@@ -1646,7 +1663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hatch-day-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Hatch Day
 DTSTART;TZID=Europe/Lisbon:20261226T110000
 DTEND;TZID=Europe/Lisbon:20261226T170000
@@ -1658,7 +1675,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Magikarp during Max Monday
 DTSTART;TZID=Europe/Lisbon:20261228T060000
 DTEND;TZID=Europe/Lisbon:20261228T210000
@@ -1676,7 +1693,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:New Year's 2027
 DTSTART;TZID=Europe/Lisbon:20261229T100000
 DTEND;TZID=Europe/Lisbon:20270104T200000
@@ -1684,39 +1701,39 @@ DESCRIPTION:Celebrate the start of 2027 with Pokémon GO’s New Year’s e
  vent! Choose a branching Timed Research path\, battle costumed Pokémon in
   one-star raids\, hatch baby Pokémon from 2 km Eggs\, and enjoy a higher 
  guaranteed Lucky trade limit.\nThe event runs from December 29\, 2026 at 1
- 0 am to January 4\, 2027 at 8 pm local time.\n\n━━ BONUSES ━━\n•
-  Increased chance to encounter Shiny Abra\, Shiny Aipom\, and Shiny Poppli
- o from Field Research and Timed Research\n\n━━ FEATURES ━━\n▸ A 
- Lucky Exchange!\nStarting Tuesday\, December 29\, 2026\, at 10:00 a.m. PST
- \, the number of guaranteed Lucky Pokémon a Trainer can receive from trad
- es increases from 45 to 55.\nTrade a Pokémon that has been in a Trainer
- ’s Pokémon storage since 2021 or earlier\, and it’s guaranteed to bec
- ome a Lucky Pokémon until the limit is reached!\n\n▸ Explore with Decor
- \nFestive fireworks will light up the skies during the event.\n\n▸ Insta
- ll as App\nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd 
- Leek Duck to your Home Screen to open it like an app\, one tap away.\n\n
- ━━ EGGS ━━\nThe following Pokémon will hatch from 2 km Eggs.\nPok
- émon: Pichu\, Cleffa\, Igglybuff\, Togepi\, Tyrogue\, Smoochum\, Elekid\,
-  Magby\, Azurill\, Wynaut\, Budew\, Chingling\, Bonsly\, Happiny\, Munchla
- x\, Riolu\, Mantyke\, Toxel\n\n━━ RAIDS ━━\nThe following Pokémon
-  will appear in raids.\n\n▸ In 1-star Raids\nPokémon: Party Top Hat Pik
- achu\n100% IV CP\nPokémon: Ribbon Jigglypuff\n100% IV CP\nPokémon: New Y
- ears Hat Hoothoot\n100% IV CP\n\n━━ RESEARCH ━━\n▸ Branching Tim
- ed Research\nChoose one of three paths. Your choice determines some of the
-  tasks and which Pokémon you can encounter as rewards. Rewards also inclu
- de XP\, Stardust\, Rare Candy\, and Rare Candy XL.\n\n▸ Choose AbraThrow
-  Curveballs\nEncounters with Abra\, Medicham\, Delphox\, Grumpig\, and Gal
- arian Mr. Mime.\nPokémon: Abra\, Medicham\, Delphox\, Grumpig\, Galarian 
- Mr. Mime\n\n▸ Choose AipomSpin PokéStops\nEncounters with Aipom\, Macha
- mp\, Alolan Marowak\, Emolga\, and Gardevoir.\nPokémon: Aipom\, Machamp\,
-  Alolan Marowak\, Emolga\, Gardevoir\n\n▸ Choose PopplioUse Berries to C
- atch Pokémon\nEncounters with Popplio\, Donphan\, Girafarig\, Pyroar\, an
- d Mamoswine.\nPokémon: Popplio\, Donphan\, Girafarig\, Pyroar\, Mamoswine
- \n\n▸ Field Research Task Rewards\nEvent-themed Field Research tasks wil
- l be available. Complete them to earn 2\,027 Stardust or encounters with A
- bra\, Aipom\, and Popplio.\n• Catch 27 Pokémon → Stardust ×2027\n•
-  Make 5 Curveball Throws → Abra\n• Spin 5 PokéStops or Gyms → Aipom
- \n• Use 5 Berries to help catch Pokémon → Popplio\n\n━━ SHINY ━
+ 0 am to January 4\, 2027 at 8 pm local time.\n\n▸ Install as App\nAdd Le
+ ek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your
+  Home Screen to open it like an app\, one tap away.\n\n━━ BONUSES ━
+ ━\n• Increased chance to encounter Shiny Abra\, Shiny Aipom\, and Shin
+ y Popplio from Field Research and Timed Research\n\n━━ FEATURES ━━
+ \n▸ A Lucky Exchange!\nStarting Tuesday\, December 29\, 2026\, at 10:00 
+ a.m. PST\, the number of guaranteed Lucky Pokémon a Trainer can receive f
+ rom trades increases from 45 to 55.\nTrade a Pokémon that has been in a T
+ rainer’s Pokémon storage since 2021 or earlier\, and it’s guaranteed 
+ to become a Lucky Pokémon until the limit is reached!\n\n▸ Explore with
+  Decor\nFestive fireworks will light up the skies during the event.\n\n━
+ ━ EGGS ━━\nThe following Pokémon will hatch from 2 km Eggs.\nPokém
+ on: Pichu\, Cleffa\, Igglybuff\, Togepi\, Tyrogue\, Smoochum\, Elekid\, Ma
+ gby\, Azurill\, Wynaut\, Budew\, Chingling\, Bonsly\, Happiny\, Munchlax\,
+  Riolu\, Mantyke\, Toxel\n\n━━ RAIDS ━━\nThe following Pokémon wi
+ ll appear in raids.\n\n▸ In 1-star Raids\nPokémon: Party Top Hat Pikach
+ u\n100% IV CP\nPokémon: Ribbon Jigglypuff\n100% IV CP\nPokémon: New Year
+ s Hat Hoothoot\n100% IV CP\n\n━━ RESEARCH ━━\n▸ Branching Timed 
+ Research\nChoose one of three paths. Your choice determines some of the ta
+ sks and which Pokémon you can encounter as rewards. Rewards also include 
+ XP\, Stardust\, Rare Candy\, and Rare Candy XL.\n\n▸ Choose AbraThrow Cu
+ rveballs\nEncounters with Abra\, Medicham\, Delphox\, Grumpig\, and Galari
+ an Mr. Mime.\nPokémon: Abra\, Medicham\, Delphox\, Grumpig\, Galarian Mr.
+  Mime\n\n▸ Choose AipomSpin PokéStops\nEncounters with Aipom\, Machamp\
+ , Alolan Marowak\, Emolga\, and Gardevoir.\nPokémon: Aipom\, Machamp\, Al
+ olan Marowak\, Emolga\, Gardevoir\n\n▸ Choose PopplioUse Berries to Catc
+ h Pokémon\nEncounters with Popplio\, Donphan\, Girafarig\, Pyroar\, and M
+ amoswine.\nPokémon: Popplio\, Donphan\, Girafarig\, Pyroar\, Mamoswine\n\
+ n▸ Field Research Task Rewards\nEvent-themed Field Research tasks will b
+ e available. Complete them to earn 2\,027 Stardust or encounters with Abra
+ \, Aipom\, and Popplio.\n• Catch 27 Pokémon → Stardust ×2027\n• Ma
+ ke 5 Curveball Throws → Abra\n• Spin 5 PokéStops or Gyms → Aipom\n
+ • Use 5 Berries to help catch Pokémon → Popplio\n\n━━ SHINY ━
  ━\nThere will be an increased chance to encounter Shiny Abra\, Shiny Aip
  om\, and Shiny Popplio from Field Research and Timed Research during the e
  vent!\nPokémon: Abra\, Kadabra\, Alakazam\, Aipom\, Ambipom\, Popplio\, B
@@ -1727,7 +1744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-2@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20261229T210000Z
@@ -1749,23 +1766,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Falinks in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20261230T060000
 DTEND;TZID=Europe/Lisbon:20270105T220000
 DESCRIPTION:Mega Falinks will be in Mega Raids from December 30\, 2026 at 6
   am to January 5\, 2027 at 10 pm local time.\nRaid bosses change at 6:00 a
- .m. local time.\n\n━━ RAIDS ━━\nMega Falinks will be in Mega Raids
- .\nPokémon: Mega Falinks\n\n━━ SHINY ━━\nIf you’re lucky\, you 
- may encounter Shiny Falinks.\nPokémon: Falinks\, Mega Falinks\n\n🔗 htt
- ps://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/
+ .m. local time.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\
+ n\n▸ Install the App\nAdd Leek Duck to your Home Screen to open it like 
+ an app\, one tap away.\n\n━━ RAIDS ━━\nMega Falinks will be in Meg
+ a Raids.\nPokémon: Mega Falinks\n\n━━ SHINY ━━\nIf you’re lucky
+ \, you may encounter Shiny Falinks.\nPokémon: Falinks\, Mega Falinks\n\n
+ 🔗 https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/
 URL:https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
   Battles
 DTSTART;TZID=Europe/Lisbon:20261230T060000
@@ -1775,21 +1794,23 @@ DESCRIPTION:Tornadus (Therian)\, Thundurus (Therian)\, and Landorus (Theria
  , 2027.\nRaid bosses change at 6:00 a.m. local time.\n\n▸ Raid Hours\nTh
  ere will also be a Raid Hour featuring Tornadus (Therian Forme)\, Thunduru
  s (Therian Forme)\, and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.
- m. local time on December 30.\n\n━━ RAIDS ━━\nTornadus (Therian)\,
-  Thundurus (Therian)\, and Landorus (Therian) will be in five-star raid ba
- ttles.\nPokémon: Tornadus (Therian)\n100% IV CP\nPokémon: Thundurus (The
- rian)\n100% IV CP\nPokémon: Landorus (Therian)\n100% IV CP\n\n━━ SHIN
- Y ━━\nIf you’re lucky\, you may encounter Shiny forms of these Poké
- mon.\nPokémon: Tornadus (Therian)\, Thundurus (Therian)\, Landorus (Theri
- an)\n\n🔗 https://leekduck.com/events/tornadus-thundurus-landorus-theria
- n-formes-in-5-star-raid-battles-december-2026/
+ m. local time on December 30.\n\n▸ Install as App\nAdd Leek Duck to your
+  home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to
+  open it like an app\, one tap away.\n\n━━ RAIDS ━━\nTornadus (The
+ rian)\, Thundurus (Therian)\, and Landorus (Therian) will be in five-star 
+ raid battles.\nPokémon: Tornadus (Therian)\n100% IV CP\nPokémon: Thundur
+ us (Therian)\n100% IV CP\nPokémon: Landorus (Therian)\n100% IV CP\n\n━
+ ━ SHINY ━━\nIf you’re lucky\, you may encounter Shiny forms of the
+ se Pokémon.\nPokémon: Tornadus (Therian)\, Thundurus (Therian)\, Landoru
+ s (Therian)\n\n🔗 https://leekduck.com/events/tornadus-thundurus-landoru
+ s-therian-formes-in-5-star-raid-battles-december-2026/
 URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
  in-5-star-raid-battles-december-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
   (Therian Forme) Raid Hour
 DTSTART;TZID=Europe/Lisbon:20261230T180000
@@ -1797,73 +1818,80 @@ DTEND;TZID=Europe/Lisbon:20261230T190000
 DESCRIPTION:A Raid Hour featuring Tornadus (Therian Forme)\, Thundurus (The
  rian Forme)\, and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 
  7:00 p.m. local time. During this hour there will be an increased number o
- f five-star raids.\n\n🔗 https://leekduck.com/events/raidhour20261230/
+ f five-star raids.\n\n▸ Install as App\nAdd Leek Duck to your home scree
+ n.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to open it li
+ ke an app\, one tap away.\n\n🔗 https://leekduck.com/events/raidhour2026
+ 1230/
 URL:https://leekduck.com/events/raidhour20261230/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Plusle and Minun Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20261231T180000
 DTEND;TZID=Europe/Lisbon:20261231T190000
 DESCRIPTION:Pokémon Spotlight Hour will feature a different Pokémon and s
  pecial bonus for one hour at 6:00 p.m. local time.\nDecember 31: The featu
  red Pokémon are Plusle and Minun and the special bonus is 2× Catch Candy
- .\n\n━━ SPAWNS ━━\nThe following Pokémon will appear more frequen
- tly in the wild.\nPokémon: Plusle\, Minun\n\n🔗 https://leekduck.com/ev
- ents/pokemonspotlighthour2026-12-31/
+ .\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install
+  the App\nAdd Leek Duck to your Home Screen to open it like an app\, one t
+ ap away.\n\n━━ SPAWNS ━━\nThe following Pokémon will appear more 
+ frequently in the wild.\nPokémon: Plusle\, Minun\n\n🔗 https://leekduck
+ .com/events/pokemonspotlighthour2026-12-31/
 URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Treecko Community Day Classic
 DTSTART;TZID=Europe/Lisbon:20270102T140000
 DTEND;TZID=Europe/Lisbon:20270102T170000
 DESCRIPTION:Treecko\, the Wood Gecko Pokémon\, will be featured during Jan
  uary Community Day Classic!\nThe event takes place on Saturday\, January 2
- \, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n━━ BONUSES ━━
- \nTake a few snapshots during Community Day Classic for a surprise!\n• I
- ncreased Spawns\n• 3x Catch XP\n• 3-hour Incense*\n• 1-hour Lures**\
- n* Incense activated during the event lasts for three hours. This excludes
-  Daily Adventure Incense.\n** The one-hour Lure Module bonus runs from 2:0
- 0 p.m. to 9:00 p.m. local time.\n\n━━ FEATURES ━━\n▸ Featured At
- tack\nEvolve Grovyle (Treecko’s Evolution) during the event or up to fou
- r hours afterward to get a Sceptile that knows the Charged Attack Frenzy P
- lant. The evolution window ends at 9:00 p.m. local time.\n\n▸ Frenzy Pla
- nt (Grass-type)\n• Trainer Battles: 100 power\n• Gyms and raids: 100 p
- ower\n\n▸ Lure Module Bonus\nFrom 2:00 p.m. to 9:00 p.m. local time\, Tr
- eecko will be much more likely to appear at PokéStops with active regular
-  Lure Modules. Treecko attracted by these Lures have an increased chance o
- f being Shiny and may have a Special Background.\n\n▸ Community Ambassad
- or Meetups\nCheck in at a Community Ambassador meetup to unlock Timed Rese
- arch with Treecko encounters featuring a Special Background and other prem
- ium items. Find a meetup on the Pokémon GO event map.\n\n━━ SPAWNS 
- ━━\nTreecko will appear more frequently in the wild. If you’re lucky
- \, you might encounter a Shiny Treecko or one with a Special Background!\n
- Pokémon: Treecko\n\n━━ RESEARCH ━━\n▸ Field Research Tasks\nEve
- nt-themed Field Research can reward Stardust\, Great Balls\, Treecko encou
- nters\, and more. Some Treecko encounters may feature a Special Background
- .\n• Catch 3 Treecko → Treecko\, Great Ball ×5\, Ultra Ball ×2\, Pin
- ap Berry ×2\, Stardust ×500\n\n▸ Special Background Tasks\n• Catch 5
-  Pokémon while in a Party → Treecko\n• Catch 50 Pokémon → Treecko\
- n\n▸ Special Research\nThe event’s Special Research ticket will be ava
- ilable for US$1.99 (or the equivalent in your local currency) in the in-ga
- me shop and the Pokémon GO Web Store. Rewards include three Treecko encou
- nters with a Special Background\, additional Treecko encounters\, one Prem
- ium Battle Pass\, and one Rare Candy XL.\n\n━━ SHINY ━━\nYou’ll 
- have an increased chance of encountering Shiny Treecko during Community Da
- y Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sceptile.
- \nPokémon: Treecko\, Grovyle\, Sceptile\n\n🔗 https://leekduck.com/even
- ts/january-communitydayclassic2027/
+ \, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n▸ Install as App\nA
+ dd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to
+  your Home Screen to open it like an app\, one tap away.\n\n━━ BONUSES
+  ━━\nTake a few snapshots during Community Day Classic for a surprise!
+ \n• Increased Spawns\n• 3x Catch XP\n• 3-hour Incense*\n• 1-hour L
+ ures**\n* Incense activated during the event lasts for three hours. This e
+ xcludes Daily Adventure Incense.\n** The one-hour Lure Module bonus runs f
+ rom 2:00 p.m. to 9:00 p.m. local time.\n\n━━ FEATURES ━━\n▸ Feat
+ ured Attack\nEvolve Grovyle (Treecko’s Evolution) during the event or up
+  to four hours afterward to get a Sceptile that knows the Charged Attack F
+ renzy Plant. The evolution window ends at 9:00 p.m. local time.\n\n▸ Fre
+ nzy Plant (Grass-type)\n• Trainer Battles: 100 power\n• Gyms and raids
+ : 100 power\n\n▸ Lure Module Bonus\nFrom 2:00 p.m. to 9:00 p.m. local ti
+ me\, Treecko will be much more likely to appear at PokéStops with active 
+ regular Lure Modules. Treecko attracted by these Lures have an increased c
+ hance of being Shiny and may have a Special Background.\n\n▸ Community A
+ mbassador Meetups\nCheck in at a Community Ambassador meetup to unlock Tim
+ ed Research with Treecko encounters featuring a Special Background and oth
+ er premium items. Find a meetup on the Pokémon GO event map.\n\n━━ SP
+ AWNS ━━\nTreecko will appear more frequently in the wild. If you’re 
+ lucky\, you might encounter a Shiny Treecko or one with a Special Backgrou
+ nd!\nPokémon: Treecko\n\n━━ RESEARCH ━━\n▸ Field Research Tasks
+ \nEvent-themed Field Research can reward Stardust\, Great Balls\, Treecko 
+ encounters\, and more. Some Treecko encounters may feature a Special Backg
+ round.\n• Catch 3 Treecko → Treecko\, Great Ball ×5\, Ultra Ball ×2\
+ , Pinap Berry ×2\, Stardust ×500\n\n▸ Special Background Tasks\n• Ca
+ tch 5 Pokémon while in a Party → Treecko\n• Catch 50 Pokémon → Tre
+ ecko\n\n▸ Special Research\nThe event’s Special Research ticket will b
+ e available for US$1.99 (or the equivalent in your local currency) in the 
+ in-game shop and the Pokémon GO Web Store. Rewards include three Treecko 
+ encounters with a Special Background\, additional Treecko encounters\, one
+  Premium Battle Pass\, and one Rare Candy XL.\n\n━━ SHINY ━━\nYou
+ ’ll have an increased chance of encountering Shiny Treecko during Commun
+ ity Day Classic. Shiny Treecko can evolve into Shiny Grovyle and Shiny Sce
+ ptile.\nPokémon: Treecko\, Grovyle\, Sceptile\n\n🔗 https://leekduck.co
+ m/events/january-communitydayclassic2027/
 URL:https://leekduck.com/events/january-communitydayclassic2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Roggenrola during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270104T060000
 DTEND;TZID=Europe/Lisbon:20270104T210000
@@ -1873,13 +1901,15 @@ DESCRIPTION:Dynamax Roggenrola may appear in Max Battles from January 4\, 2
   Power Spots will refresh more frequently.\n• Additional Power Spots wil
  l be active on Mondays compared to the rest of the week.\n• Max Battles 
  will rotate to feature different Dynamax Pokémon.\nPokémon: Roggenrola\n
- \n🔗 https://leekduck.com/events/max-mondays-2027-01-04/
+ \n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install th
+ e App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap 
+ away.\n\n🔗 https://leekduck.com/events/max-mondays-2027-01-04/
 URL:https://leekduck.com/events/max-mondays-2027-01-04/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Winter Marathon: Warming Up
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 DTEND;TZID=Europe/Lisbon:20270111T200000
@@ -1887,94 +1917,99 @@ DESCRIPTION:Hatch event-themed 5 km Eggs\, unlock bonuses through the Winte
  r Marathon GO Pass\, and complete free Timed Research to encounter Pikachu
   wearing a marathon visor.\nWinter Marathon: Warming Up runs from Tuesday\
  , January 5\, at 10:00 a.m. to Monday\, January 11\, 2027\, at 8:00 p.m. l
- ocal time.\n\n━━ BONUSES ━━\n• Boosted Shiny odds for Machop and
-  Scraggy\nReach the following ranks on the Winter Marathon GO Pass to unlo
- ck the corresponding bonuses.\n\n▸ Tier 1 – Rank 10\n• 2× XP for sp
- inning PokéStops with the free GO Pass\n• 3× XP for spinning PokéStop
- s with GO Pass Deluxe\n\n▸ Tier 2 – Rank 20\n• ½ Egg Hatch Distance
-  for Eggs incubated during the event with the free GO Pass\n• ¼ Egg Hat
- ch Distance for Eggs incubated during the event with GO Pass Deluxe\n\n━
- ━ FEATURES ━━\n▸ Shiny Debut\nShiny Clobbopus makes its Pokémon G
- O debut.\nPokémon: Clobbopus\n\n━━ SPAWNS ━━\nLook for these Pok
- émon and other event-themed encounters in the wild.\nPokémon: Mankey\, M
- achop\, Makuhita\, Scraggy\n\n━━ EGGS ━━\nThe following Pokémon w
- ill hatch from event 5 km Eggs.\nPokémon: Galarian Farfetch'd\, Tyrogue\,
-  Riolu\, Clobbopus\n\n━━ RESEARCH ━━\n▸ Field Research\nComplete
-  event Field Research tasks to earn encounters with these Pokémon.\nPoké
- mon: Mankey\, Machop\, Scraggy\, Crabrawler\, Clobbopus\, Flamigo\nFrom Fr
- iday\, January 8\, at 10:00 a.m. through Monday\, January 11\, at 8:00 p.m
- . local time\, additional Field Research will reward Medicham Mega Energy\
- , Lopunny Mega Energy\, or encounters with Clobbopus.\n\n▸ Free Timed Re
- search\nTimed Research rewards include 12\,600 XP\, 12\,600 Stardust\, 20 
- Rare Candy\, 10 Rare Candy XL\, and an encounter with Pikachu wearing a ma
- rathon visor.\nPokémon: Marathon Visor Pikachu\nFinish the tasks and clai
- m the rewards before Monday\, January 11\, at 8:00 p.m. local time.\n\n━
- ━ GO PASS ━━\nTrainers automatically receive GO Pass: Winter Maratho
- n when the event starts. Complete Pass Tasks to earn GO Points and rank up
-  through Monday\, January 11\, at 8:00 p.m. local time. The daily GO Point
- s cap is lifted from Saturday\, January 9\, at 10:00 a.m. local time until
-  the pass ends. Look for additional Pass Tasks during the event.\nClobbopu
- s is expected to be among the GO Pass encounters.\nThe free track includes
-  Pokémon encounters\, Golden Razz Berries\, Rare Candy\, and Ultra Balls.
-  GO Pass Deluxe costs US$4.99 and adds faster progression\, more encounter
- s\, Incubators\, Super Incubators\, and Rare Candy XL. GO Pass Deluxe + 6 
- Ranks costs US$6.99 and starts you at Rank 7. Prices are subject to local 
- pricing tiers\, and availability may vary by region.\nDeluxe includes rewa
- rds from both tracks. If you upgrade during the event\, you can claim Delu
- xe rewards for ranks you have already reached.\nClaim your unlocked GO Pas
- s rewards before Wednesday\, January 13\, 2027\, at 8:00 p.m. local time.\
- n\n━━ SHINY ━━\nShiny Clobbopus debuts in 5 km Eggs and Field Rese
- arch\, with GO Pass encounters also expected.\nPokémon: Clobbopus\, Grapp
- loct\n\n🔗 https://leekduck.com/events/winter-marathon-warming-up-2027/
+ ocal time.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n
+ ▸ Install the App\nAdd Leek Duck to your Home Screen to open it like an 
+ app\, one tap away.\n\n━━ BONUSES ━━\n• Boosted Shiny odds for M
+ achop and Scraggy\nReach the following ranks on the Winter Marathon GO Pas
+ s to unlock the corresponding bonuses.\n\n▸ Tier 1 – Rank 10\n• 2× 
+ XP for spinning PokéStops with the free GO Pass\n• 3× XP for spinning 
+ PokéStops with GO Pass Deluxe\n\n▸ Tier 2 – Rank 20\n• ½ Egg Hatch
+  Distance for Eggs incubated during the event with the free GO Pass\n• 
+ ¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Del
+ uxe\n\n━━ FEATURES ━━\n▸ Shiny Debut\nShiny Clobbopus makes its 
+ Pokémon GO debut.\nPokémon: Clobbopus\n\n━━ SPAWNS ━━\nLook for 
+ these Pokémon and other event-themed encounters in the wild.\nPokémon: M
+ ankey\, Machop\, Makuhita\, Scraggy\n\n━━ EGGS ━━\nThe following P
+ okémon will hatch from event 5 km Eggs.\nPokémon: Galarian Farfetch'd\, 
+ Tyrogue\, Riolu\, Clobbopus\n\n━━ RESEARCH ━━\n▸ Field Research\
+ nComplete event Field Research tasks to earn encounters with these Pokémo
+ n.\nPokémon: Mankey\, Machop\, Scraggy\, Crabrawler\, Clobbopus\, Flamigo
+ \nFrom Friday\, January 8\, at 10:00 a.m. through Monday\, January 11\, at
+  8:00 p.m. local time\, additional Field Research will reward Medicham Meg
+ a Energy\, Lopunny Mega Energy\, or encounters with Clobbopus.\n\n▸ Free
+  Timed Research\nTimed Research rewards include 12\,600 XP\, 12\,600 Stard
+ ust\, 20 Rare Candy\, 10 Rare Candy XL\, and an encounter with Pikachu wea
+ ring a marathon visor.\nPokémon: Marathon Visor Pikachu\nFinish the tasks
+  and claim the rewards before Monday\, January 11\, at 8:00 p.m. local tim
+ e.\n\n━━ GO PASS ━━\nTrainers automatically receive GO Pass: Winte
+ r Marathon when the event starts. Complete Pass Tasks to earn GO Points an
+ d rank up through Monday\, January 11\, at 8:00 p.m. local time. The daily
+  GO Points cap is lifted from Saturday\, January 9\, at 10:00 a.m. local t
+ ime until the pass ends. Look for additional Pass Tasks during the event.\
+ nClobbopus is expected to be among the GO Pass encounters.\nThe free track
+  includes Pokémon encounters\, Golden Razz Berries\, Rare Candy\, and Ult
+ ra Balls. GO Pass Deluxe costs US$4.99 and adds faster progression\, more 
+ encounters\, Incubators\, Super Incubators\, and Rare Candy XL. GO Pass De
+ luxe + 6 Ranks costs US$6.99 and starts you at Rank 7. Prices are subject 
+ to local pricing tiers\, and availability may vary by region.\nDeluxe incl
+ udes rewards from both tracks. If you upgrade during the event\, you can c
+ laim Deluxe rewards for ranks you have already reached.\nClaim your unlock
+ ed GO Pass rewards before Wednesday\, January 13\, 2027\, at 8:00 p.m. loc
+ al time.\n\n━━ SHINY ━━\nShiny Clobbopus debuts in 5 km Eggs and F
+ ield Research\, with GO Pass encounters also expected.\nPokémon: Clobbopu
+ s\, Grapploct\n\n🔗 https://leekduck.com/events/winter-marathon-warming-
+ up-2027/
 URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GO Pass: January
 DTSTART;TZID=Europe/Lisbon:20270105T100000
 DTEND;TZID=Europe/Lisbon:20270202T100000
 DESCRIPTION:Reshiram and the Lucky Trinket ring in the new year on GO Pass:
   January!\nThe GO Pass and GO Pass Deluxe for January will be available fr
  om January 5\, 2027 at 10:00 am to February 2\, 2027 at 10:00 am local tim
- e.\n\n━━ FEATURES ━━\n▸ GO Pass and GO Pass Deluxe\nTrainers wil
- l automatically receive GO Pass: January on Tuesday\, January 5\, 2027\, a
- t 10:00 a.m. local time. You can collect GO Points and rank up to get addi
- tional rewards through Tuesday\, February 2\, 2027\, at 10:00 a.m. local t
- ime.^\nAdditionally\, from Saturday\, January 30\, 2027\, at 12:00 a.m. to
-  Sunday\, January 31\, 2027\, at 11:59 p.m. local time\, there’s no dail
- y limit for how many GO Points you can earn!\nFor US$7.99*\, Trainers can 
- upgrade to the GO Pass Deluxe\, a paid version of the GO Pass that offers 
- upgraded rewards and faster progression.\nFor US$9.99*\, Trainers can upgr
- ade to the GO Pass Deluxe + 10 Ranks to also automatically earn enough GO 
- Points to reach Rank 11.\nWhile progressing through the GO Pass Deluxe\, y
- ou’ll be able to claim all of the rewards from both the free GO Pass and
-  GO Pass Deluxe. You can upgrade to a GO Pass Deluxe at any time and still
-  collect rewards from previously unlocked ranks.\nRewards unlocked in the 
- GO Pass will expire on Thursday\, February 4\, 2027\, at 10:00 a.m. local 
- time\, so be sure to claim your rewards before they’re gone!\n\n▸ Feat
- ured Pokémon and Rewards\nComplete Pass Tasks to rank up your GO Pass to 
- earn the following rewards.\n• Encounter with Reshiram*\n• Rare Candy 
- XL\n• Premium Battle Pass\n• Lucky Egg\n• And even more goodies!\nTr
- ainers who upgrade to the GO Pass Deluxe can also earn the following rewar
- ds.\n• A Lucky Trinket\n• Additional encounters with even more Pokémo
- n!\n• And even more goodies!\n\n▸ Major Milestone Bonuses\nReach Major
-  Milestones on your GO Pass to unlock the following bonuses.\n\n▸ Tier 1
-  – Rank 1\n• Increased XP from increasing Friendship levels\n• 2× F
- riendship bonus damage in raids\n\n▸ Tier 2 – Rank 25\n• Open up to 
- 40 Gifts per day\n• Receive up to 125 Gifts per day from spinning PokéS
- top and Gym Photo Discs\n• Hold 10 more Gifts in your Item Bag\n\n▸ Ti
- er 3 – Rank 50\n• 2× Daily Adventure Incense duration\n\n▸ Tier 4 
- – Rank 75\n• Increased XP and Stardust from hatching Eggs\n…\n\n🔗
-  https://leekduck.com/events/go-pass-january-2027/
+ e.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Instal
+ l the App\nAdd Leek Duck to your Home Screen to open it like an app\, one 
+ tap away.\n\n━━ FEATURES ━━\n▸ GO Pass and GO Pass Deluxe\nTrain
+ ers will automatically receive GO Pass: January on Tuesday\, January 5\, 2
+ 027\, at 10:00 a.m. local time. You can collect GO Points and rank up to g
+ et additional rewards through Tuesday\, February 2\, 2027\, at 10:00 a.m. 
+ local time.^\nAdditionally\, from Saturday\, January 30\, 2027\, at 12:00 
+ a.m. to Sunday\, January 31\, 2027\, at 11:59 p.m. local time\, there’s 
+ no daily limit for how many GO Points you can earn!\nFor US$7.99*\, Traine
+ rs can upgrade to the GO Pass Deluxe\, a paid version of the GO Pass that 
+ offers upgraded rewards and faster progression.\nFor US$9.99*\, Trainers c
+ an upgrade to the GO Pass Deluxe + 10 Ranks to also automatically earn eno
+ ugh GO Points to reach Rank 11.\nWhile progressing through the GO Pass Del
+ uxe\, you’ll be able to claim all of the rewards from both the free GO P
+ ass and GO Pass Deluxe. You can upgrade to a GO Pass Deluxe at any time an
+ d still collect rewards from previously unlocked ranks.\nRewards unlocked 
+ in the GO Pass will expire on Thursday\, February 4\, 2027\, at 10:00 a.m.
+  local time\, so be sure to claim your rewards before they’re gone!\n\n
+ ▸ Featured Pokémon and Rewards\nComplete Pass Tasks to rank up your GO 
+ Pass to earn the following rewards.\n• Encounter with Reshiram*\n• Rar
+ e Candy XL\n• Premium Battle Pass\n• Lucky Egg\n• And even more good
+ ies!\nTrainers who upgrade to the GO Pass Deluxe can also earn the followi
+ ng rewards.\n• A Lucky Trinket\n• Additional encounters with even more
+  Pokémon!\n• And even more goodies!\n\n▸ Major Milestone Bonuses\nRea
+ ch Major Milestones on your GO Pass to unlock the following bonuses.\n\n
+ ▸ Tier 1 – Rank 1\n• Increased XP from increasing Friendship levels\
+ n• 2× Friendship bonus damage in raids\n\n▸ Tier 2 – Rank 25\n• O
+ pen up to 40 Gifts per day\n• Receive up to 125 Gifts per day from spinn
+ ing PokéStop and Gym Photo Discs\n• Hold 10 more Gifts in your Item Bag
+ \n\n▸ Tier 3 – Rank 50\n• 2× Daily Adventure Incense duration\n\n
+ ▸ Tier 4 – Rank 75\n• Increased XP and Stardust from hatching Eggs\n
+ …\n\n🔗 https://leekduck.com/events/go-pass-january-2027/
 URL:https://leekduck.com/events/go-pass-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-
  league-edition@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition and Fighting Cup: Great League Edit
  ion
 DTSTART:20270105T210000Z
@@ -1994,125 +2029,135 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Latios in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270106T060000
 DTEND;TZID=Europe/Lisbon:20270112T220000
 DESCRIPTION:Mega Latios will appear in Mega Raids from January 6\, 2027 thr
  ough January 12\, 2027.\nRaid bosses change at 6:00 a.m. local time.\n\n
  ▸ Raid Hour\nMega Latios Raid Hour will take place on January 6 from 6:0
- 0 p.m. to 7:00 p.m. local time.\n\n━━ RAIDS ━━\nPokémon: Mega Lat
- ios\n\n━━ SHINY ━━\nIf you’re lucky\, you may encounter Shiny La
- tios.\nPokémon: Latios\, Mega Latios\n\n🔗 https://leekduck.com/events/
- mega-latios-in-mega-raids-january-2027/
+ 0 p.m. to 7:00 p.m. local time.\n\n▸ Install as App\nAdd Leek Duck to yo
+ ur home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen 
+ to open it like an app\, one tap away.\n\n━━ RAIDS ━━\nPokémon: M
+ ega Latios\n\n━━ SHINY ━━\nIf you’re lucky\, you may encounter S
+ hiny Latios.\nPokémon: Latios\, Mega Latios\n\n🔗 https://leekduck.com/
+ events/mega-latios-in-mega-raids-january-2027/
 URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Shadow Palkia in Shadow Raids
 DTSTART;TZID=Europe/Lisbon:20270106T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
 DESCRIPTION:Shadow Palkia will appear in five-star Shadow Raids from Januar
- y 6\, 2027 through February 2\, 2027.\n\n━━ RAIDS ━━\n▸ Appearin
- g in 5-Star Shadow Raids\nPokémon: Palkia\n\n🔗 https://leekduck.com/ev
- ents/shadow-palkia-in-shadow-raids-january-2027/
+ y 6\, 2027 through February 2\, 2027.\n\n▸ Install as App\nAdd Leek Duck
+  to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home S
+ creen to open it like an app\, one tap away.\n\n━━ RAIDS ━━\n▸ A
+ ppearing in 5-Star Shadow Raids\nPokémon: Palkia\n\n🔗 https://leekduck
+ .com/events/shadow-palkia-in-shadow-raids-january-2027/
 URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Latios Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270106T180000
 DTEND;TZID=Europe/Lisbon:20270106T190000
 DESCRIPTION:A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. t
  o 7:00 p.m. local time. The featured Pokémon will appear more frequently 
- in Mega Raids during this hour.\n\n🔗 https://leekduck.com/events/raidho
- ur20270106/
+ in Mega Raids during this hour.\n\n▸ Install as App\nAdd Leek Duck to yo
+ ur home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen 
+ to open it like an app\, one tap away.\n\n🔗 https://leekduck.com/events
+ /raidhour20270106/
 URL:https://leekduck.com/events/raidhour20270106/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Machop Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270107T180000
 DTEND;TZID=Europe/Lisbon:20270107T190000
 DESCRIPTION:Machop will appear more frequently in the wild from 6:00 p.m. t
  o 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Can
- dy.\n\n━━ SPAWNS ━━\nPokémon: Machop\n\n🔗 https://leekduck.com
- /events/pokemonspotlighthour2027-01-07/
+ dy.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Insta
+ ll the App\nAdd Leek Duck to your Home Screen to open it like an app\, one
+  tap away.\n\n━━ SPAWNS ━━\nPokémon: Machop\n\n🔗 https://leekd
+ uck.com/events/pokemonspotlighthour2027-01-07/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:froslass-super-mega-raid-day-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Froslass Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270109T140000
 DTEND;TZID=Europe/Lisbon:20270109T170000
 DESCRIPTION:A chilling spectral presence arrives! Mega Froslass makes its P
  okémon GO debut during Froslass Super Mega Raid Day on Saturday\, January
-  9\, 2027\, from 2:00 p.m. to 5:00 p.m. local time!\n\n━━ BONUSES ━
- ━\n• Remote Raid limit increased to 20 from Friday\, January 8\, at 4:
- 00 p.m. to Saturday\, January 9\, 2027\, at 8:00 p.m. PST\n• Receive up 
- to six free Raid Passes from spinning Gym Photo Discs\n• Froslass caught
-  from Super Mega Raids will have Mega Level 1 unlocked\n• Increased chan
- ce of encountering Shiny Froslass from Super Mega Raids\n\n▸ Event Ticke
- t\nFor US$4.99 (or the equivalent pricing tier in your local currency)\, y
- ou can purchase a ticket that grants the following bonuses.\n• Receive u
- p to 14 Raid Passes from spinning Gym Photo Discs\n• Increased chance to
-  get Rare Candy XL from Raid Battles\n• An additional 5\,000 XP from Sup
- er Mega Raids\n• An additional 5\,000 Stardust from Super Mega Raids\nTh
- ese bonuses will be effective on Saturday\, January 9\, 2027\, from 2:00 p
- .m. to 5:00 p.m. local time.\nTickets can be gifted to friends at Great Fr
- iends or higher. Purchases\, including gifts\, are non-refundable\, subjec
- t to applicable law and the Terms of Service. Tickets cannot be purchased 
- with PokéCoins.\nThe in-game ticket will be available until Saturday\, Ja
- nuary 9\, 2027\, at 5:00 p.m. local time.\n\n━━ FEATURES ━━\n▸ M
- ega Froslass Debut\nMega Froslass\, an Ice- and Ghost-type Pokémon\, will
-  make its Pokémon GO debut in Super Mega Raids. If you’re lucky\, you m
- ay encounter a Shiny one!\n\n▸ New Mega Level: Super Max\nMega Froslass 
- can reach Super Max Level for the first time. Raise its Mega Level to Max 
- first\, then use Froslass Mega Energy to reach Super Max. Mega Evolving al
- one will not be enough\; participating in Mega Raids provides the addition
- al Mega Energy you need.\n\n▸ Weather Ball+ (Ice)\nFroslass can use the 
- additional Charged Attack Ice-type Weather Ball+ while Mega Evolved.\n• 
- Trainer Battles: 50 power.\n• Raid Battles: 125 power.\nThe attack becom
- es more powerful as Froslass’s Mega Level increases.\n\n▸ Global Chall
- enge\nComplete Raid Battles alongside Trainers worldwide to finish Global 
- Challenge tiers. The challenge runs from Friday\, January 8\, at 5:00 p.m.
-  to Saturday\, January 9\, 2027\, at 8:00 p.m. PST.\nThe completed tiers d
- etermine the strength of the following rewards\, available from Monday\, J
- anuary 11\, at 12:00 p.m. to Sunday\, January 24\, 2027\, at 12:00 p.m. PS
- T:\n• Mega Froslass at Mega Level 1 or higher will receive a boost to Ic
- e-type Weather Ball+’s base power. This bonus does not apply in GO Battl
- e League.\n• Mega Froslass at Super Max Level will receive a CP boost.\n
- Completing more tiers increases the boosts. Exact boost amounts have not b
- een announced.\n\n▸ Where can I find Super Mega Raids?\nSuper Mega Raids
-  may only appear at certain Gyms and require teamwork. Use the Pokémon GO
-  Map to find potential raid locations and raids already in progress. You c
- an also check nearby community meetups in advance to coordinate with other
-  Trainers.\n\n━━ RAIDS ━━\n▸ Featured Pokémon\nMega Froslass wi
- ll appear in Super Mega Raids. After defeating it\, Trainers can encounter
-  Froslass with Mega Level 1 unlocked.\n\n▸ Encounter after defeating Meg
- a Froslass\nPokémon: Froslass\n\n━━ RESEARCH ━━\nTimed Research w
- ill be available during the event\, with rewards including one Premium Bat
- tle Pass and an encounter with Houndoom.\nThe tasks and other rewards belo
- w are expected based on Clefable Super Mega Raid Day and will be confirmed
-  when the event begins.\nComplete the Timed Research tasks and claim their
-  rewards before the research expires.\n\n━━ SHINY ━━\nTrainers wil
- l have an increased chance of encountering Shiny Froslass from Super Mega 
- Raids.\nPokémon: Froslass\n\n🔗 https://leekduck.com/events/froslass-su
- per-mega-raid-day-2027/
+  9\, 2027\, from 2:00 p.m. to 5:00 p.m. local time!\n\n▸ Install as App\
+ nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck 
+ to your Home Screen to open it like an app\, one tap away.\n\n━━ BONUS
+ ES ━━\n• Remote Raid limit increased to 20 from Friday\, January 8\,
+  at 4:00 p.m. to Saturday\, January 9\, 2027\, at 8:00 p.m. PST\n• Recei
+ ve up to six free Raid Passes from spinning Gym Photo Discs\n• Froslass 
+ caught from Super Mega Raids will have Mega Level 1 unlocked\n• Increase
+ d chance of encountering Shiny Froslass from Super Mega Raids\n\n▸ Event
+  Ticket\nFor US$4.99 (or the equivalent pricing tier in your local currenc
+ y)\, you can purchase a ticket that grants the following bonuses.\n• Rec
+ eive up to 14 Raid Passes from spinning Gym Photo Discs\n• Increased cha
+ nce to get Rare Candy XL from Raid Battles\n• An additional 5\,000 XP fr
+ om Super Mega Raids\n• An additional 5\,000 Stardust from Super Mega Rai
+ ds\nThese bonuses will be effective on Saturday\, January 9\, 2027\, from 
+ 2:00 p.m. to 5:00 p.m. local time.\nTickets can be gifted to friends at Gr
+ eat Friends or higher. Purchases\, including gifts\, are non-refundable\, 
+ subject to applicable law and the Terms of Service. Tickets cannot be purc
+ hased with PokéCoins.\nThe in-game ticket will be available until Saturda
+ y\, January 9\, 2027\, at 5:00 p.m. local time.\n\n━━ FEATURES ━━\
+ n▸ Mega Froslass Debut\nMega Froslass\, an Ice- and Ghost-type Pokémon\
+ , will make its Pokémon GO debut in Super Mega Raids. If you’re lucky\,
+  you may encounter a Shiny one!\n\n▸ New Mega Level: Super Max\nMega Fro
+ slass can reach Super Max Level for the first time. Raise its Mega Level t
+ o Max first\, then use Froslass Mega Energy to reach Super Max. Mega Evolv
+ ing alone will not be enough\; participating in Mega Raids provides the ad
+ ditional Mega Energy you need.\n\n▸ Weather Ball+ (Ice)\nFroslass can us
+ e the additional Charged Attack Ice-type Weather Ball+ while Mega Evolved.
+ \n• Trainer Battles: 50 power.\n• Raid Battles: 125 power.\nThe attack
+  becomes more powerful as Froslass’s Mega Level increases.\n\n▸ Global
+  Challenge\nComplete Raid Battles alongside Trainers worldwide to finish G
+ lobal Challenge tiers. The challenge runs from Friday\, January 8\, at 5:0
+ 0 p.m. to Saturday\, January 9\, 2027\, at 8:00 p.m. PST.\nThe completed t
+ iers determine the strength of the following rewards\, available from Mond
+ ay\, January 11\, at 12:00 p.m. to Sunday\, January 24\, 2027\, at 12:00 p
+ .m. PST:\n• Mega Froslass at Mega Level 1 or higher will receive a boost
+  to Ice-type Weather Ball+’s base power. This bonus does not apply in GO
+  Battle League.\n• Mega Froslass at Super Max Level will receive a CP bo
+ ost.\nCompleting more tiers increases the boosts. Exact boost amounts have
+  not been announced.\n\n▸ Where can I find Super Mega Raids?\nSuper Mega
+  Raids may only appear at certain Gyms and require teamwork. Use the Poké
+ mon GO Map to find potential raid locations and raids already in progress.
+  You can also check nearby community meetups in advance to coordinate with
+  other Trainers.\n\n━━ RAIDS ━━\n▸ Featured Pokémon\nMega Frosl
+ ass will appear in Super Mega Raids. After defeating it\, Trainers can enc
+ ounter Froslass with Mega Level 1 unlocked.\n\n▸ Encounter after defeati
+ ng Mega Froslass\nPokémon: Froslass\n\n━━ RESEARCH ━━\nTimed Rese
+ arch will be available during the event\, with rewards including one Premi
+ um Battle Pass and an encounter with Houndoom.\nThe tasks and other reward
+ s below are expected based on Clefable Super Mega Raid Day and will be con
+ firmed when the event begins.\nComplete the Timed Research tasks and claim
+  their rewards before the research expires.\n\n━━ SHINY ━━\nTraine
+ rs will have an increased chance of encountering Shiny Froslass from Super
+  Mega Raids.\nPokémon: Froslass\n\n🔗 https://leekduck.com/events/frosl
+ ass-super-mega-raid-day-2027/
 URL:https://leekduck.com/events/froslass-super-mega-raid-day-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270109T140000
 DTEND;TZID=Europe/Lisbon:20270109T170000
@@ -2124,7 +2169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Slowpoke during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270111T060000
 DTEND;TZID=Europe/Lisbon:20270111T210000
@@ -2134,13 +2179,15 @@ DESCRIPTION:Dynamax Slowpoke may appear in Max Battles from January 11\, 20
  Power Spots will refresh more frequently.\n• Additional Power Spots will
   be active on Mondays compared to the rest of the week.\n• Max Battles w
  ill rotate to feature different Dynamax Pokémon.\nPokémon: Slowpoke\n\n
- 🔗 https://leekduck.com/events/max-mondays-2027-01-11/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n🔗 https://leekduck.com/events/max-mondays-2027-01-11/
 URL:https://leekduck.com/events/max-mondays-2027-01-11/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 12\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270112T100000
 DTEND;TZID=Europe/Lisbon:20270118T200000
@@ -2149,14 +2196,16 @@ DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explor
  Timed Research week\, you’ll be able to select one of three paths: Explo
  re\, Catch\, or Battle. Your choice will shape the Timed Research tasks an
  d bonuses throughout the week.\nYou may have different research opportunit
- ies than other Trainers.\n\n▸ Related Events\n\n━━ FEATURES ━━\n
- ▸ Choose a Path\nYou can choose one of the following Timed Research path
- s:\n• Explore\n• Catch\n• Battle\nYour choice will determine your Ti
- med Research tasks and bonuses throughout the week. Specific bonuses have 
- not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Research Deta
- ils\nTimed Research tasks and rewards will be added here when available.\n
- \n🔗 https://leekduck.com/events/choose-your-path-daydream-destinations-
- 2027-01-12/
+ ies than other Trainers.\n\n▸ Related Events\n\n▸ Install as App\nAdd 
+ Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to yo
+ ur Home Screen to open it like an app\, one tap away.\n\n━━ FEATURES 
+ ━━\n▸ Choose a Path\nYou can choose one of the following Timed Resea
+ rch paths:\n• Explore\n• Catch\n• Battle\nYour choice will determine
+  your Timed Research tasks and bonuses throughout the week. Specific bonus
+ es have not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Resea
+ rch Details\nTimed Research tasks and rewards will be added here when avai
+ lable.\n\n🔗 https://leekduck.com/events/choose-your-path-daydream-desti
+ nations-2027-01-12/
 URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
  -01-12/
 TRANSP:TRANSPARENT
@@ -2164,7 +2213,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-le
  ague-edition@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Ultra League: Mega Edition and Jungle Cup: Great League Editio
  n
 DTSTART:20270112T210000Z
@@ -2184,102 +2233,110 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Latias in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270113T060000
 DTEND;TZID=Europe/Lisbon:20270119T220000
 DESCRIPTION:Mega Latias will appear in Mega Raids from January 13\, 2027 th
  rough January 19\, 2027.\nRaid bosses change at 6:00 a.m. local time.\n\n
  ▸ Raid Hour\nMega Latias Raid Hour will take place on January 13 from 6:
- 00 p.m. to 7:00 p.m. local time.\n\n━━ RAIDS ━━\nPokémon: Mega La
- tias\n\n━━ SHINY ━━\nIf you’re lucky\, you may encounter Shiny L
- atias.\nPokémon: Latias\, Mega Latias\n\n🔗 https://leekduck.com/events
- /mega-latias-in-mega-raids-january-2027/
+ 00 p.m. to 7:00 p.m. local time.\n\n▸ Install as App\nAdd Leek Duck to y
+ our home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen
+  to open it like an app\, one tap away.\n\n━━ RAIDS ━━\nPokémon: 
+ Mega Latias\n\n━━ SHINY ━━\nIf you’re lucky\, you may encounter 
+ Shiny Latias.\nPokémon: Latias\, Mega Latias\n\n🔗 https://leekduck.com
+ /events/mega-latias-in-mega-raids-january-2027/
 URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Latias Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270113T180000
 DTEND;TZID=Europe/Lisbon:20270113T190000
 DESCRIPTION:A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. t
  o 7:00 p.m. local time. The featured Pokémon will appear more frequently 
- in Mega Raids during this hour.\n\n🔗 https://leekduck.com/events/raidho
- ur20270113/
+ in Mega Raids during this hour.\n\n▸ Install as App\nAdd Leek Duck to yo
+ ur home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen 
+ to open it like an app\, one tap away.\n\n🔗 https://leekduck.com/events
+ /raidhour20270113/
 URL:https://leekduck.com/events/raidhour20270113/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Shroomish Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270114T180000
 DTEND;TZID=Europe/Lisbon:20270114T190000
 DESCRIPTION:Shroomish will appear more frequently in the wild from 6:00 p.m
  . to 7:00 p.m. local time on January 14. The special bonus is 2× Catch St
- ardust.\n\n━━ SPAWNS ━━\nPokémon: Shroomish\n\n🔗 https://leekd
- uck.com/events/pokemonspotlighthour2027-01-14/
+ ardust.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ I
+ nstall the App\nAdd Leek Duck to your Home Screen to open it like an app\,
+  one tap away.\n\n━━ SPAWNS ━━\nPokémon: Shroomish\n\n🔗 https:
+ //leekduck.com/events/pokemonspotlighthour2027-01-14/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Charcadet Community Day
 DTSTART;TZID=Europe/Lisbon:20270116T140000
 DTEND;TZID=Europe/Lisbon:20270116T170000
 DESCRIPTION:Charcadet\, the Fire Child Pokémon\, is the featured Pokémon 
  for January Community Day.\nThe event takes place on Saturday\, January 16
- \, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n━━ BONUSES ━━
- \n• Increased Spawns\n• 3x Catch Stardust\n• 2x Catch Candy\n• 2x 
- Chance for Trainers level 31 and up to receive Candy XL from catching Pok
- émon\n• 3-hour Incense\n• 1-hour Lures*\n• One additional Special T
- rade for a maximum of two for the day*\n• 50% less Stardust for trades*\
- n* The one-hour Lure Module bonus and both trade bonuses run until 9:00 p.
- m. local time.\nThe three-hour Incense bonus excludes Daily Adventure Ince
- nse. Take a few snapshots during Community Day for a surprise.\n\n━━ F
- EATURES ━━\n▸ Featured Attacks\nEvolve Charcadet from 2:00 p.m. to 9
- :00 p.m. local time to get an Armarouge that knows the Charged Attack Armo
- r Cannon or a Ceruledge that knows the Charged Attack Bitter Blade.\n\n▸
-  Armor Cannon\n• In Trainer Battles\, Armor Cannon has 90 power and lowe
- rs the user’s Defense by two stages.\n• In Gyms and raids\, Armor Cann
- on has 160 power.\n\n▸ Bitter Blade\n• In Trainer Battles\, Bitter Bla
- de has 60 power and raises the user’s Defense by one stage.\n• In Gyms
-  and raids\, Bitter Blade has 75 power.\n\n▸ Limited-Time Evolution Requ
- irements\nWith Charcadet as your buddy\, defeat three Psychic-type Pokémo
- n to evolve it into Armarouge\, or defeat three Ghost-type Pokémon to evo
- lve it into Ceruledge. The usual evolution requirements return at 9:00 p.m
- . local time.\n\n▸ Lure Module Bonus\nBetween 2:00 p.m. and 9:00 p.m. lo
- cal time\, regular Lure Modules are much more likely to attract Charcadet.
-  These Charcadet have an increased chance of being Shiny and may have a Sp
- ecial Background.\n\n▸ Community Ambassador Check-In Timed Research\nChe
- ck in at a Community Ambassador meetup to unlock Timed Research that rewar
- ds Charcadet encounters with a Special Background and premium items. Find 
- a nearby meetup on the Pokémon GO event map.\n\n━━ SPAWNS ━━\nCha
- rcadet will appear more often in the wild. You may encounter a Shiny Charc
- adet or one with a Special Background.\nPokémon: Charcadet\n\n━━ RESE
- ARCH ━━\n▸ Field Research\nCatch Charcadet to earn rewards such as S
- tardust\, Ultra Balls\, and Charcadet encounters. Some tasks may reward a 
- Charcadet encounter with a Special Background.\n• Catch 3 Charcadet → 
- Charcadet\, Great Ball ×5\, Ultra Ball ×2\, Pinap Berry ×2\, Stardust 
- ×500\n\n▸ Special Background Tasks\n• Catch 5 Pokémon while in a Par
- ty → Charcadet\n• Catch 50 Pokémon → Charcadet\n\n▸ Special Resea
- rch\nThe Special Research ticket costs US$1.99 or the equivalent in your l
- ocal currency. Rewards include three Charcadet encounters with a Special B
- ackground\, additional Charcadet encounters\, one Premium Battle Pass\, an
- d one Rare Candy XL.\n\n━━ SHINY ━━\nYou’ll have an increased ch
- ance of encountering Shiny Charcadet during the event. Shiny Charcadet can
-  evolve into Shiny Armarouge or Shiny Ceruledge.\nPokémon: Charcadet\, Ar
- marouge\, Ceruledge\n\n🔗 https://leekduck.com/events/january-communityd
- ay2027/
+ \, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n▸ Install as App\nA
+ dd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to
+  your Home Screen to open it like an app\, one tap away.\n\n━━ BONUSES
+  ━━\n• Increased Spawns\n• 3x Catch Stardust\n• 2x Catch Candy\n
+ • 2x Chance for Trainers level 31 and up to receive Candy XL from catchi
+ ng Pokémon\n• 3-hour Incense\n• 1-hour Lures*\n• One additional Spe
+ cial Trade for a maximum of two for the day*\n• 50% less Stardust for tr
+ ades*\n* The one-hour Lure Module bonus and both trade bonuses run until 9
+ :00 p.m. local time.\nThe three-hour Incense bonus excludes Daily Adventur
+ e Incense. Take a few snapshots during Community Day for a surprise.\n\n
+ ━━ FEATURES ━━\n▸ Featured Attacks\nEvolve Charcadet from 2:00 p
+ .m. to 9:00 p.m. local time to get an Armarouge that knows the Charged Att
+ ack Armor Cannon or a Ceruledge that knows the Charged Attack Bitter Blade
+ .\n\n▸ Armor Cannon\n• In Trainer Battles\, Armor Cannon has 90 power 
+ and lowers the user’s Defense by two stages.\n• In Gyms and raids\, Ar
+ mor Cannon has 160 power.\n\n▸ Bitter Blade\n• In Trainer Battles\, Bi
+ tter Blade has 60 power and raises the user’s Defense by one stage.\n•
+  In Gyms and raids\, Bitter Blade has 75 power.\n\n▸ Limited-Time Evolut
+ ion Requirements\nWith Charcadet as your buddy\, defeat three Psychic-type
+  Pokémon to evolve it into Armarouge\, or defeat three Ghost-type Pokémo
+ n to evolve it into Ceruledge. The usual evolution requirements return at 
+ 9:00 p.m. local time.\n\n▸ Lure Module Bonus\nBetween 2:00 p.m. and 9:00
+  p.m. local time\, regular Lure Modules are much more likely to attract Ch
+ arcadet. These Charcadet have an increased chance of being Shiny and may h
+ ave a Special Background.\n\n▸ Community Ambassador Check-In Timed Resea
+ rch\nCheck in at a Community Ambassador meetup to unlock Timed Research th
+ at rewards Charcadet encounters with a Special Background and premium item
+ s. Find a nearby meetup on the Pokémon GO event map.\n\n━━ SPAWNS ━
+ ━\nCharcadet will appear more often in the wild. You may encounter a Shi
+ ny Charcadet or one with a Special Background.\nPokémon: Charcadet\n\n━
+ ━ RESEARCH ━━\n▸ Field Research\nCatch Charcadet to earn rewards s
+ uch as Stardust\, Ultra Balls\, and Charcadet encounters. Some tasks may r
+ eward a Charcadet encounter with a Special Background.\n• Catch 3 Charca
+ det → Charcadet\, Great Ball ×5\, Ultra Ball ×2\, Pinap Berry ×2\, St
+ ardust ×500\n\n▸ Special Background Tasks\n• Catch 5 Pokémon while i
+ n a Party → Charcadet\n• Catch 50 Pokémon → Charcadet\n\n▸ Specia
+ l Research\nThe Special Research ticket costs US$1.99 or the equivalent in
+  your local currency. Rewards include three Charcadet encounters with a Sp
+ ecial Background\, additional Charcadet encounters\, one Premium Battle Pa
+ ss\, and one Rare Candy XL.\n\n━━ SHINY ━━\nYou’ll have an incre
+ ased chance of encountering Shiny Charcadet during the event. Shiny Charca
+ det can evolve into Shiny Armarouge or Shiny Ceruledge.\nPokémon: Charcad
+ et\, Armarouge\, Ceruledge\n\n🔗 https://leekduck.com/events/january-com
+ munityday2027/
 URL:https://leekduck.com/events/january-communityday2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-inteleon-max-battle-day-makeup@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:[Makeup] Gigantamax Inteleon Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270117T140000
 DTEND;TZID=Europe/Lisbon:20270117T170000
@@ -2287,30 +2344,32 @@ DESCRIPTION:Gigantamax Inteleon returns on Sunday\, January 17\, 2027\, fro
  m 2:00 p.m. to 5:00 p.m. local time. This makeup event is only available i
  n time zones from GMT+8 through GMT+14.\nPokémon GO announced this makeup
   event after technical issues affected Trainers during the December 5 Max 
- Battle Day.\n\n━━ BONUSES ━━\nThe following bonuses apply from 2:0
- 0 p.m. to 5:00 p.m. local time.\n• Collect up to 1\,600 Max Particles\n
- • All Power Spots will host Gigantamax Battles\n• Power Spots will ref
- resh more frequently\n• More Power Spots will be active\n• 8× Max Par
- ticles from Power Spots\n• Up to three Special Trades for the day\n\n▸
-  Max Particles from exploring\nFrom midnight to 5:00 p.m. local time on Ja
- nuary 17\, collect all available Max Particles in the Nearby menu to activ
- ate these bonuses.\n• 2× Max Particles from exploring\n• 1/4 the usua
- l walking distance to earn Max Particles\n\n▸ Remote Raids\nThe daily Re
- mote Raid limit increases from 10 to 20 from Saturday\, January 16\, at 4:
- 00 p.m. to Sunday\, January 17\, at 1:00 a.m. PST (GMT−8).\n\n━━ FEA
- TURES ━━\nGigantamax Inteleon returns to six-star Max Battles at Power
-  Spots. If you’re lucky\, you may encounter a Shiny one!\nPokémon: Giga
- ntamax Inteleon\n\n━━ RESEARCH ━━\n▸ Event Ticket\nTrainers in a
- ffected regions who bought a ticket for the original event will automatica
- lly receive the same ticket\, Timed Research\, and bonuses for the makeup 
- event. No new tickets will be available for purchase.\n\n🔗 https://leek
- duck.com/events/gigantamax-inteleon-max-battle-day-makeup/
+ Battle Day.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n
+ ▸ Install the App\nAdd Leek Duck to your Home Screen to open it like an 
+ app\, one tap away.\n\n━━ BONUSES ━━\nThe following bonuses apply 
+ from 2:00 p.m. to 5:00 p.m. local time.\n• Collect up to 1\,600 Max Part
+ icles\n• All Power Spots will host Gigantamax Battles\n• Power Spots w
+ ill refresh more frequently\n• More Power Spots will be active\n• 8× 
+ Max Particles from Power Spots\n• Up to three Special Trades for the day
+ \n\n▸ Max Particles from exploring\nFrom midnight to 5:00 p.m. local tim
+ e on January 17\, collect all available Max Particles in the Nearby menu t
+ o activate these bonuses.\n• 2× Max Particles from exploring\n• 1/4 t
+ he usual walking distance to earn Max Particles\n\n▸ Remote Raids\nThe d
+ aily Remote Raid limit increases from 10 to 20 from Saturday\, January 16\
+ , at 4:00 p.m. to Sunday\, January 17\, at 1:00 a.m. PST (GMT−8).\n\n━
+ ━ FEATURES ━━\nGigantamax Inteleon returns to six-star Max Battles a
+ t Power Spots. If you’re lucky\, you may encounter a Shiny one!\nPokémo
+ n: Gigantamax Inteleon\n\n━━ RESEARCH ━━\n▸ Event Ticket\nTraine
+ rs in affected regions who bought a ticket for the original event will aut
+ omatically receive the same ticket\, Timed Research\, and bonuses for the 
+ makeup event. No new tickets will be available for purchase.\n\n🔗 https
+ ://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
 URL:https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Mareanie during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270118T060000
 DTEND;TZID=Europe/Lisbon:20270118T210000
@@ -2320,13 +2379,15 @@ DESCRIPTION:Dynamax Mareanie may appear in Max Battles from January 18\, 20
  Power Spots will refresh more frequently.\n• Additional Power Spots will
   be active on Mondays compared to the rest of the week.\n• Max Battles w
  ill rotate to feature different Dynamax Pokémon.\nPokémon: Mareanie\n\n
- 🔗 https://leekduck.com/events/max-mondays-2027-01-18/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n🔗 https://leekduck.com/events/max-mondays-2027-01-18/
 URL:https://leekduck.com/events/max-mondays-2027-01-18/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Gone Fishing
 DTSTART;TZID=Europe/Lisbon:20270119T100000
 DTEND;TZID=Europe/Lisbon:20270125T200000
@@ -2335,70 +2396,72 @@ DESCRIPTION:Wishiwashi makes its Pokémon GO debut in Party Play encounters
  odules attract event-themed Pokémon\, Dondozo and Pyukumuku appear in rai
  ds\, and an event GO Pass offers rewards and milestone bonuses.\nThe event
   runs from January 19\, 2027 at 10 am to January 25\, 2027 at 8 pm local t
- ime.\n\n━━ BONUSES ━━\nReach Major Milestones on GO Pass: Gone Fis
- hing to unlock these bonuses.\n\n▸ Tier 1 – Starting at Rank 1\n• Ra
- iny Lure Modules activated during the event will last twice as long\n• G
- O Pass Deluxe: 2× XP for winning Raid Battles\n\n▸ Tier 2 – Starting 
- at Rank 20\n• 2× XP for Nice Throws or better\nKeep an eye out for addi
- tional bonus tasks for this GO Pass during the event.\n\n━━ FEATURES 
- ━━\n▸ Pokémon Debut\nWishiwashi makes its Pokémon GO debut in Part
- y Play encounters!\nPokémon: Wishiwashi (Solo Form)\, Wishiwashi (School 
- Form)\nThere’s strength in numbers! Wishiwashi changes form during Train
- er Battles depending on its remaining HP:\n• School Form: While its HP i
- s at least 25% of its maximum\, Wishiwashi’s Attack and Defense are incr
- eased by one stage.\n• Solo Form: When its HP falls below 25%\, Wishiwas
- hi loses those boosts.\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nLook 
- for these Pokémon and other event-themed encounters in the wild.\nPokémo
- n: Goldeen\, Magikarp\, Remoraid\, Finneon\n\n▸ Rainy Lure Modules\nRain
- y Lure Modules will attract only these event-themed Pokémon during the ev
- ent. If you’re very lucky\, you may encounter a Shiny Gyarados or Shiny 
- Wailord!\nPokémon: Slowpoke\, Shellder\, Staryu\, Magikarp\, Gyarados\, L
- apras\, Feraligatr\, Sharpedo\, Wailmer\, Dewpider\, Arrokuda\n\n▸ Janua
- ry 22 at 10 am to January 25 at 8 pm local time\nRainy Lure Modules can al
- so attract these Pokémon:\nPokémon: Starmie\, Mantine\, Wailord\, Frilli
- sh\, Mareanie\n\n━━ RAIDS ━━\nThe following Pokémon will appear i
- n raids.\n\n▸ One-Star Raids\nTatsugiri appears in a different form in e
- ach region:\n• Curly Form: Europe\, the Middle East\, and Africa\n• Dr
- oopy Form: The Americas\n• Stretchy Form: Asia-Pacific\nPokémon: Tatsug
- iri (Curly)\n100% IV CP\nPokémon: Tatsugiri (Droopy)\n100% IV CP\nPokémo
- n: Tatsugiri (Stretchy)\n100% IV CP\n\n▸ Three-Star Raids\nPokémon: Pyu
- kumuku\n100% IV CP\nPokémon: Dondozo\n100% IV CP\n\n━━ RESEARCH ━
- ━\n▸ Field Research Task Rewards\nEvent-themed Field Research offers e
- ncounters with event-themed Pokémon. Some tasks also award Slowbro Mega E
- nergy. Task details have not been announced yet.\n\n━━ GO PASS ━━\
- n▸ GO Pass: Gone Fishing\nThe free GO Pass and paid GO Pass Deluxe are a
- vailable during the event\, from January 19 at 10 am to January 25\, 2027 
- at 8 pm local time. Trainers automatically receive the free pass when it b
- egins. Collect GO Points to increase your rank and unlock rewards.\nThere 
- is no daily GO Point limit for catching Pokémon\, hatching Eggs\, and win
- ning raids from January 23\, 2027 at 10 am through January 25 at 8 pm loca
- l time.\n\n▸ GO Pass Deluxe\n• US$4.99: Upgrade to GO Pass Deluxe for 
- additional rewards and faster progression.\n• US$6.99: GO Pass Deluxe + 
- 6 Ranks also provides enough GO Points to reach Rank 7.\nDeluxe includes r
- ewards from both tracks. You can upgrade while the pass is available and c
- laim rewards from ranks you have already unlocked. Prices use the equivale
- nt local currency tier\; ticket and Deluxe availability may vary by region
- .\nClaim unlocked rewards before January 27\, 2027 at 8 pm local time\, wh
- en they expire.\n\n▸ Featured Rewards\nThe free GO Pass includes:\n• E
- ncounters with event-themed Pokémon\n• A Rainy Lure Module\n• A Premi
- um Battle Pass\n• Golden Razz Berries\n• Additional rewards\nGO Pass D
- eluxe also includes:\n• Additional encounters with event-themed Pokémon
- \n• An event-themed avatar pose\n• Premium Battle Passes\n• A Rainy 
- Lure Module\n• Additional rewards\nUnlock the milestone bonuses listed i
- n the Bonuses section as you progress.\n\n━━ SHINY ━━\n▸ Shiny T
- atsugiri Debut\nShiny Tatsugiri becomes available in Pokémon GO for the f
- irst time\, if you’re lucky!\nPokémon: Tatsugiri (Curly)\, Tatsugiri (D
- roopy)\, Tatsugiri (Stretchy)\nShiny Wishiwashi and Shiny Arrokuda are not
-  available. The other announced wild\, Rainy Lure Module\, and raid Pokém
- on have a chance to be Shiny.\n\n🔗 https://leekduck.com/events/gone-fis
- hing-2027/
+ ime.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Inst
+ all the App\nAdd Leek Duck to your Home Screen to open it like an app\, on
+ e tap away.\n\n━━ BONUSES ━━\nReach Major Milestones on GO Pass: G
+ one Fishing to unlock these bonuses.\n\n▸ Tier 1 – Starting at Rank 1\
+ n• Rainy Lure Modules activated during the event will last twice as long
+ \n• GO Pass Deluxe: 2× XP for winning Raid Battles\n\n▸ Tier 2 – St
+ arting at Rank 20\n• 2× XP for Nice Throws or better\nKeep an eye out f
+ or additional bonus tasks for this GO Pass during the event.\n\n━━ FEA
+ TURES ━━\n▸ Pokémon Debut\nWishiwashi makes its Pokémon GO debut i
+ n Party Play encounters!\nPokémon: Wishiwashi (Solo Form)\, Wishiwashi (S
+ chool Form)\nThere’s strength in numbers! Wishiwashi changes form during
+  Trainer Battles depending on its remaining HP:\n• School Form: While it
+ s HP is at least 25% of its maximum\, Wishiwashi’s Attack and Defense ar
+ e increased by one stage.\n• Solo Form: When its HP falls below 25%\, Wi
+ shiwashi loses those boosts.\n\n━━ SPAWNS ━━\n▸ Wild Encounters\
+ nLook for these Pokémon and other event-themed encounters in the wild.\nP
+ okémon: Goldeen\, Magikarp\, Remoraid\, Finneon\n\n▸ Rainy Lure Modules
+ \nRainy Lure Modules will attract only these event-themed Pokémon during 
+ the event. If you’re very lucky\, you may encounter a Shiny Gyarados or 
+ Shiny Wailord!\nPokémon: Slowpoke\, Shellder\, Staryu\, Magikarp\, Gyarad
+ os\, Lapras\, Feraligatr\, Sharpedo\, Wailmer\, Dewpider\, Arrokuda\n\n▸
+  January 22 at 10 am to January 25 at 8 pm local time\nRainy Lure Modules 
+ can also attract these Pokémon:\nPokémon: Starmie\, Mantine\, Wailord\, 
+ Frillish\, Mareanie\n\n━━ RAIDS ━━\nThe following Pokémon will ap
+ pear in raids.\n\n▸ One-Star Raids\nTatsugiri appears in a different for
+ m in each region:\n• Curly Form: Europe\, the Middle East\, and Africa\n
+ • Droopy Form: The Americas\n• Stretchy Form: Asia-Pacific\nPokémon: 
+ Tatsugiri (Curly)\n100% IV CP\nPokémon: Tatsugiri (Droopy)\n100% IV CP\nP
+ okémon: Tatsugiri (Stretchy)\n100% IV CP\n\n▸ Three-Star Raids\nPokémo
+ n: Pyukumuku\n100% IV CP\nPokémon: Dondozo\n100% IV CP\n\n━━ RESEARCH
+  ━━\n▸ Field Research Task Rewards\nEvent-themed Field Research offe
+ rs encounters with event-themed Pokémon. Some tasks also award Slowbro Me
+ ga Energy. Task details have not been announced yet.\n\n━━ GO PASS ━
+ ━\n▸ GO Pass: Gone Fishing\nThe free GO Pass and paid GO Pass Deluxe a
+ re available during the event\, from January 19 at 10 am to January 25\, 2
+ 027 at 8 pm local time. Trainers automatically receive the free pass when 
+ it begins. Collect GO Points to increase your rank and unlock rewards.\nTh
+ ere is no daily GO Point limit for catching Pokémon\, hatching Eggs\, and
+  winning raids from January 23\, 2027 at 10 am through January 25 at 8 pm 
+ local time.\n\n▸ GO Pass Deluxe\n• US$4.99: Upgrade to GO Pass Deluxe 
+ for additional rewards and faster progression.\n• US$6.99: GO Pass Delux
+ e + 6 Ranks also provides enough GO Points to reach Rank 7.\nDeluxe includ
+ es rewards from both tracks. You can upgrade while the pass is available a
+ nd claim rewards from ranks you have already unlocked. Prices use the equi
+ valent local currency tier\; ticket and Deluxe availability may vary by re
+ gion.\nClaim unlocked rewards before January 27\, 2027 at 8 pm local time\
+ , when they expire.\n\n▸ Featured Rewards\nThe free GO Pass includes:\n
+ • Encounters with event-themed Pokémon\n• A Rainy Lure Module\n• A 
+ Premium Battle Pass\n• Golden Razz Berries\n• Additional rewards\nGO P
+ ass Deluxe also includes:\n• Additional encounters with event-themed Pok
+ émon\n• An event-themed avatar pose\n• Premium Battle Passes\n• A R
+ ainy Lure Module\n• Additional rewards\nUnlock the milestone bonuses lis
+ ted in the Bonuses section as you progress.\n\n━━ SHINY ━━\n▸ Sh
+ iny Tatsugiri Debut\nShiny Tatsugiri becomes available in Pokémon GO for 
+ the first time\, if you’re lucky!\nPokémon: Tatsugiri (Curly)\, Tatsugi
+ ri (Droopy)\, Tatsugiri (Stretchy)\nShiny Wishiwashi and Shiny Arrokuda ar
+ e not available. The other announced wild\, Rainy Lure Module\, and raid P
+ okémon have a chance to be Shiny.\n\n🔗 https://leekduck.com/events/gon
+ e-fishing-2027/
 URL:https://leekduck.com/events/gone-fishing-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league@poke
  mon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Master League: Mega Edition and Master League
 DTSTART:20270119T210000Z
 DTEND:20270126T210000Z
@@ -2415,23 +2478,25 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Mawile in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270120T060000
 DTEND;TZID=Europe/Lisbon:20270126T220000
 DESCRIPTION:Mega Mawile will appear in Mega Raids from January 20\, 2027 th
  rough January 26\, 2027.\nRaid bosses change at 6:00 a.m. local time.\n\n
- ━━ RAIDS ━━\nPokémon: Mega Mawile\n\n━━ SHINY ━━\nIf you
- ’re lucky\, you may encounter Shiny Mawile.\nPokémon: Mawile\, Mega Maw
- ile\n\n🔗 https://leekduck.com/events/mega-mawile-in-mega-raids-january-
- 2027/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n━━ RAIDS ━━\nPokémon: Mega Mawile\n\n━━ SHINY ━━\n
+ If you’re lucky\, you may encounter Shiny Mawile.\nPokémon: Mawile\, Me
+ ga Mawile\n\n🔗 https://leekduck.com/events/mega-mawile-in-mega-raids-ja
+ nuary-2027/
 URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027@pokemon-go-cal
  endar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20270120T060000
 DTEND;TZID=Europe/Lisbon:20270126T220000
@@ -2439,91 +2504,99 @@ DESCRIPTION:Raikou\, Entei\, and Suicune will appear in five-star raid batt
  les from January 20\, 2027 through January 26\, 2027.\nRaid bosses change 
  at 6:00 a.m. local time.\n\n▸ Raid Hour\nRaikou\, Entei\, and Suicune Ra
  id Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local ti
- me.\n\n━━ RAIDS ━━\nPokémon: Raikou\n100% IV CP\nPokémon: Entei\
- n100% IV CP\nPokémon: Suicune\n100% IV CP\n\n━━ SHINY ━━\nIf you
- ’re lucky\, you may encounter Shiny Raikou\, Shiny Entei\, or Shiny Suic
- une.\nPokémon: Raikou\, Entei\, Suicune\n\n🔗 https://leekduck.com/even
- ts/raikou-entei-suicune-in-5-star-raid-battles-january-2027/
+ me.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Insta
+ ll the App\nAdd Leek Duck to your Home Screen to open it like an app\, one
+  tap away.\n\n━━ RAIDS ━━\nPokémon: Raikou\n100% IV CP\nPokémon:
+  Entei\n100% IV CP\nPokémon: Suicune\n100% IV CP\n\n━━ SHINY ━━\n
+ If you’re lucky\, you may encounter Shiny Raikou\, Shiny Entei\, or Shin
+ y Suicune.\nPokémon: Raikou\, Entei\, Suicune\n\n🔗 https://leekduck.co
+ m/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/
 URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
  -january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270120T180000
 DTEND;TZID=Europe/Lisbon:20270120T190000
 DESCRIPTION:A Raid Hour featuring Raikou\, Entei\, and Suicune is scheduled
   from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear
-  more frequently in five-star raids during this hour.\n\n🔗 https://leek
- duck.com/events/raidhour20270120/
+  more frequently in five-star raids during this hour.\n\n▸ Install as Ap
+ p\nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duc
+ k to your Home Screen to open it like an app\, one tap away.\n\n🔗 https
+ ://leekduck.com/events/raidhour20270120/
 URL:https://leekduck.com/events/raidhour20270120/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270121T180000
 DTEND;TZID=Europe/Lisbon:20270121T190000
 DESCRIPTION:Goldeen\, Remoraid\, and Finneon will appear more frequently in
   the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The specia
- l bonus is 2× Evolution XP.\n\n━━ SPAWNS ━━\nPokémon: Goldeen\, 
- Remoraid\, Finneon\n\n🔗 https://leekduck.com/events/pokemonspotlighthou
- r2027-01-21/
+ l bonus is 2× Evolution XP.\n\n▸ Install as App\nAdd Leek Duck to your 
+ home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to 
+ open it like an app\, one tap away.\n\n━━ SPAWNS ━━\nPokémon: Gol
+ deen\, Remoraid\, Finneon\n\n🔗 https://leekduck.com/events/pokemonspotl
+ ighthour2027-01-21/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gigantamax-toxtricity-max-battle-day-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Gigantamax Toxtricity Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270123T140000
 DTEND;TZID=Europe/Lisbon:20270123T170000
 DESCRIPTION:The Gigantamax Toxtricity Max Battle Day event will take place 
- on January 23\, 2027 from 2 pm to 5 pm local time.\n\n━━ BONUSES ━
- ━\nThe following bonuses will be active during the event.\n• Max Parti
- cle collection limit increased to 1\,600\n• All Power Spots will host Gi
- gantamax Battles\n• Power Spots will refresh more frequently\n• Additi
- onal Power Spots will be active\n• 8× Max Particles from Power Spots\n
- • Up to three Special Trades for the day\n• From January 22 at 4:00 p.
- m. to January 23 at 8:00 p.m. PST (GMT −8)\, the daily Remote Raid limit
-  will increase from 10 to 20\nThe following bonuses will be active on Janu
- ary 23\, 2027\, from 12:00 a.m. to 5:00 p.m. local time.\n• 2× Max Part
- icles from exploring*\n• 1/4 Adventuring distance to receive Max Particl
- es**\n*Trainers can collect Max Particles via the Nearby menu each day by 
- exploring. Adventure Sync can help make sure your distance counts! Keep an
-  eye on the Nearby menu for the icon that shows when Max Particles are rea
- dy to collect.\n**For these bonuses to apply\, Trainers must first collect
-  all Max Particles available in the Nearby menu.\n\n▸ Event Ticket\nFor 
- US$4.99 (or the equivalent pricing tier in your local currency)\, you’ll
-  be able to access event-exclusive Timed Research.\nTimed Research rewards
-  include the following.\n• 1 Max Mushroom\n• 25\,000 XP\n• 6\,400 Ma
- x Particles\nYou’ll also receive the following bonus.\n• 2× XP from M
- ax Battles\nThis Timed Research will be effective on Saturday\, January 23
- \, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n━━ FEATURES ━
- ━\n▸ Featured Pokémon\nThe following Pokémon will appear in six-star
-  Max Battles!\nPokémon: Gigantamax Toxtricity\nYou won’t know whether y
- ou’ve encountered Toxtricity’s Amped Form or Low Key Form until after 
- you’ve defeated Gigantamax Toxtricity. If you’re lucky\, you might eve
- n encounter a Shiny one!\n\n▸ Where can I find Max Battles?\nMax Battles
-  appear at Power Spots and require teamwork. Use the Pokémon GO Map to fi
- nd active battles and locations where battles may appear during the event.
- \nYou can also check nearby events for community meetups hosted by Communi
- ty Ambassadors\, or find your community to coordinate with other Trainers.
- \n\n━━ RESEARCH ━━\nFor US$4.99 (or the equivalent pricing tier in
-  your local currency)\, you’ll be able to access event-exclusive Timed R
- esearch\, which rewards 1 Max Mushroom\, 25\,000 XP\, 6\,400 Max Particles
- \, and 2× XP from Max Battles.\nNote: The Timed Research here is based on
-  previous events and is not yet confirmed.\n\n🔗 https://leekduck.com/ev
- ents/gigantamax-toxtricity-max-battle-day-2027/
+ on January 23\, 2027 from 2 pm to 5 pm local time.\n\n▸ Install as App\n
+ Add Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck t
+ o your Home Screen to open it like an app\, one tap away.\n\n━━ BONUSE
+ S ━━\nThe following bonuses will be active during the event.\n• Max 
+ Particle collection limit increased to 1\,600\n• All Power Spots will ho
+ st Gigantamax Battles\n• Power Spots will refresh more frequently\n• A
+ dditional Power Spots will be active\n• 8× Max Particles from Power Spo
+ ts\n• Up to three Special Trades for the day\n• From January 22 at 4:0
+ 0 p.m. to January 23 at 8:00 p.m. PST (GMT −8)\, the daily Remote Raid l
+ imit will increase from 10 to 20\nThe following bonuses will be active on 
+ January 23\, 2027\, from 12:00 a.m. to 5:00 p.m. local time.\n• 2× Max 
+ Particles from exploring*\n• 1/4 Adventuring distance to receive Max Par
+ ticles**\n*Trainers can collect Max Particles via the Nearby menu each day
+  by exploring. Adventure Sync can help make sure your distance counts! Kee
+ p an eye on the Nearby menu for the icon that shows when Max Particles are
+  ready to collect.\n**For these bonuses to apply\, Trainers must first col
+ lect all Max Particles available in the Nearby menu.\n\n▸ Event Ticket\n
+ For US$4.99 (or the equivalent pricing tier in your local currency)\, you
+ ’ll be able to access event-exclusive Timed Research.\nTimed Research re
+ wards include the following.\n• 1 Max Mushroom\n• 25\,000 XP\n• 6\,4
+ 00 Max Particles\nYou’ll also receive the following bonus.\n• 2× XP f
+ rom Max Battles\nThis Timed Research will be effective on Saturday\, Janua
+ ry 23\, 2027\, from 2:00 p.m. to 5:00 p.m. local time.\n\n━━ FEATURES 
+ ━━\n▸ Featured Pokémon\nThe following Pokémon will appear in six-s
+ tar Max Battles!\nPokémon: Gigantamax Toxtricity\nYou won’t know whethe
+ r you’ve encountered Toxtricity’s Amped Form or Low Key Form until aft
+ er you’ve defeated Gigantamax Toxtricity. If you’re lucky\, you might 
+ even encounter a Shiny one!\n\n▸ Where can I find Max Battles?\nMax Batt
+ les appear at Power Spots and require teamwork. Use the Pokémon GO Map to
+  find active battles and locations where battles may appear during the eve
+ nt.\nYou can also check nearby events for community meetups hosted by Comm
+ unity Ambassadors\, or find your community to coordinate with other Traine
+ rs.\n\n━━ RESEARCH ━━\nFor US$4.99 (or the equivalent pricing tier
+  in your local currency)\, you’ll be able to access event-exclusive Time
+ d Research\, which rewards 1 Max Mushroom\, 25\,000 XP\, 6\,400 Max Partic
+ les\, and 2× XP from Max Battles.\nNote: The Timed Research here is based
+  on previous events and is not yet confirmed.\n\n🔗 https://leekduck.com
+ /events/gigantamax-toxtricity-max-battle-day-2027/
 URL:https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Max Battle Day
 DTSTART;TZID=Europe/Lisbon:20270123T140000
 DTEND;TZID=Europe/Lisbon:20270123T170000
@@ -2535,7 +2608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Dynamax Trapinch during Max Monday
 DTSTART;TZID=Europe/Lisbon:20270125T060000
 DTEND;TZID=Europe/Lisbon:20270125T210000
@@ -2545,13 +2618,15 @@ DESCRIPTION:Dynamax Trapinch may appear in Max Battles from January 25\, 20
  Power Spots will refresh more frequently.\n• Additional Power Spots will
   be active on Mondays compared to the rest of the week.\n• Max Battles w
  ill rotate to feature different Dynamax Pokémon.\nPokémon: Trapinch\n\n
- 🔗 https://leekduck.com/events/max-mondays-2027-01-25/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n🔗 https://leekduck.com/events/max-mondays-2027-01-25/
 URL:https://leekduck.com/events/max-mondays-2027-01-25/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Choose Your Path: Daydream Destinations (January 26\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270126T100000
 DTEND;TZID=Europe/Lisbon:20270201T200000
@@ -2560,14 +2635,16 @@ DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explor
  Timed Research week\, you’ll be able to select one of three paths: Explo
  re\, Catch\, or Battle. Your choice will shape the Timed Research tasks an
  d bonuses throughout the week.\nYou may have different research opportunit
- ies than other Trainers.\n\n▸ Related Events\n\n━━ FEATURES ━━\n
- ▸ Choose a Path\nYou can choose one of the following Timed Research path
- s:\n• Explore\n• Catch\n• Battle\nYour choice will determine your Ti
- med Research tasks and bonuses throughout the week. Specific bonuses have 
- not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Research Deta
- ils\nTimed Research tasks and rewards will be added here when available.\n
- \n🔗 https://leekduck.com/events/choose-your-path-daydream-destinations-
- 2027-01-26/
+ ies than other Trainers.\n\n▸ Related Events\n\n▸ Install as App\nAdd 
+ Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to yo
+ ur Home Screen to open it like an app\, one tap away.\n\n━━ FEATURES 
+ ━━\n▸ Choose a Path\nYou can choose one of the following Timed Resea
+ rch paths:\n• Explore\n• Catch\n• Battle\nYour choice will determine
+  your Timed Research tasks and bonuses throughout the week. Specific bonus
+ es have not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Resea
+ rch Details\nTimed Research tasks and rewards will be added here when avai
+ lable.\n\n🔗 https://leekduck.com/events/choose-your-path-daydream-desti
+ nations-2027-01-26/
 URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
  -01-26/
 TRANSP:TRANSPARENT
@@ -2575,7 +2652,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-3@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, and 
  Master League: Mega Edition
 DTSTART:20270126T210000Z
@@ -2597,78 +2674,88 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Mega Steelix in Mega Raids
 DTSTART;TZID=Europe/Lisbon:20270127T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
 DESCRIPTION:Mega Steelix will appear in Mega Raids from January 27\, 2027 t
  hrough February 2\, 2027.\nRaid bosses change at 6:00 a.m. local time.\n\n
- ━━ RAIDS ━━\nPokémon: Mega Steelix\n\n━━ SHINY ━━\nIf you
- ’re lucky\, you may encounter Shiny Steelix.\nPokémon: Steelix\, Mega S
- teelix\n\n🔗 https://leekduck.com/events/mega-steelix-in-mega-raids-janu
- ary-2027/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n━━ RAIDS ━━\nPokémon: Mega Steelix\n\n━━ SHINY ━━\
+ nIf you’re lucky\, you may encounter Shiny Steelix.\nPokémon: Steelix\,
+  Mega Steelix\n\n🔗 https://leekduck.com/events/mega-steelix-in-mega-rai
+ ds-january-2027/
 URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Reshiram in 5-star Raid Battles
 DTSTART;TZID=Europe/Lisbon:20270127T060000
 DTEND;TZID=Europe/Lisbon:20270202T220000
 DESCRIPTION:Reshiram will appear in five-star raid battles from January 27\
  , 2027 through February 2\, 2027.\nRaid bosses change at 6:00 a.m. local t
  ime.\n\n▸ Raid Hour\nReshiram Raid Hour will take place on January 27 fr
- om 6:00 p.m. to 7:00 p.m. local time.\n\n━━ RAIDS ━━\nPokémon: Re
- shiram\n100% IV CP\n\n━━ SHINY ━━\nIf you’re lucky\, you may enc
- ounter Shiny Reshiram.\nPokémon: Reshiram\n\n🔗 https://leekduck.com/ev
- ents/reshiram-in-5-star-raid-battles-january-2027/
+ om 6:00 p.m. to 7:00 p.m. local time.\n\n▸ Install as App\nAdd Leek Duck
+  to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home S
+ creen to open it like an app\, one tap away.\n\n━━ RAIDS ━━\nPoké
+ mon: Reshiram\n100% IV CP\n\n━━ SHINY ━━\nIf you’re lucky\, you 
+ may encounter Shiny Reshiram.\nPokémon: Reshiram\n\n🔗 https://leekduck
+ .com/events/reshiram-in-5-star-raid-battles-january-2027/
 URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
  7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Reshiram Raid Hour
 DTSTART;TZID=Europe/Lisbon:20270127T180000
 DTEND;TZID=Europe/Lisbon:20270127T190000
 DESCRIPTION:A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7
  :00 p.m. local time. The featured Pokémon will appear more frequently in 
- five-star raids during this hour.\n\n🔗 https://leekduck.com/events/raid
- hour20270127/
+ five-star raids during this hour.\n\n▸ Install as App\nAdd Leek Duck to 
+ your home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Scree
+ n to open it like an app\, one tap away.\n\n🔗 https://leekduck.com/even
+ ts/raidhour20270127/
 URL:https://leekduck.com/events/raidhour20270127/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Stunky Spotlight Hour
 DTSTART;TZID=Europe/Lisbon:20270128T180000
 DTEND;TZID=Europe/Lisbon:20270128T190000
 DESCRIPTION:Stunky will appear more frequently in the wild from 6:00 p.m. t
  o 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP.\n
- \n━━ SPAWNS ━━\nPokémon: Stunky\n\n🔗 https://leekduck.com/even
- ts/pokemonspotlighthour2027-01-28/
+ \n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install th
+ e App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap 
+ away.\n\n━━ SPAWNS ━━\nPokémon: Stunky\n\n🔗 https://leekduck.c
+ om/events/pokemonspotlighthour2027-01-28/
 URL:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Super Mega Raid Day
 DTSTART;TZID=Europe/Lisbon:20270130T140000
 DTEND;TZID=Europe/Lisbon:20270130T170000
 DESCRIPTION:The Super Mega Raid Day event will take place on January 30\, 2
- 027 from 2 pm to 5 pm. Stay tuned for more details.\n\n🔗 https://leekdu
- ck.com/events/super-mega-raid-day-january-30-2027/
+ 027 from 2 pm to 5 pm. Stay tuned for more details.\n\n▸ Install as App\
+ nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck 
+ to your Home Screen to open it like an app\, one tap away.\n\n🔗 https:/
+ /leekduck.com/events/super-mega-raid-day-january-30-2027/
 URL:https://leekduck.com/events/super-mega-raid-day-january-30-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league@pokem
  on-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition and Master League
 DTSTART:20270202T210000Z
 DTEND:20270209T210000Z
@@ -2684,20 +2771,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:February Community Day
 DTSTART;TZID=Europe/Lisbon:20270206T140000
 DTEND;TZID=Europe/Lisbon:20270206T170000
 DESCRIPTION:The February Community Day event will take place on February 6\
- , 2027 from 2 pm to 5 pm. Stay tuned for more details.\n\n🔗 https://lee
- kduck.com/events/february-communityday2027/
+ , 2027 from 2 pm to 5 pm. Stay tuned for more details.\n\n▸ Install as A
+ pp\nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Du
+ ck to your Home Screen to open it like an app\, one tap away.\n\n🔗 http
+ s://leekduck.com/events/february-communityday2027/
 URL:https://leekduck.com/events/february-communityday2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-leag
  ue-edition_2027-go-euic-cup@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Ultra League: Mega Edition\, Love Cup: Great League Edition\, 
  and 2027 GO EUIC Cup
 DTSTART:20270209T210000Z
@@ -2724,19 +2813,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Raid Day
 DTSTART;TZID=Europe/Lisbon:20270213T140000
 DTEND;TZID=Europe/Lisbon:20270213T170000
 DESCRIPTION:The Raid Day event will take place on February 13\, 2027 from 2
-  pm to 5 pm. Stay tuned for more details.\n\n🔗 https://leekduck.com/eve
- nts/raid-day-february-2027/
+  pm to 5 pm. Stay tuned for more details.\n\n▸ Install as App\nAdd Leek 
+ Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your Ho
+ me Screen to open it like an app\, one tap away.\n\n🔗 https://leekduck.
+ com/events/raid-day-february-2027/
 URL:https://leekduck.com/events/raid-day-february-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Choose Your Path: Daydream Destinations (February 16\, 2027)
 DTSTART;TZID=Europe/Lisbon:20270216T100000
 DTEND;TZID=Europe/Lisbon:20270221T200000
@@ -2745,14 +2836,16 @@ DESCRIPTION:Choose Your Path Timed Research gives you the freedom to explor
  Timed Research week\, you’ll be able to select one of three paths: Explo
  re\, Catch\, or Battle. Your choice will shape the Timed Research tasks an
  d bonuses throughout the week.\nYou may have different research opportunit
- ies than other Trainers.\n\n▸ Related Events\n\n━━ FEATURES ━━\n
- ▸ Choose a Path\nYou can choose one of the following Timed Research path
- s:\n• Explore\n• Catch\n• Battle\nYour choice will determine your Ti
- med Research tasks and bonuses throughout the week. Specific bonuses have 
- not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Research Deta
- ils\nTimed Research tasks and rewards will be added here when available.\n
- \n🔗 https://leekduck.com/events/choose-your-path-daydream-destinations-
- 2027-02-16/
+ ies than other Trainers.\n\n▸ Related Events\n\n▸ Install as App\nAdd 
+ Leek Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to yo
+ ur Home Screen to open it like an app\, one tap away.\n\n━━ FEATURES 
+ ━━\n▸ Choose a Path\nYou can choose one of the following Timed Resea
+ rch paths:\n• Explore\n• Catch\n• Battle\nYour choice will determine
+  your Timed Research tasks and bonuses throughout the week. Specific bonus
+ es have not yet been announced.\n\n━━ RESEARCH ━━\n▸ Timed Resea
+ rch Details\nTimed Research tasks and rewards will be added here when avai
+ lable.\n\n🔗 https://leekduck.com/events/choose-your-path-daydream-desti
+ nations-2027-02-16/
 URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
  -02-16/
 TRANSP:TRANSPARENT
@@ -2760,7 +2853,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-gre
  at-league-edition_2027-go-euic-cup@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Master League: Mega Edition\, Mega Catch Cup: Great League Edi
  tion\, and 2027 GO EUIC Cup
 DTSTART:20270216T210000Z
@@ -2791,7 +2884,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART:20270219T010000Z
 DTEND:20270221T090000Z
@@ -2801,91 +2894,93 @@ DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Pok
  nter\, Kaohsiung\, Taiwan Event hours: 9:00 a.m. – 5:00 p.m. GMT+8 each 
  day Ticket price: NT$818\nAn in-person ticket is required for daytime even
  t gameplay. The ticket provides one selected event day. Optional add-ons e
- xtend citywide gameplay\, and Ultra Night is sold separately.\n\n━━ BO
- NUSES ━━\n▸ Ticket Holder Bonuses\nTicket holders will receive the f
- ollowing bonuses during the in-person event:\n• Increased chance of enco
- untering Shiny Pokémon\n• 1/2 Hatch Distance for Eggs placed in Incubat
- ors during the event\n• Up to 6 Special Trades per day\n• 1/2 Stardust
-  cost for trades\n• Up to 9 daily Raid Passes from spinning Gym Photo Di
- scs\n\n▸ More Buddy Hearts\n• Earn up to 3 hearts per day for playing 
- with your buddy.\n• Earn up to 3 hearts per day for taking snapshots of 
- your buddy.\n• Earn up to 3 hearts per day for following a Route with yo
- ur buddy.\n• Earn up to 3 hearts per day for visiting a new place with y
- our buddy.\nUsing a Poffin doubles the hearts from each of these four acti
- vities to up to 6 per day.\n\n━━ FEATURES ━━\n▸ Type: Null and S
- hiny Poipole\nType: Null will be available in five-star raids and event Sp
- ecial Research. To evolve Type: Null into Silvally\, earn 20 hearts with i
- t as your buddy and use 50 Candy.\nThe in-person ticket includes Masterwor
- k Research leading to an encounter with Shiny Poipole. The in-person versi
- on is available earlier and is easier to complete than the global version.
-  This Masterwork Research does not expire\, so you can finish it at your o
- wn pace.\n\n▸ Four New Costumed Pikachu\nPikachu wearing costumes inspir
- ed by Elio and Selene will appear: Elio’s cap\, Selene’s beanie\, Elio
- ’s hat\, and Selene’s hat.\nPokémon: Pikachu wearing Elio's cap\, Pik
- achu wearing Selene's beanie\, Pikachu wearing Elio's hat\, Pikachu wearin
- g Selene's hat\nEncounter these Pikachu through Incense\, including Daily 
- Adventure Incense\, event Field Research\, and up to 12 GO Snapshot surpri
- ses per day.\n\n▸ Ultra Night\nUltra Night is a separately ticketed even
- ing event at the venue after the daytime Tour experience\, with Ultra Beas
- t raids\, nighttime wild encounters\, quick Timed Research\, and special e
- ntertainment.\nDates: February 19–21\, 2027 Time: 5:00 p.m. – 7:00 p.m
- . GMT+8 Add-on ticket price: NT$529\nUltra Night attendees get 5\,000 addi
- tional XP from completed raids and 2× Candy for catching Pokémon. These 
- Ultra Beasts rotate through five-star raids during the night:\nPokémon: N
- ihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, Kartana\, Guzzlo
- rd\, Stakataka\, Blacephalon\nLearn more:Ultra Night at Pokémon GO Tour: 
- Alola – Kaohsiung\n\n━━ SPAWNS ━━\n▸ Explore Four Habitats\nCh
- oose your starting habitat when purchasing your ticket\, then explore all 
- four habitats around the venue.\n\n▸ Masterful Training Ground\nPokémon
- : Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowlet\, Litten\, Popp
- lio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimian\, Komala\n\n▸
-  Abundant Rocky Reef\nPokémon: Alolan Geodude\, Alolan Marowak\, Rowlet\,
-  Litten\, Popplio\, Rockruff\, Mareanie\, Dewpider\, Fomantis\, Wimpod\, B
- ruxish\n\n▸ Uncanny Mini Mart\nPokémon: Alolan Raichu\, Alolan Sandshre
- w\, Alolan Vulpix\, Alolan Meowth\, Rowlet\, Litten\, Popplio\, Grubbin\, 
- Sandygast\, Togedemaru\, Mimikyu\n\n▸ Paradise Surf Shack\nPokémon: Alo
- lan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\, Litten\, Popplio
- \, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\, Jangmo-o\n\n▸ 
- Across the Habitats\nDrampa and Dhelmise will be rarer encounters in all f
- our habitats.\nPokémon: Drampa\, Dhelmise\n\n▸ Incense Encounters\nInce
- nse\, including Daily Adventure Incense\, will attract the four costumed P
- ikachu and these Unown:\nPokémon: Pikachu wearing Elio's cap\, Pikachu we
- aring Selene's beanie\, Pikachu wearing Elio's hat\, Pikachu wearing Selen
- e's hat\, Unown A\, Unown L\, Unown M\, Unown N\, Unown O\, Unown S\, Unow
- n U\n\n━━ EGGS ━━\nThe following Pokémon will hatch from Eggs obt
- ained during the event.\n\n▸ 2 km Eggs\nPokémon: Alolan Sandshrew\, Alo
- lan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geodude\, Alolan Grim
- er\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokémon: Rockruff\, Sal
- andit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs\nAll four Oricori
- o styles and Comfey will be available. Shiny Comfey makes its Pokémon GO 
- debut at the in-person events.\nPokémon: Oricorio (Baile Style)\, Oricori
- o (Pom-Pom Style)\, Oricorio (Pa'u Style)\, Oricorio (Sensu Style)\, Comfe
- y\n\n━━ RAIDS ━━\n▸ Three-Star Raids\nPokémon: Pyukumuku\n\n▸
-  Five-Star Raids\nType: Null\, Solgaleo\, and Lunala will appear in five-s
- tar raids.\nPokémon: Type: Null\, Solgaleo\, Lunala\n\n━━ RESEARCH 
- ━━\n▸ Special Research\nThe in-person event includes a Special Resea
- rch story with an encounter with Type: Null. This story is different from 
- the global event’s research.\n\n▸ Masterwork Research: Shiny Poipole\n
- Ticket holders receive Masterwork Research leading to Shiny Poipole. It do
- es not expire.\n\n▸ Habitat Timed Research\nComplete shorter Timed Resea
- rch in each of the venue’s four habitats to progress a larger Timed Rese
- arch. Rewards include encounters with Tapu Koko\, Tapu Lele\, Tapu Bulu\, 
- and Tapu Fini.\nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bulu\, Tapu Fini\n\
- n▸ Field Research\nEvent-themed Field Research offers encounters with th
- e new costumed Pikachu.\n\n━━ SHINY ━━\n▸ Shiny Debuts\nType: Nu
- ll debuts with its Shiny form in five-star raids\, and Shiny Comfey makes 
- its Pokémon GO debut from 10 km Eggs.\nPokémon: Type: Null\, Comfey\n\n
- ▸ Shiny Poipole\nYour event ticket includes Masterwork Research that lea
- ds to an encounter with Shiny Poipole.\nPokémon: Poipole\nThe four costum
- ed Pikachu can also be Shiny. Their Shiny sprites will be added once they 
- are available.\n\n🔗 https://leekduck.com/events/pokemon-go-tour-alola-k
- aohsiung-2027/
+ xtend citywide gameplay\, and Ultra Night is sold separately.\n\n▸ Insta
+ ll as App\nAdd Leek Duck to your home screen.\n\n▸ Install the App\nAdd 
+ Leek Duck to your Home Screen to open it like an app\, one tap away.\n\n
+ ━━ BONUSES ━━\n▸ Ticket Holder Bonuses\nTicket holders will rece
+ ive the following bonuses during the in-person event:\n• Increased chanc
+ e of encountering Shiny Pokémon\n• 1/2 Hatch Distance for Eggs placed i
+ n Incubators during the event\n• Up to 6 Special Trades per day\n• 1/2
+  Stardust cost for trades\n• Up to 9 daily Raid Passes from spinning Gym
+  Photo Discs\n\n▸ More Buddy Hearts\n• Earn up to 3 hearts per day for
+  playing with your buddy.\n• Earn up to 3 hearts per day for taking snap
+ shots of your buddy.\n• Earn up to 3 hearts per day for following a Rout
+ e with your buddy.\n• Earn up to 3 hearts per day for visiting a new pla
+ ce with your buddy.\nUsing a Poffin doubles the hearts from each of these 
+ four activities to up to 6 per day.\n\n━━ FEATURES ━━\n▸ Type: N
+ ull and Shiny Poipole\nType: Null will be available in five-star raids and
+  event Special Research. To evolve Type: Null into Silvally\, earn 20 hear
+ ts with it as your buddy and use 50 Candy.\nThe in-person ticket includes 
+ Masterwork Research leading to an encounter with Shiny Poipole. The in-per
+ son version is available earlier and is easier to complete than the global
+  version. This Masterwork Research does not expire\, so you can finish it 
+ at your own pace.\n\n▸ Four New Costumed Pikachu\nPikachu wearing costum
+ es inspired by Elio and Selene will appear: Elio’s cap\, Selene’s bean
+ ie\, Elio’s hat\, and Selene’s hat.\nPokémon: Pikachu wearing Elio's 
+ cap\, Pikachu wearing Selene's beanie\, Pikachu wearing Elio's hat\, Pikac
+ hu wearing Selene's hat\nEncounter these Pikachu through Incense\, includi
+ ng Daily Adventure Incense\, event Field Research\, and up to 12 GO Snapsh
+ ot surprises per day.\n\n▸ Ultra Night\nUltra Night is a separately tick
+ eted evening event at the venue after the daytime Tour experience\, with U
+ ltra Beast raids\, nighttime wild encounters\, quick Timed Research\, and 
+ special entertainment.\nDates: February 19–21\, 2027 Time: 5:00 p.m. –
+  7:00 p.m. GMT+8 Add-on ticket price: NT$529\nUltra Night attendees get 5\
+ ,000 additional XP from completed raids and 2× Candy for catching Pokémo
+ n. These Ultra Beasts rotate through five-star raids during the night:\nPo
+ kémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, Kartana
+ \, Guzzlord\, Stakataka\, Blacephalon\nLearn more:Ultra Night at Pokémon 
+ GO Tour: Alola – Kaohsiung\n\n━━ SPAWNS ━━\n▸ Explore Four Hab
+ itats\nChoose your starting habitat when purchasing your ticket\, then exp
+ lore all four habitats around the venue.\n\n▸ Masterful Training Ground\
+ nPokémon: Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowlet\, Litt
+ en\, Popplio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimian\, Koma
+ la\n\n▸ Abundant Rocky Reef\nPokémon: Alolan Geodude\, Alolan Marowak\,
+  Rowlet\, Litten\, Popplio\, Rockruff\, Mareanie\, Dewpider\, Fomantis\, W
+ impod\, Bruxish\n\n▸ Uncanny Mini Mart\nPokémon: Alolan Raichu\, Alolan
+  Sandshrew\, Alolan Vulpix\, Alolan Meowth\, Rowlet\, Litten\, Popplio\, G
+ rubbin\, Sandygast\, Togedemaru\, Mimikyu\n\n▸ Paradise Surf Shack\nPok
+ émon: Alolan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\, Litten
+ \, Popplio\, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\, Jangmo
+ -o\n\n▸ Across the Habitats\nDrampa and Dhelmise will be rarer encounter
+ s in all four habitats.\nPokémon: Drampa\, Dhelmise\n\n▸ Incense Encoun
+ ters\nIncense\, including Daily Adventure Incense\, will attract the four 
+ costumed Pikachu and these Unown:\nPokémon: Pikachu wearing Elio's cap\, 
+ Pikachu wearing Selene's beanie\, Pikachu wearing Elio's hat\, Pikachu wea
+ ring Selene's hat\, Unown A\, Unown L\, Unown M\, Unown N\, Unown O\, Unow
+ n S\, Unown U\n\n━━ EGGS ━━\nThe following Pokémon will hatch fro
+ m Eggs obtained during the event.\n\n▸ 2 km Eggs\nPokémon: Alolan Sands
+ hrew\, Alolan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geodude\, A
+ lolan Grimer\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokémon: Rock
+ ruff\, Salandit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs\nAll fo
+ ur Oricorio styles and Comfey will be available. Shiny Comfey makes its Po
+ kémon GO debut at the in-person events.\nPokémon: Oricorio (Baile Style)
+ \, Oricorio (Pom-Pom Style)\, Oricorio (Pa'u Style)\, Oricorio (Sensu Styl
+ e)\, Comfey\n\n━━ RAIDS ━━\n▸ Three-Star Raids\nPokémon: Pyukum
+ uku\n\n▸ Five-Star Raids\nType: Null\, Solgaleo\, and Lunala will appear
+  in five-star raids.\nPokémon: Type: Null\, Solgaleo\, Lunala\n\n━━ R
+ ESEARCH ━━\n▸ Special Research\nThe in-person event includes a Speci
+ al Research story with an encounter with Type: Null. This story is differe
+ nt from the global event’s research.\n\n▸ Masterwork Research: Shiny P
+ oipole\nTicket holders receive Masterwork Research leading to Shiny Poipol
+ e. It does not expire.\n\n▸ Habitat Timed Research\nComplete shorter Tim
+ ed Research in each of the venue’s four habitats to progress a larger Ti
+ med Research. Rewards include encounters with Tapu Koko\, Tapu Lele\, Tapu
+  Bulu\, and Tapu Fini.\nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bulu\, Tapu
+  Fini\n\n▸ Field Research\nEvent-themed Field Research offers encounters
+  with the new costumed Pikachu.\n\n━━ SHINY ━━\n▸ Shiny Debuts\n
+ Type: Null debuts with its Shiny form in five-star raids\, and Shiny Comfe
+ y makes its Pokémon GO debut from 10 km Eggs.\nPokémon: Type: Null\, Com
+ fey\n\n▸ Shiny Poipole\nYour event ticket includes Masterwork Research t
+ hat leads to an encounter with Shiny Poipole.\nPokémon: Poipole\nThe four
+  costumed Pikachu can also be Shiny. Their Shiny sprites will be added onc
+ e they are available.\n\n🔗 https://leekduck.com/events/pokemon-go-tour-
+ alola-kaohsiung-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027
 DTSTART:20270219T090000Z
 DTEND:20270221T110000Z
@@ -2900,31 +2995,33 @@ DESCRIPTION:Pokémon GO Tour’s nighttime event is back! Ultra Night is a
  applicable taxes and fees)\, and Trainers can buy up to three\, one per ni
  ght. Event gameplay is only available within Love River Bay and Pier-2 Art
   Center during the date and time on your add-on ticket. Tickets are nonref
- undable and available while supplies last.\n\n━━ BONUSES ━━\n▸ T
- icket Holder Bonuses\nUltra Night attendees receive the following bonuses 
- during event hours.\n• Additional 5\,000 XP from completed raids\n• 2
- × Candy for catching Pokémon\n\n━━ FEATURES ━━\n▸ Ultra Beast 
- Raid Timed Research\nFor each featured Ultra Beast raid\, a short Timed Re
- search will be available. Power up your Pokémon and take on more Ultra Be
- ast raids to earn Premium Battle Passes\, Candy\, and more. Each Timed Res
- earch is only available for a short time\, so complete it quickly.\n\n━
- ━ RAIDS ━━\n▸ Ultra Beast Raids\nThe following Ultra Beasts will a
- ppear in five-star raids\, rotating in this order during event hours.\nPok
- émon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, Kartana\
- , Guzzlord\, Stakataka\, Blacephalon\n\n━━ SPAWNS ━━\n▸ Nighttim
- e Wild Encounters\nPokémon: Alolan Rattata\, Clefairy\, Oddish\, Spinarak
- \, Misdreavus\, Teddiursa\, Surskit\, Lunatone\, Elgyem\, Vullaby\, Rockru
- ff\, Morelull\, Greavard\nSome Trainers might even encounter the following
-  Pokémon.\nPokémon: Umbreon\, Unown A\, Unown L\, Unown R\, Unown T\, Un
- own U\n\n▸ Related Events\n\n🔗 https://leekduck.com/events/ultra-nigh
- t-pokemon-go-tour-alola-kaohsiung-2027/
+ undable and available while supplies last.\n\n▸ Install as App\nAdd Leek
+  Duck to your home screen.\n\n▸ Install the App\nAdd Leek Duck to your H
+ ome Screen to open it like an app\, one tap away.\n\n━━ BONUSES ━━
+ \n▸ Ticket Holder Bonuses\nUltra Night attendees receive the following b
+ onuses during event hours.\n• Additional 5\,000 XP from completed raids\
+ n• 2× Candy for catching Pokémon\n\n━━ FEATURES ━━\n▸ Ultra 
+ Beast Raid Timed Research\nFor each featured Ultra Beast raid\, a short Ti
+ med Research will be available. Power up your Pokémon and take on more Ul
+ tra Beast raids to earn Premium Battle Passes\, Candy\, and more. Each Tim
+ ed Research is only available for a short time\, so complete it quickly.\n
+ \n━━ RAIDS ━━\n▸ Ultra Beast Raids\nThe following Ultra Beasts w
+ ill appear in five-star raids\, rotating in this order during event hours.
+ \nPokémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, Kar
+ tana\, Guzzlord\, Stakataka\, Blacephalon\n\n━━ SPAWNS ━━\n▸ Nig
+ httime Wild Encounters\nPokémon: Alolan Rattata\, Clefairy\, Oddish\, Spi
+ narak\, Misdreavus\, Teddiursa\, Surskit\, Lunatone\, Elgyem\, Vullaby\, R
+ ockruff\, Morelull\, Greavard\nSome Trainers might even encounter the foll
+ owing Pokémon.\nPokémon: Umbreon\, Unown A\, Unown L\, Unown R\, Unown T
+ \, Unown U\n\n▸ Related Events\n\n🔗 https://leekduck.com/events/ultra
+ -night-pokemon-go-tour-alola-kaohsiung-2027/
 URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung
  -2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART:20270219T170000Z
 DTEND:20270222T010000Z
@@ -2935,90 +3032,92 @@ DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Pok
  . PST each day Ticket price: US$30\nAn in-person ticket is required for da
  ytime event gameplay. The ticket provides one selected event day. Optional
   add-ons extend citywide gameplay\, and Ultra Night is sold separately.\n\
- n━━ BONUSES ━━\n▸ Ticket Holder Bonuses\nTicket holders will rec
- eive the following bonuses during the in-person event:\n• Increased chan
- ce of encountering Shiny Pokémon\n• 1/2 Hatch Distance for Eggs placed 
- in Incubators during the event\n• Up to 6 Special Trades per day\n• 1/
- 2 Stardust cost for trades\n• Up to 9 daily Raid Passes from spinning Gy
- m Photo Discs\n\n▸ More Buddy Hearts\n• Earn up to 3 hearts per day fo
- r playing with your buddy.\n• Earn up to 3 hearts per day for taking sna
- pshots of your buddy.\n• Earn up to 3 hearts per day for following a Rou
- te with your buddy.\n• Earn up to 3 hearts per day for visiting a new pl
- ace with your buddy.\nUsing a Poffin doubles the hearts from each of these
-  four activities to up to 6 per day.\n\n━━ FEATURES ━━\n▸ Type: 
- Null and Shiny Poipole\nType: Null will be available in five-star raids an
- d event Special Research. To evolve Type: Null into Silvally\, earn 20 hea
- rts with it as your buddy and use 50 Candy.\nThe in-person ticket includes
-  Masterwork Research leading to an encounter with Shiny Poipole. The in-pe
- rson version is available earlier and is easier to complete than the globa
- l version. This Masterwork Research does not expire\, so you can finish it
-  at your own pace.\n\n▸ Four New Costumed Pikachu\nPikachu wearing costu
- mes inspired by Elio and Selene will appear: Elio’s cap\, Selene’s bea
- nie\, Elio’s hat\, and Selene’s hat.\nPokémon: Pikachu wearing Elio's
+ n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the
+  App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap a
+ way.\n\n━━ BONUSES ━━\n▸ Ticket Holder Bonuses\nTicket holders w
+ ill receive the following bonuses during the in-person event:\n• Increas
+ ed chance of encountering Shiny Pokémon\n• 1/2 Hatch Distance for Eggs 
+ placed in Incubators during the event\n• Up to 6 Special Trades per day\
+ n• 1/2 Stardust cost for trades\n• Up to 9 daily Raid Passes from spin
+ ning Gym Photo Discs\n\n▸ More Buddy Hearts\n• Earn up to 3 hearts per
+  day for playing with your buddy.\n• Earn up to 3 hearts per day for tak
+ ing snapshots of your buddy.\n• Earn up to 3 hearts per day for followin
+ g a Route with your buddy.\n• Earn up to 3 hearts per day for visiting a
+  new place with your buddy.\nUsing a Poffin doubles the hearts from each o
+ f these four activities to up to 6 per day.\n\n━━ FEATURES ━━\n▸
+  Type: Null and Shiny Poipole\nType: Null will be available in five-star r
+ aids and event Special Research. To evolve Type: Null into Silvally\, earn
+  20 hearts with it as your buddy and use 50 Candy.\nThe in-person ticket i
+ ncludes Masterwork Research leading to an encounter with Shiny Poipole. Th
+ e in-person version is available earlier and is easier to complete than th
+ e global version. This Masterwork Research does not expire\, so you can fi
+ nish it at your own pace.\n\n▸ Four New Costumed Pikachu\nPikachu wearin
+ g costumes inspired by Elio and Selene will appear: Elio’s cap\, Selene
+ ’s beanie\, Elio’s hat\, and Selene’s hat.\nPokémon: Pikachu wearin
+ g Elio's cap\, Pikachu wearing Selene's beanie\, Pikachu wearing Elio's ha
+ t\, Pikachu wearing Selene's hat\nEncounter these Pikachu through Incense\
+ , including Daily Adventure Incense\, event Field Research\, and up to 12 
+ GO Snapshot surprises per day.\n\n▸ Ultra Night\nUltra Night is a separa
+ tely ticketed evening event at the venue after the daytime Tour experience
+ \, with Ultra Beast raids\, nighttime wild encounters\, quick Timed Resear
+ ch\, and special entertainment.\nDates: February 19–21\, 2027 Time: 6:00
+  p.m. – 8:00 p.m. PST Add-on ticket price: US$20\nUltra Night attendees 
+ get 5\,000 additional XP from completed raids and 2× Candy for catching P
+ okémon. These Ultra Beasts rotate through five-star raids during the nigh
+ t:\nPokémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, K
+ artana\, Guzzlord\, Stakataka\, Blacephalon\nLearn more:Ultra Night at Pok
+ émon GO Tour: Alola – Los Angeles\n\n━━ SPAWNS ━━\n▸ Explore 
+ Four Habitats\nChoose your starting habitat when purchasing your ticket\, 
+ then explore all four habitats around the venue.\n\n▸ Masterful Training
+  Ground\nPokémon: Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowle
+ t\, Litten\, Popplio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimia
+ n\, Komala\n\n▸ Abundant Rocky Reef\nPokémon: Alolan Geodude\, Alolan M
+ arowak\, Rowlet\, Litten\, Popplio\, Rockruff\, Mareanie\, Dewpider\, Foma
+ ntis\, Wimpod\, Bruxish\n\n▸ Uncanny Mini Mart\nPokémon: Alolan Raichu\
+ , Alolan Sandshrew\, Alolan Vulpix\, Alolan Meowth\, Rowlet\, Litten\, Pop
+ plio\, Grubbin\, Sandygast\, Togedemaru\, Mimikyu\n\n▸ Paradise Surf Sha
+ ck\nPokémon: Alolan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\,
+  Litten\, Popplio\, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\,
+  Jangmo-o\n\n▸ Across the Habitats\nDrampa and Dhelmise will be rarer en
+ counters in all four habitats.\nPokémon: Drampa\, Dhelmise\n\n▸ Incense
+  Encounters\nIncense\, including Daily Adventure Incense\, will attract th
+ e four costumed Pikachu and these Unown:\nPokémon: Pikachu wearing Elio's
   cap\, Pikachu wearing Selene's beanie\, Pikachu wearing Elio's hat\, Pika
- chu wearing Selene's hat\nEncounter these Pikachu through Incense\, includ
- ing Daily Adventure Incense\, event Field Research\, and up to 12 GO Snaps
- hot surprises per day.\n\n▸ Ultra Night\nUltra Night is a separately tic
- keted evening event at the venue after the daytime Tour experience\, with 
- Ultra Beast raids\, nighttime wild encounters\, quick Timed Research\, and
-  special entertainment.\nDates: February 19–21\, 2027 Time: 6:00 p.m. 
- – 8:00 p.m. PST Add-on ticket price: US$20\nUltra Night attendees get 5\
- ,000 additional XP from completed raids and 2× Candy for catching Pokémo
- n. These Ultra Beasts rotate through five-star raids during the night:\nPo
- kémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteela\, Kartana
- \, Guzzlord\, Stakataka\, Blacephalon\nLearn more:Ultra Night at Pokémon 
- GO Tour: Alola – Los Angeles\n\n━━ SPAWNS ━━\n▸ Explore Four H
- abitats\nChoose your starting habitat when purchasing your ticket\, then e
- xplore all four habitats around the venue.\n\n▸ Masterful Training Groun
- d\nPokémon: Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowlet\, Li
- tten\, Popplio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimian\, Ko
- mala\n\n▸ Abundant Rocky Reef\nPokémon: Alolan Geodude\, Alolan Marowak
- \, Rowlet\, Litten\, Popplio\, Rockruff\, Mareanie\, Dewpider\, Fomantis\,
-  Wimpod\, Bruxish\n\n▸ Uncanny Mini Mart\nPokémon: Alolan Raichu\, Alol
- an Sandshrew\, Alolan Vulpix\, Alolan Meowth\, Rowlet\, Litten\, Popplio\,
-  Grubbin\, Sandygast\, Togedemaru\, Mimikyu\n\n▸ Paradise Surf Shack\nPo
- kémon: Alolan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\, Litte
- n\, Popplio\, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\, Jangm
- o-o\n\n▸ Across the Habitats\nDrampa and Dhelmise will be rarer encounte
- rs in all four habitats.\nPokémon: Drampa\, Dhelmise\n\n▸ Incense Encou
- nters\nIncense\, including Daily Adventure Incense\, will attract the four
-  costumed Pikachu and these Unown:\nPokémon: Pikachu wearing Elio's cap\,
-  Pikachu wearing Selene's beanie\, Pikachu wearing Elio's hat\, Pikachu we
- aring Selene's hat\, Unown A\, Unown L\, Unown M\, Unown N\, Unown O\, Uno
- wn S\, Unown U\n\n━━ EGGS ━━\nThe following Pokémon will hatch fr
- om Eggs obtained during the event.\n\n▸ 2 km Eggs\nPokémon: Alolan Sand
- shrew\, Alolan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geodude\, 
- Alolan Grimer\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokémon: Roc
- kruff\, Salandit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs\nAll f
- our Oricorio styles and Comfey will be available. Shiny Comfey makes its P
- okémon GO debut at the in-person events.\nPokémon: Oricorio (Baile Style
- )\, Oricorio (Pom-Pom Style)\, Oricorio (Pa'u Style)\, Oricorio (Sensu Sty
- le)\, Comfey\n\n━━ RAIDS ━━\n▸ Three-Star Raids\nPokémon: Pyuku
- muku\n\n▸ Five-Star Raids\nType: Null\, Solgaleo\, and Lunala will appea
- r in five-star raids.\nPokémon: Type: Null\, Solgaleo\, Lunala\n\n━━ 
- RESEARCH ━━\n▸ Special Research\nThe in-person event includes a Spec
- ial Research story with an encounter with Type: Null. This story is differ
- ent from the global event’s research.\n\n▸ Masterwork Research: Shiny 
- Poipole\nTicket holders receive Masterwork Research leading to Shiny Poipo
- le. It does not expire.\n\n▸ Habitat Timed Research\nComplete shorter Ti
- med Research in each of the venue’s four habitats to progress a larger T
- imed Research. Rewards include encounters with Tapu Koko\, Tapu Lele\, Tap
- u Bulu\, and Tapu Fini.\nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bulu\, Tap
- u Fini\n\n▸ Field Research\nEvent-themed Field Research offers encounter
- s with the new costumed Pikachu.\n\n━━ SHINY ━━\n▸ Shiny Debuts\
- nType: Null debuts with its Shiny form in five-star raids\, and Shiny Comf
- ey makes its Pokémon GO debut from 10 km Eggs.\nPokémon: Type: Null\, Co
- mfey\n\n▸ Shiny Poipole\nYour event ticket includes Masterwork Research 
- that leads to an encounter with Shiny Poipole.\nPokémon: Poipole\nThe fou
- r costumed Pikachu can also be Shiny. Their Shiny sprites will be added on
- ce they are available.\n\n🔗 https://leekduck.com/events/pokemon-go-tour
- -alola-los-angeles-2027/
+ chu wearing Selene's hat\, Unown A\, Unown L\, Unown M\, Unown N\, Unown O
+ \, Unown S\, Unown U\n\n━━ EGGS ━━\nThe following Pokémon will ha
+ tch from Eggs obtained during the event.\n\n▸ 2 km Eggs\nPokémon: Alola
+ n Sandshrew\, Alolan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geod
+ ude\, Alolan Grimer\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokémo
+ n: Rockruff\, Salandit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs\
+ nAll four Oricorio styles and Comfey will be available. Shiny Comfey makes
+  its Pokémon GO debut at the in-person events.\nPokémon: Oricorio (Baile
+  Style)\, Oricorio (Pom-Pom Style)\, Oricorio (Pa'u Style)\, Oricorio (Sen
+ su Style)\, Comfey\n\n━━ RAIDS ━━\n▸ Three-Star Raids\nPokémon:
+  Pyukumuku\n\n▸ Five-Star Raids\nType: Null\, Solgaleo\, and Lunala will
+  appear in five-star raids.\nPokémon: Type: Null\, Solgaleo\, Lunala\n\n
+ ━━ RESEARCH ━━\n▸ Special Research\nThe in-person event includes
+  a Special Research story with an encounter with Type: Null. This story is
+  different from the global event’s research.\n\n▸ Masterwork Research:
+  Shiny Poipole\nTicket holders receive Masterwork Research leading to Shin
+ y Poipole. It does not expire.\n\n▸ Habitat Timed Research\nComplete sho
+ rter Timed Research in each of the venue’s four habitats to progress a l
+ arger Timed Research. Rewards include encounters with Tapu Koko\, Tapu Lel
+ e\, Tapu Bulu\, and Tapu Fini.\nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bul
+ u\, Tapu Fini\n\n▸ Field Research\nEvent-themed Field Research offers en
+ counters with the new costumed Pikachu.\n\n━━ SHINY ━━\n▸ Shiny 
+ Debuts\nType: Null debuts with its Shiny form in five-star raids\, and Shi
+ ny Comfey makes its Pokémon GO debut from 10 km Eggs.\nPokémon: Type: Nu
+ ll\, Comfey\n\n▸ Shiny Poipole\nYour event ticket includes Masterwork Re
+ search that leads to an encounter with Shiny Poipole.\nPokémon: Poipole\n
+ The four costumed Pikachu can also be Shiny. Their Shiny sprites will be a
+ dded once they are available.\n\n🔗 https://leekduck.com/events/pokemon-
+ go-tour-alola-los-angeles-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027
 DTSTART:20270220T020000Z
 DTEND:20270222T040000Z
@@ -3039,27 +3138,29 @@ DESCRIPTION:Pokémon GO Tour’s nighttime event is back! Ultra Night is a
  rst entry to Rose Bowl Stadium\, and you can stay inside from 5:00 p.m. to
   6:00 p.m. local time\, when citywide raids are available in the stadium. 
  Trainers arriving for Ultra Night only must pass a security scan before en
- tering.\n\n━━ BONUSES ━━\n▸ Ticket Holder Bonuses\nUltra Night a
- ttendees receive the following bonuses during event hours.\n• Additional
-  5\,000 XP from completed raids\n• 2× Candy for catching Pokémon\n\n
- ━━ FEATURES ━━\n▸ Ultra Beast Raid Timed Research\nFor each feat
- ured Ultra Beast raid\, a short Timed Research will be available. Power up
-  your Pokémon and take on more Ultra Beast raids to earn Premium Battle P
- asses\, Candy\, and more. Each Timed Research is only available for a shor
- t time\, so complete it quickly.\n\n▸ Live Set with GlitchxCity\nSpecial
-  guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Alola 
- – Los Angeles. Glitch is an electronic music producer\, content creator\
- , and Pokémon fan whose sound is inspired by video game music and pop cul
- ture.\n\n━━ RAIDS ━━\n▸ Ultra Beast Raids\nThe following Ultra B
- easts will appear in five-star raids\, rotating in this order during event
-  hours.\nPokémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celesteel
- a\, Kartana\, Guzzlord\, Stakataka\, Blacephalon\n\n━━ SPAWNS ━━\n
- ▸ Nighttime Wild Encounters\nPokémon: Alolan Rattata\, Clefairy\, Oddis
- h\, Spinarak\, Misdreavus\, Teddiursa\, Surskit\, Lunatone\, Elgyem\, Vull
- aby\, Rockruff\, Morelull\, Greavard\nSome Trainers might even encounter t
- he following Pokémon.\nPokémon: Umbreon\, Unown A\, Unown L\, Unown R\, 
- Unown T\, Unown U\n\n▸ Related Events\n\n🔗 https://leekduck.com/event
- s/ultra-night-pokemon-go-tour-alola-los-angeles-2027/
+ tering.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ I
+ nstall the App\nAdd Leek Duck to your Home Screen to open it like an app\,
+  one tap away.\n\n━━ BONUSES ━━\n▸ Ticket Holder Bonuses\nUltra 
+ Night attendees receive the following bonuses during event hours.\n• Add
+ itional 5\,000 XP from completed raids\n• 2× Candy for catching Pokémo
+ n\n\n━━ FEATURES ━━\n▸ Ultra Beast Raid Timed Research\nFor each
+  featured Ultra Beast raid\, a short Timed Research will be available. Pow
+ er up your Pokémon and take on more Ultra Beast raids to earn Premium Bat
+ tle Passes\, Candy\, and more. Each Timed Research is only available for a
+  short time\, so complete it quickly.\n\n▸ Live Set with GlitchxCity\nSp
+ ecial guest DJ GlitchxCity returns for Ultra Night at Pokémon GO Tour: Al
+ ola – Los Angeles. Glitch is an electronic music producer\, content crea
+ tor\, and Pokémon fan whose sound is inspired by video game music and pop
+  culture.\n\n━━ RAIDS ━━\n▸ Ultra Beast Raids\nThe following Ult
+ ra Beasts will appear in five-star raids\, rotating in this order during e
+ vent hours.\nPokémon: Nihilego\, Buzzwole\, Pheromosa\, Xurkitree\, Celes
+ teela\, Kartana\, Guzzlord\, Stakataka\, Blacephalon\n\n━━ SPAWNS ━
+ ━\n▸ Nighttime Wild Encounters\nPokémon: Alolan Rattata\, Clefairy\, 
+ Oddish\, Spinarak\, Misdreavus\, Teddiursa\, Surskit\, Lunatone\, Elgyem\,
+  Vullaby\, Rockruff\, Morelull\, Greavard\nSome Trainers might even encoun
+ ter the following Pokémon.\nPokémon: Umbreon\, Unown A\, Unown L\, Unown
+  R\, Unown T\, Unown U\n\n▸ Related Events\n\n🔗 https://leekduck.com/
+ events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/
 URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angel
  es-2027/
 TRANSP:TRANSPARENT
@@ -3068,7 +3169,7 @@ BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition_mega-catch-cup-great-league-edition@poke
  mon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:GBL: Great League: Mega Edition\, Ultra League: Mega Edition\, Mast
  er League: Mega Edition\, and Mega Catch Cup: Great League Edition
 DTSTART:20270223T210000Z
@@ -3097,7 +3198,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Pokémon GO Tour: Alola - Global 2027
 DTSTART;TZID=Europe/Lisbon:20270227T100000
 DTEND;TZID=Europe/Lisbon:20270228T180000
@@ -3105,222 +3206,229 @@ DESCRIPTION:Pokémon GO Tour returns to celebrate the Alola region from Pok
  émon Sun\, Pokémon Moon\, Pokémon Ultra Sun\, and Pokémon Ultra Moon. 
  The global event includes free gameplay and an optional paid ticket.\nDate
  s: February 27–28\, 2027 Location: Worldwide Event hours: 10:00 a.m. to 
- 6:00 p.m. local time each day\n\n━━ BONUSES ━━\n▸ Bonuses for Al
- l Trainers\nAll Trainers will receive the following bonuses from 12:00 a.m
- . to 11:59 p.m. local time on each event day.\n• Up to 6 Special Trades 
- per day\n• 1/2 Stardust cost for trades\n• Up to 3 Buddy hearts per da
- y each for playing\, taking snapshots\, following a Route\, and visiting a
-  new place\nUsing a Poffin doubles the Buddy-heart allowance for each of t
- hose four activities from 3 to 6.\n\n▸ Ticket Holder Bonuses\nIncreased 
- Shiny chances and double Incense duration apply from 10:00 a.m. to 6:00 p.
- m. local time. Up to nine daily Raid Passes are available from 12:00 a.m. 
- to 11:59 p.m. local time.\n• Increased chance of encountering Shiny Pok
- émon during event hours\n• Double Incense duration during event hours\n
- • Up to 9 daily Raid Passes from spinning Photo Discs at Gyms\nTicket ho
- lders can also evolve Pikachu into Alolan Raichu\, Exeggcute into Alolan E
- xeggutor\, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p.m. lo
- cal time on event days.\n\n━━ FEATURES ━━\n▸ Type: Null and Silv
- ally\nType: Null makes its Pokémon GO debut. It appears in five-star raid
- s and free Special Research. To evolve Type: Null into Silvally\, earn 20 
- hearts with it as your buddy and use 50 Candy.\n\n▸ Four New Costumed Pi
- kachu\nPikachu wearing costumes inspired by Elio and Selene will appear: E
- lio’s cap\, Selene’s beanie\, Elio’s hat\, and Selene’s hat. All f
- our appear in one-star raids on both event days.\nPokémon: Pikachu wearin
- g Elio's cap\, Pikachu wearing Selene's beanie\, Pikachu wearing Elio's ha
- t\, Pikachu wearing Selene's hat\n\n▸ Shiny Comfey Debut\nShiny Comfey m
- akes its global Pokémon GO debut. Comfey hatches from 10 km Eggs during t
- he event.\n\n━━ SPAWNS ━━\n▸ Rotating Habitats\nHabitats rotate 
- hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.\n\n▸ 
- Masterful Training Ground\n10:00 a.m. to 11:00 a.m. 2:00 p.m. to 3:00 p.m.
- \nPokémon: Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowlet\, Lit
- ten\, Popplio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimian\, Kom
- ala\n\n▸ Abundant Rocky Reef\n11:00 a.m. to 12:00 p.m. 3:00 p.m. to 4:00
-  p.m.\nPokémon: Alolan Geodude\, Alolan Marowak\, Rowlet\, Litten\, Poppl
- io\, Rockruff\, Mareanie\, Dewpider\, Fomantis\, Wimpod\, Bruxish\n\n▸ U
- ncanny Mini Mart\n12:00 p.m. to 1:00 p.m. 4:00 p.m. to 5:00 p.m.\nPokémon
- : Alolan Raichu\, Alolan Sandshrew\, Alolan Vulpix\, Alolan Meowth\, Rowle
- t\, Litten\, Popplio\, Grubbin\, Sandygast\, Togedemaru\, Mimikyu\n\n▸ P
- aradise Surf Shack\n1:00 p.m. to 2:00 p.m. 5:00 p.m. to 6:00 p.m.\nPokémo
- n: Alolan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\, Litten\, P
- opplio\, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\, Jangmo-o\n
- \n▸ Incense Encounters\nAll Trainers can encounter the four guardian dei
- ties from Incense\, including Daily Adventure Incense\, during the event.\
- nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bulu\, Tapu Fini\nTicket holders c
- an additionally encounter Unown A\, L\, M\, N\, O\, S\, and U from Incense
- \, including Daily Adventure Incense.\nPokémon: Unown A\, Unown L\, Unown
-  M\, Unown N\, Unown O\, Unown S\, Unown U\n\n━━ EGGS ━━\nThe foll
- owing Pokémon will hatch from Eggs obtained during the event. These Egg p
- ools are available to all Trainers.\n\n▸ 2 km Eggs\nPokémon: Alolan San
- dshrew\, Alolan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geodude\,
-  Alolan Grimer\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokémon: Ro
- ckruff\, Salandit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs\nPok
- émon: Oricorio (Baile Style)\, Oricorio (Pom-Pom Style)\, Oricorio (Pa'u 
- Style)\, Oricorio (Sensu Style)\, Comfey\n\n━━ RAIDS ━━\n▸ One-S
- tar Raids\nAll four costumed Pikachu will appear on both Saturday and Sund
- ay.\nPokémon: Pikachu wearing Elio's cap\, Pikachu wearing Selene's beani
- e\, Pikachu wearing Elio's hat\, Pikachu wearing Selene's hat\n\n▸ Five-
- Star Raids — Both Days\nType: Null appears alongside all four guardian d
- eities on both days.\nPokémon: Type: Null\, Tapu Koko\, Tapu Lele\, Tapu 
- Bulu\, Tapu Fini\n\n▸ Saturday\, February 27\nPokémon: Lunala\n\n▸ Su
- nday\, February 28\nPokémon: Solgaleo\n\n━━ RESEARCH ━━\n▸ Free
-  Special Research\nFree Special Research becomes available on Monday\, Feb
- ruary 22\, 2027\, at 10:00 a.m. local time and leads to an encounter with 
- Type: Null.\n\n▸ Field Research\nEvent-themed Field Research rewards enc
- ounters with Pyukumuku and more.\nPokémon: Pyukumuku\n\n▸ Ticketed Bran
- ching Research\nTicket holders choose a Solgaleo or Lunala medal. Complete
-  event research to encounter the chosen Pokémon with a Special Background
-  and enjoy the corresponding bonuses.\nSolgaleo medal\n• Dusk Mane Necro
- zma’s Sunsteel Strike Adventure Effect lasts twice as long.\n• 5 addit
- ional Candy for completing Solgaleo raids.\nLunala medal\n• Dawn Wings N
- ecrozma’s Moongeist Beam Adventure Effect lasts twice as long.\n• 5 ad
- ditional Candy for completing Lunala raids.\n\n▸ Shiny Poipole Masterwor
- k Research\nThe paid global ticket includes Masterwork Research leading to
-  an encounter with Shiny Poipole. Evolve Shiny Poipole to obtain Shiny Nag
- anadel.\nPokémon: Poipole\, Naganadel\n\n━━ SHINY ━━\n▸ Shiny D
- ebuts\nType: Null and Silvally debut with their Shiny forms\, and Shiny Co
- mfey hatches from 10 km Eggs worldwide for the first time.\nPokémon: Type
- : Null\, Silvally\, Comfey\n\n▸ Shiny Poipole\nTicket holders can encoun
- ter Shiny Poipole through Masterwork Research\, then evolve it into Shiny 
- Naganadel.\nPokémon: Poipole\, Naganadel\n\n▸ More Shiny Pokémon\nPyuk
- umuku from Field Research and Solgaleo and Lunala from five-star raids can
-  also be Shiny.\nPokémon: Pyukumuku\, Solgaleo\, Lunala\nThe four costume
- d Pikachu can also be Shiny. Their Shiny sprites will be added once they a
- re available.\n\n🔗 https://leekduck.com/events/pokemon-go-tour-alola-gl
- obal-2027/
+ 6:00 p.m. local time each day\n\n▸ Install as App\nAdd Leek Duck to your
+  home screen.\n\n▸ Install the App\nAdd Leek Duck to your Home Screen to
+  open it like an app\, one tap away.\n\n━━ BONUSES ━━\n▸ Bonuses
+  for All Trainers\nAll Trainers will receive the following bonuses from 12
+ :00 a.m. to 11:59 p.m. local time on each event day.\n• Up to 6 Special 
+ Trades per day\n• 1/2 Stardust cost for trades\n• Up to 3 Buddy hearts
+  per day each for playing\, taking snapshots\, following a Route\, and vis
+ iting a new place\nUsing a Poffin doubles the Buddy-heart allowance for ea
+ ch of those four activities from 3 to 6.\n\n▸ Ticket Holder Bonuses\nInc
+ reased Shiny chances and double Incense duration apply from 10:00 a.m. to 
+ 6:00 p.m. local time. Up to nine daily Raid Passes are available from 12:0
+ 0 a.m. to 11:59 p.m. local time.\n• Increased chance of encountering Shi
+ ny Pokémon during event hours\n• Double Incense duration during event h
+ ours\n• Up to 9 daily Raid Passes from spinning Photo Discs at Gyms\nTic
+ ket holders can also evolve Pikachu into Alolan Raichu\, Exeggcute into Al
+ olan Exeggutor\, and Cubone into Alolan Marowak from 12:00 a.m. to 11:59 p
+ .m. local time on event days.\n\n━━ FEATURES ━━\n▸ Type: Null an
+ d Silvally\nType: Null makes its Pokémon GO debut. It appears in five-sta
+ r raids and free Special Research. To evolve Type: Null into Silvally\, ea
+ rn 20 hearts with it as your buddy and use 50 Candy.\n\n▸ Four New Costu
+ med Pikachu\nPikachu wearing costumes inspired by Elio and Selene will app
+ ear: Elio’s cap\, Selene’s beanie\, Elio’s hat\, and Selene’s hat.
+  All four appear in one-star raids on both event days.\nPokémon: Pikachu 
+ wearing Elio's cap\, Pikachu wearing Selene's beanie\, Pikachu wearing Eli
+ o's hat\, Pikachu wearing Selene's hat\n\n▸ Shiny Comfey Debut\nShiny Co
+ mfey makes its global Pokémon GO debut. Comfey hatches from 10 km Eggs du
+ ring the event.\n\n━━ SPAWNS ━━\n▸ Rotating Habitats\nHabitats r
+ otate hourly from 10:00 a.m. to 6:00 p.m. local time on both event days.\n
+ \n▸ Masterful Training Ground\n10:00 a.m. to 11:00 a.m. 2:00 p.m. to 3:0
+ 0 p.m.\nPokémon: Alolan Rattata\, Alolan Grimer\, Alolan Marowak\, Rowlet
+ \, Litten\, Popplio\, Pikipek\, Yungoos\, Crabrawler\, Stufful\, Passimian
+ \, Komala\n\n▸ Abundant Rocky Reef\n11:00 a.m. to 12:00 p.m. 3:00 p.m. t
+ o 4:00 p.m.\nPokémon: Alolan Geodude\, Alolan Marowak\, Rowlet\, Litten\,
+  Popplio\, Rockruff\, Mareanie\, Dewpider\, Fomantis\, Wimpod\, Bruxish\n\
+ n▸ Uncanny Mini Mart\n12:00 p.m. to 1:00 p.m. 4:00 p.m. to 5:00 p.m.\nPo
+ kémon: Alolan Raichu\, Alolan Sandshrew\, Alolan Vulpix\, Alolan Meowth\,
+  Rowlet\, Litten\, Popplio\, Grubbin\, Sandygast\, Togedemaru\, Mimikyu\n\
+ n▸ Paradise Surf Shack\n1:00 p.m. to 2:00 p.m. 5:00 p.m. to 6:00 p.m.\nP
+ okémon: Alolan Raichu\, Alolan Diglett\, Alolan Exeggutor\, Rowlet\, Litt
+ en\, Popplio\, Cutiefly\, Mudbray\, Morelull\, Bounsweet\, Oranguru\, Jang
+ mo-o\n\n▸ Incense Encounters\nAll Trainers can encounter the four guardi
+ an deities from Incense\, including Daily Adventure Incense\, during the e
+ vent.\nPokémon: Tapu Koko\, Tapu Lele\, Tapu Bulu\, Tapu Fini\nTicket hol
+ ders can additionally encounter Unown A\, L\, M\, N\, O\, S\, and U from I
+ ncense\, including Daily Adventure Incense.\nPokémon: Unown A\, Unown L\,
+  Unown M\, Unown N\, Unown O\, Unown S\, Unown U\n\n━━ EGGS ━━\nTh
+ e following Pokémon will hatch from Eggs obtained during the event. These
+  Egg pools are available to all Trainers.\n\n▸ 2 km Eggs\nPokémon: Alol
+ an Sandshrew\, Alolan Vulpix\, Alolan Diglett\, Alolan Meowth\, Alolan Geo
+ dude\, Alolan Grimer\, Exeggcute\, Cubone\, Pichu\n\n▸ 5 km Eggs\nPokém
+ on: Rockruff\, Salandit\, Turtonator\, Drampa\, Dhelmise\n\n▸ 10 km Eggs
+ \nPokémon: Oricorio (Baile Style)\, Oricorio (Pom-Pom Style)\, Oricorio (
+ Pa'u Style)\, Oricorio (Sensu Style)\, Comfey\n\n━━ RAIDS ━━\n▸ 
+ One-Star Raids\nAll four costumed Pikachu will appear on both Saturday and
+  Sunday.\nPokémon: Pikachu wearing Elio's cap\, Pikachu wearing Selene's 
+ beanie\, Pikachu wearing Elio's hat\, Pikachu wearing Selene's hat\n\n▸ 
+ Five-Star Raids — Both Days\nType: Null appears alongside all four guard
+ ian deities on both days.\nPokémon: Type: Null\, Tapu Koko\, Tapu Lele\, 
+ Tapu Bulu\, Tapu Fini\n\n▸ Saturday\, February 27\nPokémon: Lunala\n\n
+ ▸ Sunday\, February 28\nPokémon: Solgaleo\n\n━━ RESEARCH ━━\n
+ ▸ Free Special Research\nFree Special Research becomes available on Mond
+ ay\, February 22\, 2027\, at 10:00 a.m. local time and leads to an encount
+ er with Type: Null.\n\n▸ Field Research\nEvent-themed Field Research rew
+ ards encounters with Pyukumuku and more.\nPokémon: Pyukumuku\n\n▸ Ticke
+ ted Branching Research\nTicket holders choose a Solgaleo or Lunala medal. 
+ Complete event research to encounter the chosen Pokémon with a Special Ba
+ ckground and enjoy the corresponding bonuses.\nSolgaleo medal\n• Dusk Ma
+ ne Necrozma’s Sunsteel Strike Adventure Effect lasts twice as long.\n•
+  5 additional Candy for completing Solgaleo raids.\nLunala medal\n• Dawn
+  Wings Necrozma’s Moongeist Beam Adventure Effect lasts twice as long.\n
+ • 5 additional Candy for completing Lunala raids.\n\n▸ Shiny Poipole M
+ asterwork Research\nThe paid global ticket includes Masterwork Research le
+ ading to an encounter with Shiny Poipole. Evolve Shiny Poipole to obtain S
+ hiny Naganadel.\nPokémon: Poipole\, Naganadel\n\n━━ SHINY ━━\n▸
+  Shiny Debuts\nType: Null and Silvally debut with their Shiny forms\, and 
+ Shiny Comfey hatches from 10 km Eggs worldwide for the first time.\nPokém
+ on: Type: Null\, Silvally\, Comfey\n\n▸ Shiny Poipole\nTicket holders ca
+ n encounter Shiny Poipole through Masterwork Research\, then evolve it int
+ o Shiny Naganadel.\nPokémon: Poipole\, Naganadel\n\n▸ More Shiny Pokém
+ on\nPyukumuku from Field Research and Solgaleo and Lunala from five-star r
+ aids can also be Shiny.\nPokémon: Pyukumuku\, Solgaleo\, Lunala\nThe four
+  costumed Pikachu can also be Shiny. Their Shiny sprites will be added onc
+ e they are available.\n\n…
 URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Minior Showers: Eta Aquariids 2027
 DTSTART;TZID=Europe/Lisbon:20270503T170000
 DTEND;TZID=Europe/Lisbon:20270508T235900
 DESCRIPTION:Explore by starlight during the Eta Aquariids meteor shower for
   a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs fro
  m May 3\, 2027 at 5:00 p.m. to May 8\, 2027 at 11:59 p.m. local time.\n\n
- ━━ BONUSES ━━\n• Increased Stardust for catching Minior\n• Inc
- reased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time e
- ach day\n\n━━ FEATURES ━━\n▸ Minior Cores\nMinior has seven diff
- erent core colors: Red\, Orange\, Yellow\, Green\, Blue\, Indigo\, and Vio
- let. A different core color will debut during each of the six meteor showe
- rs listed below. During the Geminids\, one core color will debut in the No
- rthern Hemisphere and another in the Southern Hemisphere.\nPokémon: Minio
- r (Red Core)\, Minior (Orange Core)\, Minior (Yellow Core)\, Minior (Green
-  Core)\, Minior (Blue Core)\, Minior (Indigo Core)\, Minior (Violet Core)\
- nGreen Core Minior debuted during the Orionids\, and Yellow Core Minior de
- buts during the Leonids. The core colors for the remaining meteor showers 
- have not been announced.\n\n▸ Explore by Starlight\nFrom 5:00 p.m. to 9:
- 00 p.m. local time every day during each Minior Shower\, shooting stars wi
- ll light up the in-game sky. During these hours\, you’ll have an increas
- ed chance of encountering Minior in the wild!\n\n▸ Minior’s Form Chang
- es\nMinior begins battles in its Meteor Form. When its health drops below 
- 50%\, it changes form and exposes its core.\n• Meteor Form: Higher Defen
- se and lower Attack.\n• Core exposed: Higher Attack and lower Defense.\n
- Initially\, Minior will only be able to change forms when battling Team GO
-  Rocket\, team leaders\, or in the GO Battle League.\nMinior will not be e
- ligible for the 2027 Latin America International Championships.\n\n▸ Ann
- ual Meteor Shower Schedule\nMinior can appear during the following meteor 
- showers each year. Each shower begins at 5:00 p.m. on its first day and en
- ds at 11:59 p.m. on its last day\, in local time.\n• Orionids: October 1
- 9–24\, 2026\n• Leonids: November 14–19\, 2026\n• Geminids: Decembe
- r 11–16\, 2026\n• Eta Aquariids: May 3–8\, 2027\n• Southern Delta 
- Aquariids: July 28–August 2\, 2027\n• Perseids: August 10–15\, 2027\
- n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou may encounter Minior in 
- its Meteor Form in the wild during the event. You’ll receive 1\,000 Star
- dust for catching Minior.\nPokémon: Minior (Meteor Form)\nMinior encounte
- rs are more likely from 5:00 p.m. to 9:00 p.m. local time each day.\n\n
- 🔗 https://leekduck.com/events/minior-showers-eta-aquariids-2027/
+ ▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install the 
+ App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap aw
+ ay.\n\n━━ BONUSES ━━\n• Increased Stardust for catching Minior\n
+ • Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local
+  time each day\n\n━━ FEATURES ━━\n▸ Minior Cores\nMinior has sev
+ en different core colors: Red\, Orange\, Yellow\, Green\, Blue\, Indigo\, 
+ and Violet. A different core color will debut during each of the six meteo
+ r showers listed below. During the Geminids\, one core color will debut in
+  the Northern Hemisphere and another in the Southern Hemisphere.\nPokémon
+ : Minior (Red Core)\, Minior (Orange Core)\, Minior (Yellow Core)\, Minior
+  (Green Core)\, Minior (Blue Core)\, Minior (Indigo Core)\, Minior (Violet
+  Core)\nGreen Core Minior debuted during the Orionids\, and Yellow Core Mi
+ nior debuts during the Leonids. The core colors for the remaining meteor s
+ howers have not been announced.\n\n▸ Explore by Starlight\nFrom 5:00 p.m
+ . to 9:00 p.m. local time every day during each Minior Shower\, shooting s
+ tars will light up the in-game sky. During these hours\, you’ll have an 
+ increased chance of encountering Minior in the wild!\n\n▸ Minior’s For
+ m Changes\nMinior begins battles in its Meteor Form. When its health drops
+  below 50%\, it changes form and exposes its core.\n• Meteor Form: Highe
+ r Defense and lower Attack.\n• Core exposed: Higher Attack and lower Def
+ ense.\nInitially\, Minior will only be able to change forms when battling 
+ Team GO Rocket\, team leaders\, or in the GO Battle League.\nMinior will n
+ ot be eligible for the 2027 Latin America International Championships.\n\n
+ ▸ Annual Meteor Shower Schedule\nMinior can appear during the following 
+ meteor showers each year. Each shower begins at 5:00 p.m. on its first day
+  and ends at 11:59 p.m. on its last day\, in local time.\n• Orionids: Oc
+ tober 19–24\, 2026\n• Leonids: November 14–19\, 2026\n• Geminids: 
+ December 11–16\, 2026\n• Eta Aquariids: May 3–8\, 2027\n• Southern
+  Delta Aquariids: July 28–August 2\, 2027\n• Perseids: August 10–15\
+ , 2027\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou may encounter Min
+ ior in its Meteor Form in the wild during the event. You’ll receive 1\,0
+ 00 Stardust for catching Minior.\nPokémon: Minior (Meteor Form)\nMinior e
+ ncounters are more likely from 5:00 p.m. to 9:00 p.m. local time each day.
+ \n\n🔗 https://leekduck.com/events/minior-showers-eta-aquariids-2027/
 URL:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
 DTSTART;TZID=Europe/Lisbon:20270728T170000
 DTEND;TZID=Europe/Lisbon:20270802T235900
 DESCRIPTION:Explore by starlight during the Southern Delta Aquariids meteor
   shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Show
  er runs from July 28\, 2027 at 5:00 p.m. to August 2\, 2027 at 11:59 p.m. 
- local time.\n\n━━ BONUSES ━━\n• Increased Stardust for catching 
- Minior\n• Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.
- m. local time each day\n\n━━ FEATURES ━━\n▸ Minior Cores\nMinior
-  has seven different core colors: Red\, Orange\, Yellow\, Green\, Blue\, I
- ndigo\, and Violet. A different core color will debut during each of the s
- ix meteor showers listed below. During the Geminids\, one core color will 
- debut in the Northern Hemisphere and another in the Southern Hemisphere.\n
- Pokémon: Minior (Red Core)\, Minior (Orange Core)\, Minior (Yellow Core)\
- , Minior (Green Core)\, Minior (Blue Core)\, Minior (Indigo Core)\, Minior
-  (Violet Core)\nGreen Core Minior debuted during the Orionids\, and Yellow
-  Core Minior debuts during the Leonids. The core colors for the remaining 
- meteor showers have not been announced.\n\n▸ Explore by Starlight\nFrom 
- 5:00 p.m. to 9:00 p.m. local time every day during each Minior Shower\, sh
- ooting stars will light up the in-game sky. During these hours\, you’ll 
- have an increased chance of encountering Minior in the wild!\n\n▸ Minior
- ’s Form Changes\nMinior begins battles in its Meteor Form. When its heal
- th drops below 50%\, it changes form and exposes its core.\n• Meteor For
- m: Higher Defense and lower Attack.\n• Core exposed: Higher Attack and l
- ower Defense.\nInitially\, Minior will only be able to change forms when b
- attling Team GO Rocket\, team leaders\, or in the GO Battle League.\nMinio
- r will not be eligible for the 2027 Latin America International Championsh
- ips.\n\n▸ Annual Meteor Shower Schedule\nMinior can appear during the fo
- llowing meteor showers each year. Each shower begins at 5:00 p.m. on its f
- irst day and ends at 11:59 p.m. on its last day\, in local time.\n• Orio
- nids: October 19–24\, 2026\n• Leonids: November 14–19\, 2026\n• Ge
- minids: December 11–16\, 2026\n• Eta Aquariids: May 3–8\, 2027\n• 
- Southern Delta Aquariids: July 28–August 2\, 2027\n• Perseids: August 
- 10–15\, 2027\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou may encou
- nter Minior in its Meteor Form in the wild during the event. You’ll rece
- ive 1\,000 Stardust for catching Minior.\nPokémon: Minior (Meteor Form)\n
- Minior encounters are more likely from 5:00 p.m. to 9:00 p.m. local time e
- ach day.\n\n🔗 https://leekduck.com/events/minior-showers-southern-delta
- -aquariids-2027/
+ local time.\n\n▸ Install as App\nAdd Leek Duck to your home screen.\n\n
+ ▸ Install the App\nAdd Leek Duck to your Home Screen to open it like an 
+ app\, one tap away.\n\n━━ BONUSES ━━\n• Increased Stardust for c
+ atching Minior\n• Increased chance to encounter Minior from 5:00 p.m. to
+  9:00 p.m. local time each day\n\n━━ FEATURES ━━\n▸ Minior Cores
+ \nMinior has seven different core colors: Red\, Orange\, Yellow\, Green\, 
+ Blue\, Indigo\, and Violet. A different core color will debut during each 
+ of the six meteor showers listed below. During the Geminids\, one core col
+ or will debut in the Northern Hemisphere and another in the Southern Hemis
+ phere.\nPokémon: Minior (Red Core)\, Minior (Orange Core)\, Minior (Yello
+ w Core)\, Minior (Green Core)\, Minior (Blue Core)\, Minior (Indigo Core)\
+ , Minior (Violet Core)\nGreen Core Minior debuted during the Orionids\, an
+ d Yellow Core Minior debuts during the Leonids. The core colors for the re
+ maining meteor showers have not been announced.\n\n▸ Explore by Starligh
+ t\nFrom 5:00 p.m. to 9:00 p.m. local time every day during each Minior Sho
+ wer\, shooting stars will light up the in-game sky. During these hours\, y
+ ou’ll have an increased chance of encountering Minior in the wild!\n\n
+ ▸ Minior’s Form Changes\nMinior begins battles in its Meteor Form. Whe
+ n its health drops below 50%\, it changes form and exposes its core.\n• 
+ Meteor Form: Higher Defense and lower Attack.\n• Core exposed: Higher At
+ tack and lower Defense.\nInitially\, Minior will only be able to change fo
+ rms when battling Team GO Rocket\, team leaders\, or in the GO Battle Leag
+ ue.\nMinior will not be eligible for the 2027 Latin America International 
+ Championships.\n\n▸ Annual Meteor Shower Schedule\nMinior can appear dur
+ ing the following meteor showers each year. Each shower begins at 5:00 p.m
+ . on its first day and ends at 11:59 p.m. on its last day\, in local time.
+ \n• Orionids: October 19–24\, 2026\n• Leonids: November 14–19\, 20
+ 26\n• Geminids: December 11–16\, 2026\n• Eta Aquariids: May 3–8\, 
+ 2027\n• Southern Delta Aquariids: July 28–August 2\, 2027\n• Perseid
+ s: August 10–15\, 2027\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou
+  may encounter Minior in its Meteor Form in the wild during the event. You
+ ’ll receive 1\,000 Stardust for catching Minior.\nPokémon: Minior (Mete
+ or Form)\nMinior encounters are more likely from 5:00 p.m. to 9:00 p.m. lo
+ cal time each day.\n\n🔗 https://leekduck.com/events/minior-showers-sout
+ hern-delta-aquariids-2027/
 URL:https://leekduck.com/events/minior-showers-southern-delta-aquariids-202
  7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@pokemon-go-calendar
-DTSTAMP:20261229T214944Z
+DTSTAMP:20261230T104328Z
 SUMMARY:Minior Showers: Perseids 2027
 DTSTART;TZID=Europe/Lisbon:20270810T170000
 DTEND;TZID=Europe/Lisbon:20270815T235900
 DESCRIPTION:Explore by starlight during the Perseids meteor shower for a ch
  ance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from Aug
  ust 10\, 2027 at 5:00 p.m. to August 15\, 2027 at 11:59 p.m. local time.\n
- \n━━ BONUSES ━━\n• Increased Stardust for catching Minior\n• I
- ncreased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time
-  each day\n\n━━ FEATURES ━━\n▸ Minior Cores\nMinior has seven di
- fferent core colors: Red\, Orange\, Yellow\, Green\, Blue\, Indigo\, and V
- iolet. A different core color will debut during each of the six meteor sho
- wers listed below. During the Geminids\, one core color will debut in the 
- Northern Hemisphere and another in the Southern Hemisphere.\nPokémon: Min
- ior (Red Core)\, Minior (Orange Core)\, Minior (Yellow Core)\, Minior (Gre
- en Core)\, Minior (Blue Core)\, Minior (Indigo Core)\, Minior (Violet Core
- )\nGreen Core Minior debuted during the Orionids\, and Yellow Core Minior 
- debuts during the Leonids. The core colors for the remaining meteor shower
- s have not been announced.\n\n▸ Explore by Starlight\nFrom 5:00 p.m. to 
- 9:00 p.m. local time every day during each Minior Shower\, shooting stars 
- will light up the in-game sky. During these hours\, you’ll have an incre
- ased chance of encountering Minior in the wild!\n\n▸ Minior’s Form Cha
- nges\nMinior begins battles in its Meteor Form. When its health drops belo
- w 50%\, it changes form and exposes its core.\n• Meteor Form: Higher Def
- ense and lower Attack.\n• Core exposed: Higher Attack and lower Defense.
- \nInitially\, Minior will only be able to change forms when battling Team 
- GO Rocket\, team leaders\, or in the GO Battle League.\nMinior will not be
-  eligible for the 2027 Latin America International Championships.\n\n▸ A
- nnual Meteor Shower Schedule\nMinior can appear during the following meteo
- r showers each year. Each shower begins at 5:00 p.m. on its first day and 
- ends at 11:59 p.m. on its last day\, in local time.\n• Orionids: October
-  19–24\, 2026\n• Leonids: November 14–19\, 2026\n• Geminids: Decem
- ber 11–16\, 2026\n• Eta Aquariids: May 3–8\, 2027\n• Southern Delt
- a Aquariids: July 28–August 2\, 2027\n• Perseids: August 10–15\, 202
- 7\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou may encounter Minior i
- n its Meteor Form in the wild during the event. You’ll receive 1\,000 St
- ardust for catching Minior.\nPokémon: Minior (Meteor Form)\nMinior encoun
- ters are more likely from 5:00 p.m. to 9:00 p.m. local time each day.\n\n
- 🔗 https://leekduck.com/events/minior-showers-perseids-2027/
+ \n▸ Install as App\nAdd Leek Duck to your home screen.\n\n▸ Install th
+ e App\nAdd Leek Duck to your Home Screen to open it like an app\, one tap 
+ away.\n\n━━ BONUSES ━━\n• Increased Stardust for catching Minior
+ \n• Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. loc
+ al time each day\n\n━━ FEATURES ━━\n▸ Minior Cores\nMinior has s
+ even different core colors: Red\, Orange\, Yellow\, Green\, Blue\, Indigo\
+ , and Violet. A different core color will debut during each of the six met
+ eor showers listed below. During the Geminids\, one core color will debut 
+ in the Northern Hemisphere and another in the Southern Hemisphere.\nPokém
+ on: Minior (Red Core)\, Minior (Orange Core)\, Minior (Yellow Core)\, Mini
+ or (Green Core)\, Minior (Blue Core)\, Minior (Indigo Core)\, Minior (Viol
+ et Core)\nGreen Core Minior debuted during the Orionids\, and Yellow Core 
+ Minior debuts during the Leonids. The core colors for the remaining meteor
+  showers have not been announced.\n\n▸ Explore by Starlight\nFrom 5:00 p
+ .m. to 9:00 p.m. local time every day during each Minior Shower\, shooting
+  stars will light up the in-game sky. During these hours\, you’ll have a
+ n increased chance of encountering Minior in the wild!\n\n▸ Minior’s F
+ orm Changes\nMinior begins battles in its Meteor Form. When its health dro
+ ps below 50%\, it changes form and exposes its core.\n• Meteor Form: Hig
+ her Defense and lower Attack.\n• Core exposed: Higher Attack and lower D
+ efense.\nInitially\, Minior will only be able to change forms when battlin
+ g Team GO Rocket\, team leaders\, or in the GO Battle League.\nMinior will
+  not be eligible for the 2027 Latin America International Championships.\n
+ \n▸ Annual Meteor Shower Schedule\nMinior can appear during the followin
+ g meteor showers each year. Each shower begins at 5:00 p.m. on its first d
+ ay and ends at 11:59 p.m. on its last day\, in local time.\n• Orionids: 
+ October 19–24\, 2026\n• Leonids: November 14–19\, 2026\n• Geminids
+ : December 11–16\, 2026\n• Eta Aquariids: May 3–8\, 2027\n• Southe
+ rn Delta Aquariids: July 28–August 2\, 2027\n• Perseids: August 10–1
+ 5\, 2027\n\n━━ SPAWNS ━━\n▸ Wild Encounters\nYou may encounter M
+ inior in its Meteor Form in the wild during the event. You’ll receive 1\
+ ,000 Stardust for catching Minior.\nPokémon: Minior (Meteor Form)\nMinior
+  encounters are more likely from 5:00 p.m. to 9:00 p.m. local time each da
+ y.\n\n🔗 https://leekduck.com/events/minior-showers-perseids-2027/
 URL:https://leekduck.com/events/minior-showers-perseids-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
